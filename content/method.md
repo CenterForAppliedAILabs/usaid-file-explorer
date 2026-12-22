@@ -33,4 +33,4 @@ After the corpus analysis closed, we swept the outside world — journalism, sch
 - **Negative results count:** e.g., the Arc 5 campaigns' claimed outcome numbers (13.6M reach, 773%, the 44%→83% survey) appear in **no** independent source — that absence is itself recorded as a finding.
 - **Adjudication:** the strongest hostile reading (the "censorship industrial complex" framing) was tested against the documents: existence and secrecy *conceded*; the censorship characterization *contested* by the corpus and by independent files-readers; GDI funding requires precision (State funded GDI; USAID did not).
 
-Statuses are shown as badges throughout the site (⚖ externally corroborated / contested / uncovered), with the full report on the [External coverage](#/coverage) page.
+Statuses are shown as badges throughout the site using the **S/C/U key**: ⚖ **S — Supported** (green), **C — Contested** (red), **U — Uncovered** (gray), with the full report on the [External coverage](#/coverage) page. An article's source tier (A/B/C/D) is always shown as plain text next to the badge — the lettered badge itself is only ever the status.

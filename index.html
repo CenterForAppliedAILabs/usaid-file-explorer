@@ -273,12 +273,12 @@ document.addEventListener('click',e=>{
 });
 const chalBtn=(claim,ev,title)=>`<button class="btn" data-challenge="${esc(JSON.stringify({c:claim,e:ev,t:title}))}">⚖ Challenge Prompt</button>`;
 function extStatuses(f){const s=new Set();(f.external||[]).forEach(e=>{const x=(e.text||'').toLowerCase();
-  if(x.includes('contest'))s.add('contested');if(x.includes('corroborat'))s.add('corroborated');
-  if(x.includes('uncovered')||x.includes('not located'))s.add('uncovered')});return[...s]}
+  if(x.includes('contest'))s.add('contested');if(x.includes('corroborat')||x.includes('support')||x.includes('confirm'))s.add('corroborated');
+  if(x.includes('uncovered')||x.includes('not located')||x.includes('negative result'))s.add('uncovered')});return[...s]}
 function extBadge(f){const s=extStatuses(f);if(!s.length)return '';
-  const label=s.includes('contested')?'externally contested':s.includes('corroborated')?'externally corroborated':s.includes('uncovered')?'no external coverage':'external';
+  const label=s.includes('contested')?'Contested':s.includes('corroborated')?'Supported':s.includes('uncovered')?'Uncovered':'External';
   const cls=s.length>1?'mix':({'corroborated':'cor','contested':'con','uncovered':'unc'})[s[0]];
-  return `<span class="badge ${cls}" title="${esc(label)} — see External coverage">⚖ ${label}</span>`}
+  return `<span class="badge ${cls}" title="${label} — see External coverage">⚖ ${label}</span>`}
 
 /* ============ notes pane ============ */
 let notesKey='home';
@@ -433,7 +433,7 @@ async function viewArc(n){
   const fstats=await findingsData();
   const cn={corroborated:0,contested:0,uncovered:0};
   evRefs.forEach(i=>{const f=fstats.find(x=>x.id==='F-'+String(i).padStart(3,'0'));if(f)extStatuses(f).forEach(s=>cn[s]++)});
-  const strip=Object.values(cn).some(v=>v)?`<div class="arcext">⚖ External checks on this arc's findings: ${cn.corroborated?`<b style="color:#57a773">${cn.corroborated} corroborated</b> · `:''}${cn.contested?`<b style="color:#c75c5c">${cn.contested} contested</b> · `:''}${cn.uncovered?`<b style="color:#8a857c">${cn.uncovered} uncovered externally</b>`:''} — full report at <a href="#/coverage">External coverage</a></div>`:'';
+  const strip=Object.values(cn).some(v=>v)?`<div class="arcext">⚖ External checks on this arc's findings: ${cn.corroborated?`<b style="color:#57a773">${cn.corroborated} supported</b> · `:''}${cn.contested?`<b style="color:#c75c5c">${cn.contested} contested</b> · `:''}${cn.uncovered?`<b style="color:#8a857c">${cn.uncovered} uncovered</b>`:''} — full report at <a href="#/coverage">External coverage</a></div>`:'';
   const bar=`<div style="margin:18px 0">${chalBtn(`Story arc ${a.n}: ${a.title} — ${a.tagline}`,evRefs.map(i=>'F-'+String(i).padStart(3,'0')),`Arc ${a.n}: ${a.title}`)}</div>
    ${th.length?`<p><strong>Runs through threads:</strong> ${threadChips(th)}</p>`:''}`;
   let wu=null; try{wu=await mget('arc-'+n);}catch(e){}
@@ -465,7 +465,7 @@ async function viewFindings(){
    <h1 style="font-family:var(--serif)">Findings registry</h1>
    <div class="filters"><input id="fq" placeholder="Filter…"><select id="ftheme"><option value="">All themes</option></select>
    <select id="fthread"><option value="">All threads</option>${THREADS.map(t=>`<option value="${t.id}">${t.name}</option>`).join('')}</select>
-   <select id="fext"><option value="">Any external status</option><option value="corroborated">Externally corroborated</option><option value="contested">Contested</option><option value="uncovered">Uncovered externally</option><option value="none">No external checks yet</option></select>
+   <select id="fext"><option value="">Any external status</option><option value="corroborated">Supported (S)</option><option value="contested">Contested (C)</option><option value="uncovered">Uncovered (U)</option><option value="none">No external checks yet</option></select>
    <span class="count" id="fcount"></span></div>
    <div id="flist"></div>${foot()}`;
   const sel=$('#ftheme');[...new Set(fs.map(f=>f.theme))].forEach(t=>sel.add(new Option(t,t)));
@@ -625,12 +625,12 @@ async function viewCoverage(){
   $('#view').innerHTML=`<p class="lede">Every claim on this site has been tested against the outside world</p>
    <h1 style="font-family:var(--serif)">External coverage report</h1>
    <div class="md"><p>The corpus was swept against journalism, scholarship, and partisan commentary (Dec 2026, phases P1\u2013P6 \u2014 see <a href="#/method">Method</a> for the tier/stance protocol). Statuses across the ${fs.length} findings:</p>
-   <div class="card"><p><span class="badge cor">corroborated</span> ${counts.corroborated} findings confirmed by independent sources &nbsp;·&nbsp;
-   <span class="badge con">contested</span> ${counts.contested} findings with an external counter-reading (assessed in the registry) &nbsp;·&nbsp;
-   <span class="badge unc">uncovered</span> ${counts.uncovered} findings with no external coverage located</p>
-   <p><b>Corroborated:</b> ${grp('corroborated')||'\u2014'}</p>
-   <p><b>Contested:</b> ${grp('contested')||'\u2014'}</p>
-   <p><b>Uncovered:</b> ${grp('uncovered')||'\u2014'}</p></div>
+   <div class="card"><p><span class="badge cor">S — Supported</span> ${counts.corroborated} findings supported by independent sources &nbsp;·&nbsp;
+   <span class="badge con">C — Contested</span> ${counts.contested} findings with an external counter-reading (assessed in the registry) &nbsp;·&nbsp;
+   <span class="badge unc">U — Uncovered</span> ${counts.uncovered} findings with no external coverage located</p>
+   <p><b>S — Supported:</b> ${grp('corroborated')||'\u2014'}</p>
+   <p><b>C — Contested:</b> ${grp('contested')||'\u2014'}</p>
+   <p><b>U — Uncovered:</b> ${grp('uncovered')||'\u2014'}</p></div>
    <h2>Key external coverage (tiered &amp; stance-labeled)</h2>
    <div id="extarts" class="note" style="margin:8px 0 16px">Loading\u2026</div>
    <h2>The hostile reading, adjudicated</h2>
