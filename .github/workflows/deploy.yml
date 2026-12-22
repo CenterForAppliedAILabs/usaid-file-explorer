@@ -18,14 +18,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Stage public layer (site/ only, dev files excluded)
+      - name: Stage public layer (root IS the site; strip repo meta)
         run: |
-          mkdir -p _pages
-          cp -r site/. _pages/
-          find _pages -maxdepth 1 -name '_*' -exec rm -rf {} +
+          mkdir -p /tmp/pages
+          cp -r . /tmp/pages/
+          rm -rf /tmp/pages/.git /tmp/pages/.github /tmp/pages/README.md
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _pages
+          path: /tmp/pages
       - id: deployment
         uses: actions/deploy-pages@v4
