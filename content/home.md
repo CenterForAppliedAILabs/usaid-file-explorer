@@ -17,6 +17,7 @@ We read all 459 published documents and transcribed all three videos. The result
 - **[A findings registry](#/findings)** — 50 numbered findings; every claim traceable to a named, officially published document
 - **[Six threads](#/threads)** — the patterns that run through everything, including one we can measure: in the portfolio's own documents, mission-framing outnumbered reputation-framing 8-to-1 in early 2022 — and the ratio *inverted* within eighteen months
 - **[An Evidence & Source Explorer](#/sources)** — all 459 documents as a color-coded treemap and filterable table; click any block to isolate a doc set, and every document links to its official usaid.gov publication
+- **[External coverage report](#/coverage)** — every finding tested against journalism and scholarship; see what corroborated, what got contested, and what remains uncovered
 - **[A Confidence Prompt Lab](#/lab)** — because you shouldn't take our word for any of it
 
 ## Start anywhere

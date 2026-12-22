@@ -50,6 +50,6 @@ The corpus does not include the Chairman's letter itself or the produced documen
 
 ## What was publicly known
 
-The release and its oversight fight are now the subject of multi-tier coverage: Matt Taibbi's Racket News (Dec 3, 2026), Townhall, The Federalist, local and international outlets. Power's "reckless release" response (Newsweek) and the litigation over additional documents (NY Post, Dec 2026) continue the arc past its corpus endpoint. The Judiciary briefing readout itself has not been separately reported.
+The release and its oversight fight are now the subject of multi-tier coverage: [Matt Taibbi's Racket News (Dec 3, 2026)](https://news.google.com/rss/articles/CBMia0FVX3lxTE5icDB4MXhwWlZHQlp3di1PUDlZVUZmUnYtaEN5OVNyU2xHNEhFTzVaNzFmTldyY19Zb2w5UEI3UUsyaW1yQ1U0clB4VFNCdEY2W), Townhall, The Federalist, local and international outlets. Power's "reckless release" response (Newsweek) and the litigation over additional documents (NY Post, Dec 2026) continue the arc past its corpus endpoint. The Judiciary briefing readout itself has not been separately reported.
 
 **Runs through threads:** <a class="strand" style="--tc:#8f7bd8" href="#/thread/secrecy">Secrecy as operating system</a>

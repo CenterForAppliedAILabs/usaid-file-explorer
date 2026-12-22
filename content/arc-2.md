@@ -52,6 +52,6 @@ The documents do not show *why* the language changed — no memo says "stop sayi
 
 ## What was publicly known
 
-The Primer's publication was covered contemporaneously by trade press — ICTworks summarized it the week it launched (Nov 4, 2021). It was later critiqued from the left by Monthly Review ("global censorship in the name of democracy," Apr 2024). The webinars themselves — including the "platform accountability" sermon and Kaplan's dissent — drew no outside attention until the files release.
+The Primer's publication was covered contemporaneously by trade press — ICTworks summarized it the week it launched ([Nov 4, 2021](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGJSVEJOWGFrd1lEWDhjTFc1QUZXQURHak1WNnY1N3dyQTM0TXltSURhb1E5b0V1bHFjZ3h5RnJpN0RkZFdWb2lmQk84ZkV5T)); it was later critiqued from the left by Monthly Review (["global censorship in the name of democracy," Apr 2024](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnZIVTQyYlVYUDlOclJxelZjTWlkaXpkYXU2UjNSbnhOMGJkQVB1a0U4UkxhcjFZUXl3cnZPb0syM2lhQUZScnFTaUx0aG94Q)). The webinars themselves — including the "platform accountability" sermon and Kaplan's dissent — drew no outside attention until the files release.
 
 **Runs through threads:** <a class="strand" style="--tc:#57a773" href="#/thread/language">Language laundering</a> <a class="strand" style="--tc:#c75c5c" href="#/thread/evidence">Evidence vs. expansion</a>

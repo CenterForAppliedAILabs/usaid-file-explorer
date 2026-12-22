@@ -63,6 +63,6 @@ The corpus does not show the campaigns were *ineffective* — the Kenya awarenes
 
 ## What was publicly known
 
-Breitbart (Dec 5, 2026) covered the influencer campaigns under its own framing ("to push globalism"). The outcome numbers — 13.6M reach, 773%, the 44%→83% survey — appear in **no independent source**: the campaigns generated zero external outcome coverage. That absence is itself a finding (see [F-013](#/finding/F-013)).
+[Breitbart (Dec 5, 2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVHTE5CaHdIZmlvMHljOWNKQkhoZ3dObmJtV09EWFctZWNFRHFJLVFHTEZLWGNmRklmaWg2QjR0dzZzUi1GTC1KVXFrRmd0V) covered the influencer campaigns under its own framing ("to push globalism"). The outcome numbers — 13.6M reach, 773%, the 44%→83% survey — appear in **no independent source**: the campaigns generated zero external outcome coverage. That absence is itself a finding (see [F-013](#/finding/F-013)).
 
 **Runs through threads:** <a class="strand" style="--tc:#cc785c" href="#/thread/drift">Reputational drift</a> <a class="strand" style="--tc:#c75c5c" href="#/thread/evidence">Evidence vs. expansion</a>

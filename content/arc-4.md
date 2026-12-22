@@ -71,7 +71,7 @@ The secrecy was competence, not conspiracy: the documents show a team genuinely 
 
 ## What was publicly known
 
-The secrecy design was independently flagged after the release: Rebel News (Dec 21, 2026) reported that the council was set up and "told staff to keep it from the public." The naming dance, the "avoid DHS' fate" note, and the midterms calendar were not reported anywhere before the files — they survive only in these documents.
+The secrecy design was independently flagged after the release: [Rebel News (Dec 21, 2026)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3FXQzRCOWlMZXgzVzVuUnlNVUtaejZHVmJvcWo0MkY5R3NjbG5pTElCUzd0Uzk0UXoyQm93R2FLeXR3ZFEwZ3VwVndBUXJXd) reported that the council was set up and "told staff to keep it from the public." The naming dance, the "avoid DHS' fate" note, and the midterms calendar were not reported anywhere before the files — they survive only in these documents.
 
 **Runs through threads:** <a class="strand" style="--tc:#8f7bd8" href="#/thread/secrecy">Secrecy as operating system</a> <a class="strand" style="--tc:#d4a27f" href="#/thread/person">One-person institution</a>
 

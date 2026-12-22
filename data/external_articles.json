@@ -1,0 +1,164 @@
+[
+ {
+  "id": "rebel",
+  "outlet": "Rebel News",
+  "tier": "C",
+  "stance": "hostile-critical / corroborates",
+  "findings": [
+   43,
+   4
+  ],
+  "title": "USAID set up a \"disinformation\" council and told staff to keep it from the public",
+  "date": "Dec 21, 2026",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3FXQzRCOWlMZXgzVzVuUnlNVUtaejZHVmJvcWo0MkY5R3NjbG5pTElCUzd0Uzk0UXoyQm93R2FLelJ3ZFEwZ3VwVndBUXJXdjFiaXpISFBqdXRKOFhYVm05b3pKZlNFQWxPYkpEVVY3aHpMckl6MGxESDdQUmVTVFpYR0NpMUdHOTNYcENtVlpJWG9LZDgzbEpKaE1ZeXJlRDd4NDJSSko?oc=5"
+ },
+ {
+  "id": "taibbi_batch",
+  "outlet": "Racket News (Matt Taibbi)",
+  "tier": "B",
+  "stance": "corroborates",
+  "findings": [
+   36
+  ],
+  "title": "Second Batch of \"USAID Files\" Drops, With Emphasis on Automation",
+  "date": "Dec 3, 2026",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5icDB4MXhwWlZHQlp3di1PUDlZVUZmUnYtaEN5OVNyU2xHNEhFTzVaNzFmTldyY19Zb2w5UEI3UUsyaW1yQ1U0clB4VFNCdEY2WEQ4ZWVLX2lMSUd1bkM1Y2Qtbm95N1lPN2JF?oc=5"
+ },
+ {
+  "id": "taibbi_248",
+  "outlet": "Racket News (Matt Taibbi)",
+  "tier": "B",
+  "stance": "contests (the hostile reading)",
+  "findings": [
+   40,
+   41
+  ],
+  "title": "I Read All 248 USAID Files. They Show An Agency Bending Over Backwards To Avoid Censorship",
+  "date": "Dec 2026",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVRWYVBFY2dpTW54TUpzVVMxTjdsZUl3dDdWWjNFTXp3NzNpVnUwN3RhRGsxdWs2S0lTQnJPZXFsZENfUjJidkstVnRjYmhmZ2s4RXk3U0h0cjRlSTZ3c0J3M2VCalRlMEJZcW1uSklIS2hWc1NBM2daYkE0QVJ0bUdHTGxrLURyMHUxbEZVb0N1XzJESWpicEVxNlVOellwaVprSDJ2MGtfaE1BRkJXN2tRcmJfX3BiSkptTVdOMGtFdXRM?oc=5"
+ },
+ {
+  "id": "techdirt_meh",
+  "outlet": "Techdirt",
+  "tier": "B",
+  "stance": "contests (the strong GDI reading)",
+  "findings": [
+   48,
+   49
+  ],
+  "title": "USAID’s Actual Reaction To The GDI Pitch MAGA Media Keeps Hyping: ‘Meh’",
+  "date": "Dec 7, 2026",
+  "url": "https://www.techdirt.com/2026/12/07/usaids-actual-reaction-to-the-gdi-pitch-maga-media-keeps-hyping-meh/"
+ },
+ {
+  "id": "techdirt_nocensor",
+  "outlet": "Techdirt",
+  "tier": "B",
+  "stance": "contests (the hostile reading)",
+  "findings": [
+   40,
+   1
+  ],
+  "title": "New USAID Files Still Show No Censorship, Just Staff Terrified Of Being Called Censors",
+  "date": "Dec 7, 2026",
+  "url": "https://www.techdirt.com/2026/12/07/new-usaid-files-still-show-no-censorship-just-staff-terrified-of-being-called-censors-the-fbi-is-knocking-on-doors-anyway/"
+ },
+ {
+  "id": "daily",
+  "outlet": "The Daily Signal",
+  "tier": "C",
+  "stance": "hostile-critical / corroborates",
+  "findings": [
+   46
+  ],
+  "title": "USAID Files Expose Government-NGO Network Targeting ‘Disinformation’",
+  "date": "Nov 30, 2026",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3hfTTk5dEFHWDY1dnJvZGdIa1NiUVdhVGpncGdZVWJtYWtqaVJLT1NDT1hUS3dXRGY1UkxfX0ZieWFJbDBYQkVfU3Y0YXNGRWhzdmZ6UnlJYVRKVE15ZDdVMWgtTEdMRUR6WHVpeW1UUHhIN2drT3JLYjB1emVEV0hIMWEzSVFvT3ZvNElQblFtTXljZng4VUEtOFN2ZFFvRXhKclJRSHZsZw?oc=5"
+ },
+ {
+  "id": "fox",
+  "outlet": "Fox News",
+  "tier": "C",
+  "stance": "hostile-critical / corroborates",
+  "findings": [
+   48
+  ],
+  "title": "Biden-era USAID files reveal how misinformation expert scrutinized news coverage",
+  "date": "Dec 1, 2026",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnVrdDBlMm5fQmk1RW1QUnpzQmF2akRIY2NvZ0QtLW9YZjMzS0lwQmN3VXBMeG5uWVZNZDgwZExtSFBpSk5tbkZmTFROQzhQUEFIRmtuem1Pa0hGcXdlNmpyb184M2REUjFudjNJN25QbGViSEJzbUhqQ0hkajMyazFlSWNsYUVzcml3WVYtMEJlT1FBX3F3MW9DdXVCekx2Y3dwVGEyLVY2dV90QkxzUDdubHNvdDRBQW9NZlFLM3FNOXFuUkhpY9IBzgFBVV95cUxQSXQ5LTNIZV9QLURsUEhVQjlhOTZKQWwyMTJlWHc5QmJqWVJRa2h1X0dnd19FcFE3c2E4ZWhhUERmanhHZUlTRS0ybXBzcFRyYjNjRjU1SlRPXzdsMWNMcVpXQlFrQVpBWTJyU0VWWFdSTVhSYTZSR2VnVURiRjREWXZYYnlOdEhKWHVFUWxyLWl0a3RQeXBGX09IVVlNZ0pYOVRNRkpqdmx4aGxEczB5cjM1RmNVRHJ3LWlwZkMxYURUTllCOWxnUGRsN011QQ?oc=5"
+ },
+ {
+  "id": "breitbart",
+  "outlet": "Breitbart",
+  "tier": "C",
+  "stance": "hostile-critical / corroborates",
+  "findings": [
+   12,
+   13
+  ],
+  "title": "USAID Files: Fresh Batch Shows Agency Led Influencer Campaigns",
+  "date": "Dec 5, 2026",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVHTE5CaHdIZmlvMHljOWNKQkhoZ3dObmJtV09EWFctZWNFRHFJLVFHTEZLWGNmRklmaWg2QjR0dzZzUi1GTC1KVXFrRmd0VE90bzQybDRqQVd3WEw2VENiSXM1ZGVpRW9WRFJNMGZBMUJZNm1MWlp5TlFINkpyNzhJT2UzM3U2UnZidU85bU5xaGdyaS1WOW1weDJleEEzR0NSVjRhOXlDTXhNcThwZFdFWi13VTQ1MVNIbm15MjN5azJKZnQ4TUVCRHlGLVR3aUNoR0pB?oc=5"
+ },
+ {
+  "id": "fire",
+  "outlet": "FIRE (Foundation for Individual Rights and Expression)",
+  "tier": "D",
+  "stance": "contextualizes (balanced)",
+  "findings": [
+   41,
+   40
+  ],
+  "title": "Did USAID censor speech? What the newly released records do and do not reveal",
+  "date": "Dec 2026",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnZIVTQyYlVYUDlOclJxelZjTWlkaXpkYXU2UjNSbnhOMGJkQVB1a0U4UkxhcjFZUXl3cnZPb0syM2lhQUZScnFTaUx0aG94Q1pMMjJNOTdYQThUdWpQUjNkelJIQjVjS1ZvWjhfTWNCWE5ueFNBS2tHNVBKYm9rZGtZdmstdFZveWZNWUZVekJVdUt6MVhTN3hWRlBWTlU?oc=5"
+ },
+ {
+  "id": "monthly",
+  "outlet": "Monthly Review",
+  "tier": "C/D",
+  "stance": "contests (from the left)",
+  "findings": [
+   15
+  ],
+  "title": "USAID’s disinformation primer: Global censorship in the name of democracy",
+  "date": "Apr 9, 2024",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNVN5RWVsLWJxVFRDNTNtZlJZUnhkS1dYWUVrcng4V3RfZEdEU1AzYjNaak5PNHItLUZwaHBwRWRxbXRPdENxcVV2bFR3ZVBtNTQ5dnJHWGtNRXRhbTNQeEdYV0lUUlUyUHd1SjZ3?oc=5"
+ },
+ {
+  "id": "ictworks",
+  "outlet": "ICTworks (trade press)",
+  "tier": "B",
+  "stance": "corroborates (contemporaneous)",
+  "findings": [
+   15
+  ],
+  "title": "New USAID Primer: Disinformation, Misinformation, and Malinformation",
+  "date": "Nov 4, 2021",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGJSVEJOWGFrd1lEWDhjTFc1QUZXQURHak1WNnY1N3dyQTM0TXltSURhb1E5b0V1bHFjZ3h5RnJpN0RkZFdWb2lmQk84ZkV5Ti1JWEh2QUhUT1NGOHY1aFpLQXFTQUx5M1UzVTVsb1EzUUxmdG1oelF3dmVSRUN5OGE4N3N3cFoxbVlxY1JNNWI5ZTcz?oc=5"
+ },
+ {
+  "id": "petapixel",
+  "outlet": "PetaPixel",
+  "tier": "B",
+  "stance": "corroborates",
+  "findings": [
+   39
+  ],
+  "title": "Meta’s Trusted Partner Program is Failing Miserably: Report (the Internews report)",
+  "date": "Aug 8, 2023",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSDJmWEU2RlFTNzBsZXlnYmloZWdqNV9lY21HWmJvb0U1OEJsS05wWDJJSEd1bXlEcUYwQnlfdHpPNWJmQVZmSlVVLW1TT2lzOTNyTkRQM0ZSU1h6MTI2OVhzZ181ekc0bnFMRExxQ0FMVXUwT3BzWnFfT2xkMkVfR1RENjFnVnNBV3Q4ZmJUSFhrYlUwaXc?oc=5"
+ },
+ {
+  "id": "nypost",
+  "outlet": "New York Post",
+  "tier": "C",
+  "stance": "hostile-critical (outside corpus)",
+  "findings": [
+   46
+  ],
+  "title": "Even Biden official was aghast over conservative media censorship that blacklisted The Post",
+  "date": "Dec 1, 2026",
+  "url": "https://nypost.com/2026/12/01/media/biden-official-aghast-conservative-media-censorship-blacklisted-new-york-post/"
+ }
+]

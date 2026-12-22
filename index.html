@@ -134,7 +134,7 @@ table.gm .dot.on{opacity:1}
 .badge.con{background:#c75c5c;color:#fff}
 .badge.unc{background:#8a857c;color:#fff}
 .badge.mix{background:var(--accent);color:#fff}
-.extnote{font-size:12px;color:var(--mut);border-left:2px solid var(--line);padding:2px 0 2px 10px;margin:4px 0}
+.extnote{font-size:12.5px;color:var(--ink);border-left:2px solid var(--accent);background:var(--panel);padding:6px 10px;margin:6px 0;border-radius:0 8px 8px 0}
 .arcext{font-size:12.5px;padding:8px 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin:10px 0}
 /* graphics: treemap */
 .treemap{position:relative;width:100%;height:420px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);margin:14px 0 6px}
@@ -624,21 +624,30 @@ async function viewCoverage(){
   const grp=s=>extf.filter(f=>extStatuses(f).includes(s)).map(f=>`<a class="chip" href="#/finding/${f.id}">${f.id}</a>`).join(' ');
   $('#view').innerHTML=`<p class="lede">Every claim on this site has been tested against the outside world</p>
    <h1 style="font-family:var(--serif)">External coverage report</h1>
-   <div class="md"><p>The corpus was swept against journalism, scholarship, and partisan commentary (Dec 2026, phases P1–P6 — see <a href="#/method">Method</a> for the tier/stance protocol). Statuses across the ${fs.length} findings:</p>
+   <div class="md"><p>The corpus was swept against journalism, scholarship, and partisan commentary (Dec 2026, phases P1\u2013P6 \u2014 see <a href="#/method">Method</a> for the tier/stance protocol). Statuses across the ${fs.length} findings:</p>
    <div class="card"><p><span class="badge cor">corroborated</span> ${counts.corroborated} findings confirmed by independent sources &nbsp;·&nbsp;
    <span class="badge con">contested</span> ${counts.contested} findings with an external counter-reading (assessed in the registry) &nbsp;·&nbsp;
    <span class="badge unc">uncovered</span> ${counts.uncovered} findings with no external coverage located</p>
-   <p><b>Corroborated:</b> ${grp('corroborated')||'—'}</p>
-   <p><b>Contested:</b> ${grp('contested')||'—'}</p>
-   <p><b>Uncovered:</b> ${grp('uncovered')||'—'}</p></div>
+   <p><b>Corroborated:</b> ${grp('corroborated')||'\u2014'}</p>
+   <p><b>Contested:</b> ${grp('contested')||'\u2014'}</p>
+   <p><b>Uncovered:</b> ${grp('uncovered')||'\u2014'}</p></div>
+   <h2>Key external coverage (tiered &amp; stance-labeled)</h2>
+   <div id="extarts" class="note" style="margin:8px 0 16px">Loading\u2026</div>
    <h2>The hostile reading, adjudicated</h2>
    <table class="grid"><tr><th>Claim (from the critical sweep)</th><th>Verdict vs the 459 documents</th></tr>
-   <tr><td>"USAID ran a secret disinformation council"</td><td><b>Conceded.</b> F-004/F-043 document exactly that — it's in our story arcs.</td></tr>
+   <tr><td>"USAID ran a secret disinformation council"</td><td><b>Conceded.</b> F-004/F-043 document exactly that \u2014 it's in our story arcs.</td></tr>
    <tr><td>"Part of a vast censorship industrial complex targeting Americans"</td><td><b>Contested.</b> The 459 documents show a foreign-only lane, viewpoint-neutrality rules, and zero domestic operations. An independent files-reader (Techdirt, Dec 7, 2026) reached the same conclusion: "no censorship, staff terrified of being called censors."</td></tr>
-   <tr><td>"USAID funded GDI"</td><td><b>Precision required.</b> State/GEC's funding of GDI is documented by others (NY Post, Reason, Cato) but is outside this corpus; no USAID→GDI funding appears in the 459. USAID <i>hosted</i> GDI's pitch and asked a defund question (F-048).</td></tr>
+   <tr><td>"USAID funded GDI"</td><td><b>Precision required.</b> State/GEC's funding of GDI is documented by others (NY Post, Reason, Cato) but is outside this corpus; no USAID\u2192GDI funding appears in the 459. USAID <i>hosted</i> GDI's pitch and asked a defund question (F-048).</td></tr>
    <tr><td>"NGO network targeted media"</td><td><b>Partial.</b> TPP content-flagging is documented (F-039/40); the outlet-blacklisting claims are State-era and outside this corpus.</td></tr>
-   <tr><td>"The release was reckless (unredacted)"</td><td><b>Noted.</b> WaPo (Nov 27, 2026) confirms unredacted memos in the public dump — which is why this site preserves redactions exactly and flags personnel privacy.</td></tr></table>
-   <p class="note">Tier system and full log: see <a href="#/method">Method</a>. Negative results are treated as findings too — e.g., the Arc 5 campaigns' claimed outcomes appear in no independent source (F-013).</p></div>${foot()}`;
+   <tr><td>"The release was reckless (unredacted)"</td><td><b>Noted.</b> WaPo (Nov 27, 2026) confirms unredacted memos in the public dump \u2014 which is why this site preserves redactions exactly and flags personnel privacy.</td></tr></table>
+   <p class="note">News links route via Google News; tiers explained in <a href="#/method">Method</a>. Negative results are treated as findings too \u2014 e.g., the Arc 5 campaigns' claimed outcomes appear in no independent source (F-013). Full research log lives in the private research repo.</p></div>${foot()}`;
+  try{
+    const A=await (await fetch('data/external_articles.json')).json();
+    const el=document.getElementById('extarts');
+    if(el) el.innerHTML=A.map(a=>`<div style="margin:6px 0"><span class="badge ${a.stance.includes('contest')?'con':a.stance.includes('hostile')?'con':a.stance.includes('corroborat')?'cor':'unc'}" style="margin-right:6px">${a.tier}</span>
+      <a href="${a.url}" target="_blank" rel="noopener">${a.title.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</a>
+      <span style="color:var(--mut)"> \u2014 ${a.outlet}, ${a.date} \u00b7 ${a.stance}</span></div>`).join('');
+  }catch(e){}
 }
 async function viewLab(){
   setActive('lab');
