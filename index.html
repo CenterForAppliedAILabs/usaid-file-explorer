@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USAID Files Explorer — Navigating the Threads</title>
+<meta name="description" content="Navigating the threads of the published USAID Files corpus — 459 documents, 50 findings, 8 story arcs. Document-anchored, challenge-ready analysis of USAID's information-integrity work (2013–2024).">
+<style>
+:root{
+  --bg:#faf9f5; --panel:#f0eee6; --panel2:#e8e4d8; --ink:#1f1e1d; --mut:#6f6a61;
+  --accent:#cc785c; --accent-soft:#d4a27f; --line:#e2ddd2; --chip:#efe7dc;
+  --good:#57a773; --bad:#c75c5c;
+  --serif:Charter,Georgia,'Times New Roman',serif;
+  --sans:-apple-system,'Segoe UI',Inter,Roboto,system-ui,sans-serif;
+  --mono:ui-monospace,Consolas,'Courier New',monospace;
+}
+[data-theme="dark"]{
+  --bg:#1b1a18; --panel:#232220; --panel2:#2c2a27; --ink:#e8e6e1; --mut:#9d988e;
+  --accent:#d97757; --accent-soft:#a8785f; --line:#3a3834; --chip:#322f2b;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 var(--sans)}
+header{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:12px;
+  padding:0 16px;background:var(--panel);border-bottom:1px solid var(--line);z-index:50}
+.brand{font-family:var(--serif);font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand em{color:var(--accent);font-style:normal}
+#search{margin-left:auto;width:min(280px,30vw);padding:6px 12px;border-radius:16px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:13px}
+.hbtn{background:none;border:1px solid var(--line);border-radius:8px;color:var(--ink);cursor:pointer;
+  padding:5px 9px;font-size:14px}
+.hbtn:hover{border-color:var(--accent);color:var(--accent)}
+nav{position:fixed;top:52px;bottom:0;left:0;width:264px;overflow-y:auto;background:var(--panel);
+  border-right:1px solid var(--line);padding:14px 10px 40px;z-index:40}
+nav h3{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:18px 8px 6px}
+nav a{display:block;padding:5px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:13.5px}
+nav a:hover{background:var(--panel2)}
+nav a.on{background:var(--chip);color:var(--accent);font-weight:600}
+nav a .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}
+main{margin:52px 320px 0 264px;padding:28px 40px 60px;max-width:940px}
+body.no-notes main{margin-right:264px}
+#notes{position:fixed;top:52px;right:0;bottom:0;width:320px;background:var(--panel);
+  border-left:1px solid var(--line);display:flex;flex-direction:column;z-index:40}
+body.no-notes #notes{display:none}
+#notes h4{margin:12px 14px 6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+#notes textarea{flex:1;margin:0 14px 10px;border:1px solid var(--line);border-radius:10px;
+  background:var(--bg);color:var(--ink);padding:10px;font:13px/1.6 var(--sans);resize:none}
+#notes .row{display:flex;gap:8px;padding:0 14px 12px}
+footer{margin:60px auto 0;max-width:900px;padding:20px 24px;border-top:1px solid var(--line);
+  font-size:14.5px;color:var(--mut);overflow-wrap:break-word;word-break:normal}
+footer strong{color:var(--ink)}
+.tagline{font-family:var(--serif);font-style:italic;font-size:13px;color:var(--mut);margin-left:2px}
+@media(max-width:1050px){.tagline{display:none}}
+.hdisc{font-size:11px;color:var(--mut);margin-left:6px;white-space:nowrap}
+@media(max-width:1250px){.hdisc{display:none}}
+/* content typography */
+.md{font-family:var(--serif);font-size:16.5px;line-height:1.72}
+.md h1,.md h2,.md h3{font-family:var(--serif);line-height:1.25}
+.md h1{font-size:30px;margin:.4em 0 .5em}
+.md h2{font-size:22px;margin-top:1.6em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.md blockquote{margin:1em 0;padding:.6em 1.1em;border-left:3px solid var(--accent);background:var(--panel);
+  border-radius:0 10px 10px 0;color:var(--ink)}
+.md blockquote em{color:var(--mut)}
+.md a{color:var(--accent)}
+.md code{font-family:var(--mono);font-size:.86em;background:var(--chip);padding:1px 5px;border-radius:5px}
+.md table{border-collapse:collapse;width:100%;margin:1em 0;font-family:var(--sans);font-size:13.5px}
+.md th,.md td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.md th{background:var(--panel)}
+.lede{font-size:18px;color:var(--mut);font-style:italic;margin:0 0 1.4em}
+.chip{display:inline-block;font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:10px;
+  background:var(--chip);color:var(--accent);text-decoration:none;border:1px solid var(--line);margin:1px 2px}
+.chip:hover{border-color:var(--accent)}
+.strand{display:inline-block;font-size:12px;font-weight:600;padding:2px 10px;border-radius:12px;
+  text-decoration:none;margin:2px 3px;
+  --tc:var(--accent);
+  background:color-mix(in srgb, var(--tc) 16%, var(--bg));
+  color:color-mix(in srgb, var(--tc) 45%, var(--ink));
+  border:1px solid color-mix(in srgb, var(--tc) 55%, var(--line));}
+.strand:hover{background:color-mix(in srgb, var(--tc) 28%, var(--bg))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:14px 0}
+.card h3{margin:0 0 6px;font-size:17px}
+.muted{color:var(--mut);font-size:13px}
+table.grid{border-collapse:collapse;width:100%;font-size:13px}
+table.grid th{text-align:left;background:var(--panel);border-bottom:2px solid var(--line);
+  padding:7px 10px;position:sticky;top:0;cursor:pointer}
+table.grid td{border-bottom:1px solid var(--line);padding:6px 10px;vertical-align:top;overflow-wrap:anywhere}
+table.grid tr:hover td{background:var(--panel)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.filters input,.filters select{padding:6px 10px;border-radius:8px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:13px}
+.count{font-size:12px;color:var(--mut)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:none;border-radius:9px;
+  padding:7px 14px;font-size:13px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:none;border:1px solid var(--accent);color:var(--accent)}
+.tl{border-left:2px solid var(--accent-soft);margin-left:8px;padding-left:22px}
+.tl .ev{margin:14px 0;position:relative}
+.tl .ev:before{content:'';position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--bg)}
+.tl .ev .d{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:700}
+pre.trans{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;
+  font:12.5px/1.55 var(--mono);white-space:pre-wrap;max-height:520px;overflow:auto}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:90;
+  align-items:center;justify-content:center}
+/* graphics (from Graphics Lab, approved set) */
+.drift .row{display:grid;grid-template-columns:230px 1fr 84px;gap:10px;align-items:center;margin:10px 0;font-size:13px}
+.drift .bar{height:26px;display:flex;border-radius:6px;overflow:hidden}
+.drift .m{background:#5c8ac7}.drift .r{background:var(--accent)}
+.drift .lbl{font-size:13px;line-height:1.4}
+.drift .pct{font-family:var(--mono);font-size:12px;text-align:right;color:var(--mut)}
+.drift .sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 12px;vertical-align:-1px}
+.metric{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}
+@media(max-width:760px){.metric{grid-template-columns:1fr}.drift .row{grid-template-columns:150px 1fr 70px}}
+.metric .q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.metric .tag{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:6px}
+.metric .num{font-family:var(--serif);font-size:38px;line-height:1;color:var(--accent)}
+.metric .doc{font-size:11.5px;color:var(--mut);margin-top:8px}
+.metric .q p{font-size:13px;margin:6px 0 0}
+.verdict{margin:12px 0;font-size:13.5px;border-left:3px solid var(--accent);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0}
+.stepper{display:flex;flex-wrap:wrap;gap:0;margin:14px 0;align-items:stretch}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:12.5px;max-width:240px}
+.step b{display:block;font-size:11px;color:var(--accent);letter-spacing:.06em}
+.arrow{align-self:center;color:var(--accent);font-size:18px;padding:0 8px}
+table.gm{border-collapse:collapse;margin:6px 0}
+table.gm th{font-size:11px;color:var(--mut);font-weight:600;padding:4px 6px;text-align:center}
+table.gm td{width:74px;text-align:center}
+table.gm td.side{font-size:12.5px;padding:4px 10px 4px 0;text-align:left;white-space:nowrap}
+abbr{cursor:help;text-decoration:underline dotted var(--accent)}
+table.gm .dot{display:inline-block;width:22px;height:22px;border-radius:50%;opacity:.28}
+table.gm .dot.on{opacity:1}
+.note{font-size:12px;color:var(--mut)}
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;padding:1px 8px;border-radius:9px;vertical-align:1px}
+.badge.cor{background:#57a773;color:#fff}
+.badge.con{background:#c75c5c;color:#fff}
+.badge.unc{background:#8a857c;color:#fff}
+.badge.mix{background:var(--accent);color:#fff}
+.extnote{font-size:12px;color:var(--mut);border-left:2px solid var(--line);padding:2px 0 2px 10px;margin:4px 0}
+.arcext{font-size:12.5px;padding:8px 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin:10px 0}
+/* graphics: treemap */
+.treemap{position:relative;width:100%;height:420px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);margin:14px 0 6px}
+.treemap .cell{position:absolute;overflow:hidden;padding:6px 8px;font-size:11px;line-height:1.3;color:#fff}
+.treemap .cell b{display:block;font-size:12px}
+.treemap .cell{cursor:pointer}
+.treemap .cell.on{box-shadow:inset 0 0 0 3px var(--accent)}
+/* graphics: era timeline */
+.era-head{display:flex;border-radius:8px;overflow:hidden;min-height:40px;font-size:10.5px;line-height:1.2;color:#fff;margin:14px 0 6px}
+.era-head div{display:flex;align-items:center;justify-content:center;text-align:center;padding:3px 6px;white-space:normal}
+.era-cols{display:flex;align-items:flex-start}
+.era-cols>div{padding-right:20px}
+.era-mini{display:none}
+.era .ev{border-left:3px solid var(--ec,#999);padding:2px 0 2px 14px;margin:12px 0}
+.era .ev .d{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--ec)}
+.era .ev .t{font-size:13.5px}
+@media(max-width:860px){.era-cols{flex-direction:column}
+  .era-mini{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:14px 0 0;color:var(--ec)}}
+/* graphics: chat & email */
+.chatwrap{max-width:660px}
+.bub{margin:8px 0;max-width:75%}
+.bub.me{margin-left:auto}
+.bub .b{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 13px;font-size:13.5px}
+.bub.me .b{background:color-mix(in srgb,var(--accent) 14%,var(--bg))}
+.bub .who{font-size:10.5px;color:var(--mut);margin:0 6px 2px}
+.bub.me .who{text-align:right}
+.csrc{font-size:10.5px;color:var(--mut);margin:3px 6px 0}
+.csrc a{color:var(--accent)}
+.emailcard{background:var(--bg);border:1px solid var(--line);border-radius:12px;max-width:660px;margin:10px 0}
+.emailcard .hd{border-bottom:1px solid var(--line);padding:10px 16px;font-size:12px;color:var(--mut)}
+.emailcard .hd b{color:var(--ink)}
+.emailcard .bd{padding:12px 16px;font-size:14px}
+/* graphics: arc covers */
+.arccover{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 16px}
+.arccover svg{display:block;width:100%;height:auto}
+.arccover .ct{padding:8px 14px;border-top:1px solid var(--line)}
+.lanes{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+#modal.open{display:flex}
+#modal .box{background:var(--bg);border:1px solid var(--line);border-radius:16px;max-width:720px;
+  width:92%;max-height:80vh;overflow:auto;padding:22px 26px}
+#modal textarea{width:100%;height:300px;font:12.5px/1.5 var(--mono);background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:10px;padding:12px}
+.x{float:right;cursor:pointer;font-size:18px;color:var(--mut)}
+@media(max-width:1180px){main{margin-right:264px}body.no-notes main{margin-right:264px}}
+@media(max-width:900px){nav{left:-280px;transition:.2s}nav.open{left:0}main{margin:52px 0 0;padding:20px}
+  #notes{position:fixed;right:-340px;transition:.2s;z-index:60}#notes.open{right:0}}
+</style>
+</head>
+<body>
+<header>
+  <button class="hbtn" id="menuBtn" style="display:none" aria-label="Menu">☰</button>
+  <a class="brand" href="#/home">USAID <em>Files Explorer</em></a>
+  <span class="tagline">Navigating the threads</span>
+  <span class="hdisc">AI-generated analysis · not human-reviewed · educational use · not affiliated with USAID</span>
+  <input id="search" type="search" placeholder="Search the corpus…  (↵)">
+  <button class="hbtn" id="themeBtn" title="Toggle dark/light">◐</button>
+  <button class="hbtn" id="notesBtn" title="Toggle notes pane">✎</button>
+</header>
+<nav id="nav"></nav>
+<main id="main"><div class="md" id="view"></div></main>
+<aside id="notes">
+  <h4>Notes — <span id="notesWhere" class="muted"></span></h4>
+  <textarea id="notesText" placeholder="Your notes for this section live only in this browser. Export anytime."></textarea>
+  <div class="row"><button class="btn ghost" id="notesExport">Export all notes (.md)</button>
+  <button class="btn ghost" id="notesClear">Clear page</button></div>
+</aside>
+<div id="modal"><div class="box"><span class="x" onclick="closeModal()">✕</span><div id="modalBody"></div></div></div>
+<footer>
+  <strong>Disclaimer:</strong> Any content, analysis, commentary, or working hypotheses on this site are
+  AI-generated, have not been checked by a human, and are strictly for entertainment and educational purposes.
+  This site is not affiliated with, endorsed by, or connected to USAID or any government agency.
+  Quoted material belongs to its original sources; primary documents are published by USAID at usaid.gov.
+  <span id="stamp"></span>
+</footer>
+<script src="vendor/marked.min.js"></script>
+<script>
+'use strict';
+/* ============ data ============ */
+const THREADS=[
+ {id:'drift',   name:'Reputational drift', color:'#cc785c', f:[12,13,31,32,37,5],
+  desc:'Counter-disinformation work blending into brand management: ad campaigns whose measurable object was USAID\u2019s own image, polling on USAID\u2019s reputation, and framing that flipped from mission-terms to reputation-terms within eighteen months.'},
+ {id:'secrecy', name:'Secrecy as operating system', color:'#8f7bd8', f:[1,2,4,5,43,36,25],
+  desc:'The Council engineered for deniability: anodyne name, no charter, soft launch, midterms leak-avoidance, Hill scripts — and a 3,400-page production for House Judiciary.'},
+ {id:'platforms',name:'Platform dependency', color:'#5c8ac7', f:[38,39,40,41,42,44],
+  desc:'From the 2013 analytics deal to 2022 takedown asks to the Murthy-era fence: USAID\u2019s work ran through platforms\u2019 goodwill, then through their legal risk. Implementers absorbed the retaliation.'},
+ {id:'language',name:'Language laundering', color:'#57a773', f:[22,33,47,48],
+  desc:'disinformation → MDM → IIR → FIMI; “platform accountability” → “trust and safety strengthening.” Every renamed thing marks a political pressure point.'},
+ {id:'person',  name:'One-person institution', color:'#d4a27f', f:[6,26,45],
+  desc:'A capability built around one coordinator — role, title, and knowledge all personal; her exit triggered a scramble to “extract from your brain.”'},
+ {id:'evidence',name:'Evidence vs. expansion', color:'#c75c5c', f:[14,49,15,11],
+  desc:'NORC\u2019s null results, Kaplan\u2019s 2021 dissent, and “not solvable but manageable” — published honestly, then expanded anyway.'},
+];
+const ARC_PROMPTS=true;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cache={};
+async function jget(n){ if(!cache[n]) cache[n]=await (await fetch('data/'+n+'.json')).json(); return cache[n]; }
+async function mget(n){ const k='md:'+n; if(!cache[k]){ const r=await fetch('content/'+n+'.md'); if(!r.ok) throw new Error('missing '+n); cache[k]=marked.parse(await r.text());} return cache[k]; }
+function chips(ids){return ids.map(i=>`<a class="chip" href="#/finding/F-${String(i).padStart(3,'0')}">F-${String(i).padStart(3,'0')}</a>`).join('')}
+function threadChips(ids){return ids.map(i=>{const t=THREADS.find(t=>t.id===i);return `<a class="strand" style="--tc:${t.color}" href="#/thread/${t.id}">${t.name}</a>`}).join('')}
+/* threads→arcs mapping for connections */
+const ARC_THREADS={1:['platforms'],2:['language','evidence'],3:['secrecy','evidence'],4:['secrecy','person'],
+ 5:['drift','evidence'],6:['platforms','secrecy'],7:['secrecy'],8:['person','secrecy']};
+
+/* ============ challenge prompts ============ */
+function challenge(claim,evidence,title){
+  const ev=(evidence||[]).map(e=>'  • '+e).join('\n');
+  const txt=`You are a skeptical analyst. A research site makes the claim below about USAID's information-integrity programs (2013–2024). Your job is to stress-test it — not to defend it.
+
+CLAIM
+${claim}
+
+EVIDENCE CITED (from documents published by USAID at usaid.gov)
+${ev||'  • (no evidence attached — ask the user to paste the cited passages)'}
+
+TASKS
+1) Steelman the claim: state its strongest supported form in one paragraph.
+2) Attack it: identify overreach, missing context, alternative explanations, and any inference not carried by the evidence.
+3) Falsification: what specific documents or facts, if they existed, would disprove the claim?
+4) Verdict: rate confidence in the claim (low/medium/high) and say precisely what it does and does not establish.
+
+Be specific and quote the evidence when responding. If the evidence is insufficient, say so plainly.`;
+  openModal(`<h3 style="margin-top:0">Challenge: ${esc(title)}</h3>
+  <p class="muted">Paste this prompt into any AI assistant. The evidence travels inside the prompt because the model can't see this site.</p>
+  <textarea id="ptxt">${esc(txt)}</textarea>
+  <p><button class="btn" onclick="copyTxt()">Copy prompt</button> <span id="cpok" class="muted"></span></p>`);
+}
+function copyTxt(){const t=$('#ptxt');t.select();navigator.clipboard.writeText(t.value);$('#cpok').textContent='Copied.';}
+function openModal(html){$('#modalBody').innerHTML=html;$('#modal').classList.add('open');}
+function closeModal(){$('#modal').classList.remove('open');}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+/* challenge buttons: data-challenge carries {c:claim, e:[evidence], t:title} */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-challenge]'); if(!b)return;
+  try{const d=JSON.parse(b.dataset.challenge); challenge(d.c,d.e,d.t);}catch(err){console.error(err)}
+});
+const chalBtn=(claim,ev,title)=>`<button class="btn" data-challenge="${esc(JSON.stringify({c:claim,e:ev,t:title}))}">⚖ Challenge Prompt</button>`;
+function extStatuses(f){const s=new Set();(f.external||[]).forEach(e=>{const x=(e.text||'').toLowerCase();
+  if(x.includes('contest'))s.add('contested');if(x.includes('corroborat'))s.add('corroborated');
+  if(x.includes('uncovered')||x.includes('not located'))s.add('uncovered')});return[...s]}
+function extBadge(f){const s=extStatuses(f);if(!s.length)return '';
+  const label=s.includes('contested')?'externally contested':s.includes('corroborated')?'externally corroborated':s.includes('uncovered')?'no external coverage':'external';
+  const cls=s.length>1?'mix':({'corroborated':'cor','contested':'con','uncovered':'unc'})[s[0]];
+  return `<span class="badge ${cls}" title="${esc(label)} — see External coverage">⚖ ${label}</span>`}
+
+/* ============ notes pane ============ */
+let notesKey='home';
+const nt=$('#notesText');
+function loadNotes(){nt.value=localStorage.getItem('dn-note:'+notesKey)||'';}
+nt.addEventListener('input',()=>localStorage.setItem('dn-note:'+notesKey,nt.value));
+$('#notesClear').onclick=()=>{localStorage.removeItem('dn-note:'+notesKey);loadNotes();};
+$('#notesExport').onclick=()=>{
+  const keys=Object.keys(localStorage).filter(k=>k.startsWith('dn-note:')&&localStorage.getItem(k));
+  const md='# My USAID Files Explorer notes\n\n'+keys.map(k=>`## ${k.slice(8)}\n\n${localStorage.getItem(k)}\n`).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+  a.download='usaid-navigator-notes.md';a.click();
+};
+$('#notesBtn').onclick=()=>document.body.classList.toggle('no-notes');
+loadNotes();
+
+/* ============ theme ============ */
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('dn-theme',t);}
+setTheme(localStorage.getItem('dn-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+$('#themeBtn').onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+
+/* ============ nav ============ */
+function buildNav(){
+  const n=$('#nav');let h='';
+  h+='<h3>Start</h3><a data-r="home" href="#/home">Home</a><a data-r="why" href="#/why">Why this site exists</a><a data-r="sources" href="#/sources" style="color:var(--accent);font-weight:600">&#128506; Evidence &amp; Source map</a>';
+  h+='<h3>The Story</h3><a data-r="story" href="#/story">Master narrative</a>';
+  h+=`<div id="navArcs"></div>`;
+  h+='<h3>Threads</h3>'+THREADS.map(t=>`<a data-r="thread-${t.id}" href="#/thread/${t.id}"><span class="dot" style="background:${t.color}"></span>${t.name}</a>`).join('');
+  h+='<h3>Evidence</h3><a data-r="findings" href="#/findings">Findings registry</a><a data-r="timeline" href="#/timeline">Timeline</a><a data-r="sources" href="#/sources">Sources (459 docs)</a><a data-r="coverage" href="#/coverage">External coverage</a><a data-r="transcripts" href="#/transcripts">Transcripts &amp; video</a>';
+  h+='<h3>Tools</h3><a data-r="glossary" href="#/glossary">Acronyms &amp; glossary</a><a data-r="lab" href="#/lab">Confidence Prompt Lab</a><a data-r="method" href="#/method">Method</a><a data-r="about" href="#/about">About &amp; limits</a>';
+  n.innerHTML=h;
+  jget('arcs').then(arcs=>{
+    $('#navArcs').innerHTML=arcs.map(a=>`<a data-r="arc-${a.n}" href="#/arc/${a.n}">${a.n}. ${esc(a.title)}</a>`).join('');
+  });
+}
+function setActive(r){document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));}
+
+/* ============ graphics helpers (Graphics Lab approved set) ============ */
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);
+  t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const SPANS={1:['Apr 2013','Apr 2021'],2:['Mar 2021','Aug 2023'],3:['Feb 2022','Nov 2022'],
+ 4:['Jun 2022','Dec 2022'],5:['Aug 2022','Oct 2024'],6:['Oct 2023','Sep 2024'],
+ 7:['Jan 2024','Dec 2024'],8:['Dec 3, 2024','Dec 20, 2024']};
+const TPAL={'information-resilience-council':'#8f7bd8','tech-platform-engagement':'#5c8ac7',
+ 'mdm-disinformation':'#c75c5c','drg-digital-democracy':'#57a773','chatlogs':'#cc785c',
+ 'general-correspondence':'#d4a27f'};
+const TFULL={'information-resilience-council':'Information Resilience Council','tech-platform-engagement':'Tech Platform Engagement','mdm-disinformation':'Mis/Dis/Malinformation','drg-digital-democracy':'DRG Digital Democracy','chatlogs':'Chat logs','general-correspondence':'General correspondence','trip-reports':'Trip reports','elections':'Elections','country-regional':'Country & regional','briefers-memos-talking-points':'Briefers & talking points','meetings-events':'Meetings & events','programs-partnerships':'Programs & partnerships','covid-health':'COVID & health','communications-campaigns':'Communications campaigns'};
+function tmWorst(row,w){const s=row.reduce((a,r)=>a+r.v,0),mx=Math.max(...row.map(r=>r.v)),mn=Math.min(...row.map(r=>r.v));
+  return Math.max(w*w*mx/(s*s),s*s/(w*w*mn))}
+function tmSq(items,rect,out){
+  if(!items.length)return;
+  const w=Math.min(rect.w,rect.h);let row=[],i=0;
+  while(i<items.length){const cur=row.concat(items[i]);
+    if(!row.length||tmWorst(cur,w)<=tmWorst(row,w)){row=cur;i++}else break}
+  const s=row.reduce((a,r)=>a+r.v,0);
+  if(rect.w>=rect.h){const cw=s/rect.h;let y=rect.y;
+    for(const r of row){out.push({...r,x:rect.x,y,w:cw,h:r.v/cw});y+=r.v/cw}
+    tmSq(items.slice(i),{x:rect.x+cw,y:rect.y,w:rect.w-cw,h:rect.h},out)}
+  else{const ch=s/rect.w;let x=rect.x;
+    for(const r of row){out.push({...r,x,y:rect.y,w:r.v/ch,h:ch});x+=r.v/ch}
+    tmSq(items.slice(i),{x:rect.x,y:rect.y+ch,w:rect.w,h:rect.h-ch},out)}}
+function coverSVG(n,W=460,H=170){
+  const r=mulberry32(n*7919+13);let s='';
+  const present=ARC_THREADS[n]||[];let firstHit=true;
+  const mTop=16,mBot=30,laneH=(H-mTop-mBot)/(THREADS.length-1);
+  for(let i=0;i<THREADS.length;i++){
+    const th=THREADS[i],isOn=present.includes(th.id);
+    const col=isOn?th.color:'#8a857c',op=isOn?.9:.12,bw=1.4+(th.f||[]).length*.18;
+    const laneY=mTop+i*laneH;
+    let d=`M -10 ${laneY.toFixed(1)}`,x=-10,y=laneY;
+    const segs=3+Math.floor(r()*3);
+    for(let k=0;k<segs;k++){
+      const nx=x+(W+20)/segs*(k+1)*(.85+r()*.3);
+      const ny=Math.max(10,Math.min(H-mBot-6,laneY+(r()-.5)*laneH*.9));
+      const c1x=x+(nx-x)*.4,c1y=y+(r()-.5)*36,c2x=x+(nx-x)*.7,c2y=y+(r()-.5)*36;
+      d+=` C ${c1x.toFixed(1)} ${c1y.toFixed(1)}, ${c2x.toFixed(1)} ${c2y.toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
+      x=Math.min(nx,W+10);y=ny}
+    const doc=isOn&&firstHit;firstHit=false;
+    s+=`<path d="${d}" fill="none" stroke="${col}" stroke-width="${bw.toFixed(2)}" opacity="${op}"${doc?' marker-end="url(#doc'+n+')"':''}/>`}
+  const SP=SPANS[n]||['',''];
+  s+=`<line x1="0" y1="${H-mBot+10}" x2="${W}" y2="${H-mBot+10}" stroke="var(--line)" stroke-width="1"/>
+    <text x="4" y="${H-8}" font-size="10.5" fill="var(--mut)">${SP[0]}</text>
+    <text x="${W-4}" y="${H-8}" font-size="10.5" fill="var(--mut)" text-anchor="end">${SP[1]}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto">
+   <defs><marker id="doc${n}" markerWidth="14" markerHeight="16" refX="7" refY="8" orient="0">
+   <rect x="1" y="1" width="12" height="14" rx="1.5" fill="none" stroke="var(--accent)" stroke-width="1.2"/>
+   <line x1="4" y1="5" x2="10" y2="5" stroke="var(--accent)" stroke-width="1"/>
+   <line x1="4" y1="8" x2="10" y2="8" stroke="var(--accent)" stroke-width="1"/>
+   <line x1="4" y1="11" x2="8" y2="11" stroke="var(--accent)" stroke-width="1"/></marker></defs>${s}</svg>`}
+
+let ACR=null,ACPEND=null;
+async function acrData(){ if(!ACR){ try{ACR=await (await fetch('data/acronyms.json')).json();}catch(e){ACR={acronyms:{},terms:[]}} } return ACR; }
+function enhanceAbbr(rootEl){
+  if(!rootEl)return;
+  if(!ACR){ACPEND=rootEl;return;}
+  const map=ACR.acronyms||{};if(!Object.keys(map).length)return;
+  let budget=80;
+  const keys=Object.keys(map).sort((x,y)=>y.length-x.length);
+  const walker=document.createTreeWalker(rootEl,NodeFilter.SHOW_TEXT);
+  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const k of keys){
+    if(budget<=0)break;
+    const re=new RegExp('\\b'+k.replace(/[&/]/g,'.')+'\\b');
+    for(const node of nodes){
+      if(!node.nodeValue||node.parentNode.nodeName==='ABBR')continue;
+      const m=re.exec(node.nodeValue);
+      if(!m)continue;
+      const after=node.splitText(m.index);
+      after.nodeValue=after.nodeValue.slice(k.length);
+      const ab=document.createElement('abbr');
+      const rec=map[k];
+      ab.title=rec[0]+(rec[1]?' — '+rec[1]:'');
+      ab.textContent=m[0];
+      node.parentNode.insertBefore(ab,after);
+      budget--;break;
+    }
+  }
+}
+async function viewGlossary(){
+  setActive('glossary');
+  const A=await acrData();
+  const rows=Object.entries(A.acronyms).sort((x,y)=>x[0].localeCompare(y[0]));
+  $('#view').innerHTML=`<p class="lede">Decode the corpus</p>
+   <h1 style="font-family:var(--serif)">Acronyms &amp; glossary</h1>
+   <div class="filters"><input id="glq" placeholder="Filter acronyms / terms…"><span class="count" id="glc"></span></div>
+   <div class="md"><h2>Acronyms</h2><table class="grid" id="acrtable"><tr><th>Abbrev</th><th>Expansion</th><th>Note</th></tr>
+   ${rows.map(([k,v])=>`<tr><td><b>${esc(k)}</b></td><td>${esc(v[0])}</td><td class="muted">${esc(v[1]||'')}</td></tr>`).join('')}</table>
+   <h2>Key terms</h2>
+   ${A.terms.map(tm=>`<div class="card"><h3>${esc(tm.t)}</h3><p>${esc(tm.d)}</p>${tm.f&&tm.f.length?chips(tm.f):''}</div>`).join('')}
+   <p class="note">Definitions anchored to the documents carry finding chips. Expansions marked “not expanded in the corpus” could not be verified from the released files — flagged rather than guessed.</p></div>${foot()}`;
+  $('#glq').addEventListener('input',e=>{
+    const q=e.target.value.toLowerCase();
+    document.querySelectorAll('#acrtable tr').forEach((tr,i)=>{
+      if(i===0)return;tr.style.display=!q||tr.textContent.toLowerCase().includes(q)?'':'none'});
+  });
+}
+
+/* ============ views ============ */
+function foot(){return `<footer class="muted" style="font-size:14px">AI-generated analysis · not human-reviewed · educational/entertainment purposes · not affiliated with USAID · verify everything against the cited documents.</footer>`;}
+async function showMd(name,title){
+  $('#view').innerHTML=`<p class="lede">${esc(title)}</p><div class="md"><em>Loading…</em></div>`;
+  $('#view').innerHTML=(title?`<p class="lede">${esc(title)}</p>`:'')+await mget(name)+foot();
+}
+async function viewHome(){ await showMd('home',''); setActive('home'); }
+
+async function viewArc(n){
+  const arcs=await jget('arcs'); const a=arcs.find(x=>x.n===+n);
+  if(!a){$('#view').innerHTML='<div class="md">Arc not found.</div>';return;}
+  setActive('arc-'+n);
+  const th=ARC_THREADS[a.n]||[];
+  const evRefs=[...a.trail.matchAll(/F-(\d{3})/g)].map(m=>+m[1]);
+  const fstats=await findingsData();
+  const cn={corroborated:0,contested:0,uncovered:0};
+  evRefs.forEach(i=>{const f=fstats.find(x=>x.id==='F-'+String(i).padStart(3,'0'));if(f)extStatuses(f).forEach(s=>cn[s]++)});
+  const strip=Object.values(cn).some(v=>v)?`<div class="arcext">⚖ External checks on this arc's findings: ${cn.corroborated?`<b style="color:#57a773">${cn.corroborated} corroborated</b> · `:''}${cn.contested?`<b style="color:#c75c5c">${cn.contested} contested</b> · `:''}${cn.uncovered?`<b style="color:#8a857c">${cn.uncovered} uncovered externally</b>`:''} — full report at <a href="#/coverage">External coverage</a></div>`:'';
+  const bar=`<div style="margin:18px 0">${chalBtn(`Story arc ${a.n}: ${a.title} — ${a.tagline}`,evRefs.map(i=>'F-'+String(i).padStart(3,'0')),`Arc ${a.n}: ${a.title}`)}</div>
+   ${th.length?`<p><strong>Runs through threads:</strong> ${threadChips(th)}</p>`:''}`;
+  let wu=null; try{wu=await mget('arc-'+n);}catch(e){}
+  const cnames=(th||[]).map(id=>THREADS.find(t=>t.id===id).name).join(' · ');
+  const coverHTML=`<div class="arccover">${coverSVG(a.n)}<div class="ct"><div style="font-family:var(--sans);font-size:11px;color:var(--mut)">x-axis = ${SPANS[a.n][0]} → ${SPANS[a.n][1]} · line weight = registry depth · curve wiggle = aesthetic</div><div style="font-family:var(--sans);font-size:11px;margin-top:4px">${(th||[]).map(id=>{const tt=THREADS.find(x=>x.id===id);return `<span style="white-space:nowrap;margin-right:12px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${tt.color};vertical-align:-1px"></span> <span style="color:var(--mut)">${tt.name}</span></span>`}).join('')}</div></div></div>`;
+  const acts=a.acts.split('→').map(s=>s.trim());
+  const stepper=`<div class="stepper">${acts.map((s,i)=>`${i?'<span class="arrow">→</span>':''}<div class="step"><b>ACT ${i+1}</b>${esc(s).replace(/"/g,'')}</div>`).join('')}</div>`;
+  if(wu){ $('#view').innerHTML=`<p class="lede">Story arc ${a.n} of 8</p>`+coverHTML+stepper+strip+wu+bar+foot(); return; }
+  $('#view').innerHTML=`
+   <p class="lede">Story arc ${a.n} of 8</p>
+   <h1 style="font-family:var(--serif)">${esc(a.title)}</h1>
+   ${coverHTML}
+   <div class="md"><p class="lede">${esc(a.tagline)}</p>
+   <div class="card"><h3>Act structure</h3><p>${esc(a.acts)}</p></div>
+   <div class="card"><h3>Evidence trail</h3><p class="muted">${esc(a.trail)}</p>
+   ${evRefs.length?chips(evRefs):''}</div>
+   ${strip}
+   ${bar}
+   <p class="muted">Full write-up (quote-verified) is in production. Everything above is drawn from the analysis registry; every claim is traceable through the findings registry.</p>
+   </div>${foot()}`;
+}
+
+async function findingsData(){return jget('findings')}
+async function viewFindings(){
+  setActive('findings');
+  const fs=await findingsData();
+  $('#view').innerHTML=`
+   <p class="lede">The receipts — every analytic claim, traced to published documents</p>
+   <h1 style="font-family:var(--serif)">Findings registry</h1>
+   <div class="filters"><input id="fq" placeholder="Filter…"><select id="ftheme"><option value="">All themes</option></select>
+   <select id="fthread"><option value="">All threads</option>${THREADS.map(t=>`<option value="${t.id}">${t.name}</option>`).join('')}</select>
+   <select id="fext"><option value="">Any external status</option><option value="corroborated">Externally corroborated</option><option value="contested">Contested</option><option value="uncovered">Uncovered externally</option><option value="none">No external checks yet</option></select>
+   <span class="count" id="fcount"></span></div>
+   <div id="flist"></div>${foot()}`;
+  const sel=$('#ftheme');[...new Set(fs.map(f=>f.theme))].forEach(t=>sel.add(new Option(t,t)));
+  function row(f){return `<details><summary><span class="chip">${f.id}</span> ${esc(f.statement.slice(0,130))}${f.statement.length>130?'…':''} ${extBadge(f)}</summary>
+    <div class="card"><p>${esc(f.statement)}</p>
+    <p class="muted"><strong>Theme:</strong> ${esc(f.theme)}</p>
+    <p><strong>Evidence:</strong></p><ul>${f.evidence.map(e=>`<li class="muted">${esc(e.ref)}${e.doc?` — <a href="${e.official}" target="_blank" rel="noopener">${esc(e.doc)}</a>`:''}</li>`).join('')}</ul>
+    ${f.related.length?`<p><strong>Related:</strong> ${chips(f.related.map(r=>+r.slice(2)))}</p>`:''}
+    ${chalBtn(f.statement,f.evidence.map(e=>e.ref),f.id)}
+    </div></details>`}
+  function draw(){
+    const q=$('#fq').value.toLowerCase(),th=$('#ftheme').value,tid=$('#fthread').value,fx=$('#fext').value;
+    const tids=tid?(THREADS.find(t=>t.id===tid).f.map(i=>'F-'+String(i).padStart(3,'0'))):null;
+    const list=fs.filter(f=>(!q||(f.statement+f.theme+f.id).toLowerCase().includes(q))
+      &&(!th||f.theme===th)&&(!tids||tids.includes(f.id))
+      &&(!fx||(fx==='none'?!(f.external||[]).length:extStatuses(f).includes(fx))));
+    $('#flist').innerHTML=list.map(row).join('')||'<p class="muted">No matches.</p>';
+    $('#fcount').textContent=list.length+' of '+fs.length;
+  }
+  ['#fq','#ftheme','#fthread','#fext'].forEach(s=>$(s).addEventListener('input',draw));draw();
+}
+async function viewFinding(id){
+  const fs=await findingsData();const f=fs.find(x=>x.id===id);
+  if(!f){$('#view').innerHTML='<div class="md">Not found.</div>';return;}
+  const th=THREADS.filter(t=>t.f.includes(+id.slice(2))).map(t=>t.id);
+  $('#view').innerHTML=`<p class="lede"><a href="#/findings">← registry</a></p>
+   <div class="md"><h1><span class="chip">${f.id}</span> ${extBadge(f)}</h1><p>${esc(f.statement)}</p>
+   <p class="muted"><strong>Theme:</strong> ${esc(f.theme)} ${th.length?' · <strong>Threads:</strong> '+threadChips(th):''}</p>
+   <h3>Evidence</h3><ul>${f.evidence.map(e=>`<li>${esc(e.ref)}${e.doc?` — <a href="${e.official}" target="_blank" rel="noopener">${esc(e.doc)}</a>`:''}</li>`).join('')}</ul>
+   ${f.related.length?`<p><strong>Related:</strong> ${chips(f.related.map(r=>+r.slice(2)))}</p>`:''}
+   ${(f.external||[]).length?`<h3>External checks</h3>${f.external.map(x=>`<div class="extnote"><b>${esc(x.phase)}</b> ${esc(x.date)} — ${esc(x.text)}</div>`).join('')}`:''}
+   ${chalBtn(f.statement,f.evidence.map(e=>e.ref),f.id)}</div>${foot()}`;
+  setActive('findings');
+}
+async function viewTimeline(){
+  setActive('timeline');const ev=await jget('timeline');
+  const ERAS=[['2013 — the seed',2013,2018,'#5c8ac7'],['2020–21 — formation',2019,2021,'#57a773'],
+   ['2022 — the watershed',2022,2022,'#8f7bd8'],['2023 — the legal fence',2023,2023,'#d4a27f'],
+   ['2024 — oversight & dissolution',2024,2026,'#c75c5c']];
+  const eraOf=y=>ERAS.find(e=>y>=e[1]&&y<=e[2])||ERAS[0];
+  const cols=[[],[],[],[],[]];
+  for(const e of ev){const y=+((e.date.match(/\d{4}/)||['2020'])[0]);const er=eraOf(y);cols[ERAS.indexOf(er)].push({...e,color:er[3]})}
+  $('#view').innerHTML=`<p class="lede">Anchor documents, 2013–2024 — eras in the thread palette</p>
+   <h1 style="font-family:var(--serif)">Master timeline</h1>
+   <div class="era-head">${ERAS.map(e=>`<div style="background:${e[3]};flex:1">${e[0]}</div>`).join('')}</div>
+   <div class="era-cols">${cols.map((c,i)=>{const e=ERAS[i];return `<div style="flex:1;min-width:0;--ec:${e[3]}">
+     <div class="era-mini" style="--ec:${e[3]}">${e[0]}</div>
+     ${c.map(ev=>`<div class="ev"><div class="d">${esc(ev.date)}</div><div class="t">${esc(ev.event)}</div>
+       <div class="note">${esc(ev.evidence)}</div>
+       ${chips([...ev.evidence.matchAll(/F-(\d{3})/g)].map(m=>+m[1]))}</div>`).join('')}</div>`}).join('')}</div>${foot()}`;
+}
+async function viewSources(){
+  setActive('sources');const docs=await jget('sources');
+  $('#view').innerHTML=`<p class="lede">Every document in the corpus, linked to its official publication</p>
+   <h1 style="font-family:var(--serif)">Sources — ${docs.length} documents</h1>
+   <div class="treemap" id="ctree"></div>
+   <div class="note" style="margin-bottom:6px"><b>How to read:</b> the 459 released documents sit in <b>30 subject folders</b> grouped into 16 areas. Each block is a folder — sized by file count, colored by area, with shades distinguishing sibling folders. <b>IRC</b> = Information Resilience Council, the coordination body the story arcs follow; its 9 folders produced 154 files, the largest set. Hover any cell for the exact folder and count — <b>click a block to filter the list below</b> (click again to clear).</div>
+   <div class="filters"><input id="sq" placeholder="Search title…"><select id="scol"><option value="">All collections</option></select>
+   <select id="skind"><option value="">All types</option><option>pdf</option><option>mp4</option><option>xlsx</option></select>
+   <span class="count" id="scount"></span></div><div id="slist"></div>${foot()}`;
+  const cols=[...new Set(docs.map(d=>d.collection))].sort();
+  cols.forEach(c=>$('#scol').add(new Option(c,c)));
+  (function buildTree(){
+    const counts={};
+    for(const d of docs){counts[d.collection]=(counts[d.collection]||0)+1}
+    const W=916,H=426,tot=Object.values(counts).reduce((a,b)=>a+b,0),k=W*H/tot;
+    const THUES={'information-resilience-council':262,'tech-platform-engagement':210,'mdm-disinformation':8,'drg-digital-democracy':145,'chatlogs':20,'general-correspondence':38,'country-regional':190,'programs-partnerships':280,'meetings-events':95,'briefers-memos-talking-points':55,'covid-health':170,'elections':320,'unclassified':0,'trip-reports':300,'spreadsheets':225,'videos':12};
+    let items=Object.entries(counts).map(([kk,v])=>{
+      const top=kk.split('/')[0];
+      const hue=THUES[top]!==undefined?THUES[top]:([...top].reduce((a,c)=>a+c.charCodeAt(0),0)%360);
+      const hsh=[...kk].reduce((a,c)=>a+c.charCodeAt(0)*7,0);
+      const l=44+(hsh%16);
+      return {v:v*k,label:kk,color:`hsl(${hue} 46% ${l}%)`,top,files:v};
+    }).sort((a,b)=>b.v-a.v);
+    const out=[];tmSq(items,{x:0,y:0,w:W,h:H},out);
+    $('#ctree').innerHTML=out.map(c=>{
+      const parts=c.label.split('/');
+      const area=TFULL[c.top]||c.top;
+      const name=parts.length>1?parts[1]:area;
+      const pc=v=>(v/W*100).toFixed(2)+'%',pr=v=>(v/H*100).toFixed(2)+'%';
+      return `<div class="cell${$('#scol').value===c.label?' on':''}" data-col="${esc(c.label)}" style="left:${pc(c.x)};top:${pr(c.y)};width:${pc(c.w)};height:${pr(c.h)};background:${c.color};box-shadow:inset 0 0 0 1px var(--bg)" title="${esc(c.label)} — ${c.files} files">
+       ${c.w>120&&c.h>44?`<b>${esc(name)}</b><span class="cnt">${c.files} files</span>`:''}</div>`}).join('');
+  })();
+  $('#ctree').addEventListener('click',e=>{
+    const c=e.target.closest('.cell');if(!c||!c.dataset.col)return;
+    $('#scol').value=$('#scol').value===c.dataset.col?'':c.dataset.col;
+    $('#scol').dispatchEvent(new Event('input'));
+    draw();
+  });
+  function draw(){
+    const q=$('#sq').value.toLowerCase(),c=$('#scol').value,k=$('#skind').value;
+    const list=docs.filter(d=>(!q||d.file.toLowerCase().includes(q))&&(!c||d.collection===c)&&(!k||d.kind===k));
+    $('#slist').innerHTML=`<table class="grid"><tr><th>Title</th><th>Collection</th><th>Date hint</th><th>Official</th></tr>`+
+      list.slice(0,400).map(d=>`<tr><td>${esc(d.file)}</td><td class="muted">${esc(d.collection)}</td>
+      <td class="muted">${esc(d.stats.date||'')}</td>
+      <td><a href="${d.official}" target="_blank" rel="noopener">usaid.gov ↗</a></td></tr>`).join('')+
+      `</table>${list.length>400?`<p class="muted">Showing first 400 of ${list.length} — refine the filter.</p>`:''}`;
+    $('#scount').textContent=list.length+' shown';
+    document.querySelectorAll('#ctree .cell').forEach(c=>c.classList.toggle('on',c.dataset.col===$('#scol').value));
+  }
+  ['#sq','#scol','#skind'].forEach(s=>$(s).addEventListener('input',draw));draw();
+}
+async function viewThread(id){
+  const t=THREADS.find(x=>x.id===id);
+  if(!t){$('#view').innerHTML='<div class="md">No such thread.</div>';return;}
+  setActive('thread-'+id);const fs=await findingsData();
+  const list=fs.filter(f=>t.f.includes(+f.id.slice(2)));
+  $('#view').innerHTML=`<p class="lede">Thread</p>
+   <h1 style="font-family:var(--serif)"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${t.color};vertical-align:2px"></span> ${esc(t.name)}</h1>
+   <div class="md"><p>${esc(t.desc)}</p>
+   <h3>Findings in this thread</h3>
+   ${list.map(f=>`<details><summary><span class="chip">${f.id}</span> ${esc(f.statement.slice(0,130))}…</summary>
+     <div class="card"><p>${esc(f.statement)}</p>
+     <ul>${f.evidence.map(e=>`<li class="muted">${esc(e.ref)}${e.doc?` — <a href="${e.official}" target="_blank" rel="noopener">${esc(e.doc)}</a>`:''}</li>`).join('')}</ul>
+     ${chalBtn(f.statement,f.evidence.map(e=>e.ref),f.id)}</div></details>`).join('')}
+   </div>${foot()}`;
+}
+async function viewThreads(){
+  setActive('');
+  const mh='<table class="gm"><tr><th></th>'+Object.keys(ARC_THREADS).map(a=>`<th>Arc ${a}</th>`).join('')+'</tr>'+
+   THREADS.map(t=>{let r=`<tr><td class="side"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${t.color};margin-right:6px"></span><a href="#/thread/${t.id}" style="color:inherit;text-decoration:none">${t.name}</a></td>`;
+     for(const a of Object.keys(ARC_THREADS)){r+=`<td>${ARC_THREADS[a].includes(t.id)?`<span class="dot on" style="background:${t.color}"></span>`:'<span class="dot"></span>'}</td>`}
+     return r+'</tr>'}).join('')+'</table>';
+  $('#view').innerHTML=`<p class="lede">Six strands that run through the whole corpus</p>
+   <h1 style="font-family:var(--serif)">Threads</h1><div class="md">
+   <p class="muted" style="font-size:13px">Dots mark where each thread runs through a story arc:</p>
+   ${mh}
+   ${THREADS.map(t=>`<div class="card"><h3><span class="dot" style="display:inline-block;width:11px;height:11px;border-radius:50%;background:${t.color}"></span> <a href="#/thread/${t.id}">${t.name}</a></h3>
+   <p class="muted">${t.desc}</p><p>${chips(t.f)}</p></div>`).join('')}</div>${foot()}`;
+}
+async function viewTranscripts(){
+  setActive('transcripts');
+  $('#view').innerHTML=`<p class="lede">Three recorded events, transcribed locally, linked to official video</p>
+   <div class="md" id="trmd"><em>Loading…</em></div>
+   <div id="trlist"></div>${foot()}`;
+  $('#trmd').innerHTML=await mget('transcripts');
+  const T=(await (await fetch('data/sources.json')).json()).filter(d=>d.kind==='mp4');
+  const files=await Promise.all(T.map(async d=>{
+    const base=d.file.replace('.mp4','');
+    let txt=null;try{const r=await fetch('data/transcripts/'+base+'.txt');if(r.ok)txt=await r.text();}catch(e){}
+    return {d,txt};
+  }));
+  $('#trlist').innerHTML=files.map(({d,txt})=>`
+   <div class="card"><h3>${esc(d.file.replace('.mp4',''))}</h3>
+   <p><a class="btn" href="${d.official}" target="_blank" rel="noopener">▶ Official video (usaid.gov)</a>
+   ${txt?'<button class="btn ghost" onclick="toggleTrans(this)">Show transcript</button>':'<span class="muted">transcript coming</span>'}</p>
+   ${txt?`<pre class="trans" hidden>${esc(txt.slice(0,20000))}${txt.length>20000?'\n… (truncated — full text in the corpus)':''}</pre>`:''}</div>`).join('');
+}
+function toggleTrans(btn){const p=btn.closest('.card').querySelector('pre');p.hidden=!p.hidden;
+  btn.textContent=p.hidden?'Show transcript':'Hide transcript';}
+async function viewCoverage(){
+  setActive('coverage');
+  const fs=await findingsData();
+  const counts={corroborated:0,contested:0,uncovered:0};const extf=fs.filter(f=>(f.external||[]).length);
+  extf.forEach(f=>extStatuses(f).forEach(s=>counts[s]++));
+  const grp=s=>extf.filter(f=>extStatuses(f).includes(s)).map(f=>`<a class="chip" href="#/finding/${f.id}">${f.id}</a>`).join(' ');
+  $('#view').innerHTML=`<p class="lede">Every claim on this site has been tested against the outside world</p>
+   <h1 style="font-family:var(--serif)">External coverage report</h1>
+   <div class="md"><p>The corpus was swept against journalism, scholarship, and partisan commentary (Dec 2026, phases P1–P6 — see <a href="#/method">Method</a> for the tier/stance protocol). Statuses across the ${fs.length} findings:</p>
+   <div class="card"><p><span class="badge cor">corroborated</span> ${counts.corroborated} findings confirmed by independent sources &nbsp;·&nbsp;
+   <span class="badge con">contested</span> ${counts.contested} findings with an external counter-reading (assessed in the registry) &nbsp;·&nbsp;
+   <span class="badge unc">uncovered</span> ${counts.uncovered} findings with no external coverage located</p>
+   <p><b>Corroborated:</b> ${grp('corroborated')||'—'}</p>
+   <p><b>Contested:</b> ${grp('contested')||'—'}</p>
+   <p><b>Uncovered:</b> ${grp('uncovered')||'—'}</p></div>
+   <h2>The hostile reading, adjudicated</h2>
+   <table class="grid"><tr><th>Claim (from the critical sweep)</th><th>Verdict vs the 459 documents</th></tr>
+   <tr><td>"USAID ran a secret disinformation council"</td><td><b>Conceded.</b> F-004/F-043 document exactly that — it's in our story arcs.</td></tr>
+   <tr><td>"Part of a vast censorship industrial complex targeting Americans"</td><td><b>Contested.</b> The 459 documents show a foreign-only lane, viewpoint-neutrality rules, and zero domestic operations. An independent files-reader (Techdirt, Dec 7, 2026) reached the same conclusion: "no censorship, staff terrified of being called censors."</td></tr>
+   <tr><td>"USAID funded GDI"</td><td><b>Precision required.</b> State/GEC's funding of GDI is documented by others (NY Post, Reason, Cato) but is outside this corpus; no USAID→GDI funding appears in the 459. USAID <i>hosted</i> GDI's pitch and asked a defund question (F-048).</td></tr>
+   <tr><td>"NGO network targeted media"</td><td><b>Partial.</b> TPP content-flagging is documented (F-039/40); the outlet-blacklisting claims are State-era and outside this corpus.</td></tr>
+   <tr><td>"The release was reckless (unredacted)"</td><td><b>Noted.</b> WaPo (Nov 27, 2026) confirms unredacted memos in the public dump — which is why this site preserves redactions exactly and flags personnel privacy.</td></tr></table>
+   <p class="note">Tier system and full log: see <a href="#/method">Method</a>. Negative results are treated as findings too — e.g., the Arc 5 campaigns' claimed outcomes appear in no independent source (F-013).</p></div>${foot()}`;
+}
+async function viewLab(){
+  setActive('lab');
+  $('#view').innerHTML=await mget('lab')+foot();
+}
+
+/* ============ search ============ */
+let sIndex=null;
+async function buildIndex(){
+  if(sIndex)return sIndex;
+  sIndex=[];
+  const pages=['home','story','why','method','about','lab','transcripts','glossary','coverage'];
+  for(const p of pages){try{const md=await (await fetch('content/'+p+'.md')).text();
+    const plain=md.replace(/[#*>`\[\]()]/g,' ');
+    sIndex.push({t:p.charAt(0).toUpperCase()+p.slice(1),route:p==='home'?'#/home':'#/'+p,text:plain});}catch(e){}}
+  const fs=await findingsData();fs.forEach(f=>sIndex.push({t:f.id+' — '+f.statement.slice(0,60),route:'#/finding/'+f.id,text:f.statement+' '+f.theme}));
+  const arcs=await jget('arcs');arcs.forEach(a=>sIndex.push({t:'Arc '+a.n+': '+a.title,route:'#/arc/'+a.n,text:a.tagline+' '+a.acts}));
+  return sIndex;
+}
+$('#search').addEventListener('keydown',async e=>{
+  if(e.key!=='Enter')return;
+  const q=e.target.value.trim();if(q.length<2)return;
+  const ix=await buildIndex();
+  const hits=ix.filter(x=>x.text.toLowerCase().includes(q.toLowerCase())).slice(0,20);
+  openModal(`<h3 style="margin-top:0">Search — ${hits.length} hits for “${esc(q)}”</h3>`+
+   (hits.length?`<ul>${hits.map(h=>`<li><a href="${h.route}" onclick="closeModal()">${esc(h.t)}</a></li>`).join('')}</ul>`
+    :'<p class="muted">Nothing found. Try a shorter term.</p>'));
+});
+
+/* ============ router ============ */
+const R={
+ home:viewHome,story:()=>showMd('story','The master narrative — one arc, eleven years'),
+ why:()=>showMd('why',''),method:()=>showMd('method',''),about:()=>showMd('about',''),lab:viewLab,
+ findings:viewFindings,timeline:viewTimeline,sources:viewSources,transcripts:viewTranscripts,
+ threads:viewThreads,arc:viewArc,finding:viewFinding,thread:viewThread,glossary:viewGlossary,coverage:viewCoverage,
+};
+async function render(){
+  const h=location.hash.replace(/^#\/?/,'');const parts=h.split('/');
+  const fn=R[parts[0]]||viewHome;
+  notesKey=(parts[0]||'home')+(parts[1]?'/'+parts[1]:'');
+  $('#notesWhere').textContent=notesKey;loadNotes();
+  try{await fn(parts[1]);}catch(err){$('#view').innerHTML=`<div class="md"><p>Error: ${esc(err.message)}</p></div>`;}
+  enhanceAbbr($('#view'));
+  window.scrollTo(0,0);
+}
+buildNav();
+acrData().then(()=>{ if(ACPEND){const r=ACPEND;ACPEND=null;enhanceAbbr(r);} });
+fetch('data/meta.json').then(r=>r.json()).then(m=>{const s=document.getElementById('stamp');
+  if(s)s.textContent='Analysis data: '+m.generated+' · '+m.docs+' documents · '+m.findings+' findings.';}).catch(()=>{});
+window.addEventListener('hashchange',render);
+render();
+/* mobile menu */
+const mb=$('#menuBtn');
+if(matchMedia('(max-width:900px)').matches){mb.style.display='inline-block';
+ mb.onclick=()=>$('#nav').classList.toggle('open');
+ document.addEventListener('click',e=>{if(!e.target.closest('#nav')&&!e.target.closest('#menuBtn'))$('#nav').classList.remove('open');});}
+</script>
+</body>
+</html>

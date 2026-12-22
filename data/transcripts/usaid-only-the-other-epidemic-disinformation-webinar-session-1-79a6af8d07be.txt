@@ -1,0 +1,722 @@
+[00:00:00] and just letting you know that we're about to go ahead and get started.
+[00:00:05] And so thank you again for doing that. We really do appreciate it.
+[00:00:10] And so myself, I am Cheyenne, and I am also joined by my colleague, Sujin,
+[00:00:16] who will be doing the co-producing for this session.
+[00:00:20] If you have any audio issues or you can't hear us, please go ahead and put that in the chat box,
+[00:00:24] and we'll be sure to troubleshoot that for you as well.
+[00:00:28] And so with that said, I would like to introduce our session moderator, who is Josh Muckletter,
+[00:00:37] and he is the senior advisor for media and internet freedom at USAID.
+[00:00:42] Over to you, Josh.
+[00:00:43] Thanks, Cheyenne.
+[00:00:45] Thanks, Sujin.
+[00:00:46] And thanks, everyone, for showing up.
+[00:00:48] I'm just about to share my screen with you.
+[00:00:53] So just give me a holler when you can see my presentation
+[00:01:02] slides.
+[00:01:07] Looks good, Josh.
+[00:01:09] Great, thanks.
+[00:01:10] So thanks, everyone, for joining today.
+[00:01:12] Good morning, good evening from wherever you're joining from.
+[00:01:16] This webinar will talk about the very, very basic parts
+[00:01:20] of disinformation.
+[00:01:21] And hopefully, it'll get you interested in taking
+[00:01:24] a look at the disinformation primer, which we are really
+[00:01:27] pleased to launch.
+[00:01:28] and we'll circulate at the end of the webinar.
+[00:01:31] The primer goes deeper into the mechanics of disinformation,
+[00:01:35] the academic research around disinformation,
+[00:01:37] and I hope is going to give practical advice
+[00:01:40] on how to get started on your thinking
+[00:01:43] around programming against disinformation,
+[00:01:46] especially in the DRG space, but not only.
+[00:01:50] And I'll also, over the course of the webinar,
+[00:01:52] be referring to a bunch of reports
+[00:01:54] and articles and documentaries,
+[00:01:56] and we'll be sharing the links
+[00:01:57] those after if you're interested in learning more. And I want to mention that this information happens
+[00:02:03] on a range of issues. I think we've seen a lot of it recently on COVID. We've seen it on 5G. We
+[00:02:11] see it playing out in conflicts. And for the DRG space, most commonly we see it around elections.
+[00:02:18] And this webinar, I'm going to focus mostly on elections, but that said, the tactics and
+[00:02:25] strategies for disinformation is similar across different manifestations of
+[00:02:29] disinformation, although the motivations might be different. So I'm going to start
+[00:02:35] with a story, and the story begins over four years ago about an influencer on
+[00:02:40] American right-wing social media called Jenna Abrams. And this is her
+[00:02:45] Twitter page on the slide. And Jenna Abrams seems to be a young,
+[00:02:49] attractive woman, and she put out posts on Twitter that include many
+[00:02:54] relatable tweets about the Kardashians, about her haircuts, her issues with punctuation,
+[00:03:02] and her racism. And she had 70,000 followers and was an influential pro-Trump voice on
+[00:03:08] social media during the 2016 election campaign season. And her tweets were quoted in the
+[00:03:14] mainstream media on the BBC, on CNN, in the Washington Post, in the New York Times
+[00:03:21] by over 40 U.S. journalists, and she was retweeted by Republican politicians and celebrities.
+[00:03:28] And although Jenna Abrams seemed like your typical American young woman, she wasn't,
+[00:03:36] because Jenna Abrams was neither American nor Republican.
+[00:03:39] In fact, she didn't even exist.
+[00:03:42] She was the creation of a team of Russians operating in St. Petersburg.
+[00:03:48] Jenna Abrams featured prominently in the Senate Intelligence Committee report on Russian active
+[00:03:53] measures and interference in the 2016 election. Her story begs the question for all of us,
+[00:04:01] what can you believe in the world behind the screen? Because on the internet, nobody knows
+[00:04:07] you're a dog. So the year after the 2016 election, Collins dictionary named fake news
+[00:04:18] the word of the year. But I would argue that fake news is not a useful term to describe
+[00:04:23] disinformation and that fake news is actually a term that authoritarian politicians around the
+[00:04:30] world use to dismiss information that they find inconvenient. By definition, disinformation is the
+[00:04:37] deliberate use of false information to mislead people. And a more nuanced definition that I
+[00:04:44] really like is that disinformation like propaganda is the purposeful use of non-rational argument
+[00:04:52] to undermine a political ideal, inflame social division, or engender political cynicism.
+[00:05:00] So around the world we're increasingly seeing more actors, whether they are domestic political
+[00:05:06] parties or foreign states, using social media to influence public opinions and beliefs.
+[00:05:11] And when you look at social media activity, especially around the time of elections, it's
+[00:05:17] likely you will see many things that are not genuine.
+[00:05:20] And we're going to break down some of the common steps that are used for spreading
+[00:05:24] disinformation.
+[00:05:28] So can anyone tell me what is a bot?
+[00:05:34] And if you notice on the activities icon, which is the circle square and triangle that
+[00:05:39] there should be a notification there to enter the poll.
+[00:05:43] go ahead and click on the poll and I will display the results and say some of the things
+[00:05:48] that we have. So right now we have about seven votes for an account that is run by computers.
+[00:05:57] We have 15 votes for 21 votes. You all are moving very quickly. 24 votes and about nine
+[00:06:03] votes for an account that is not a real person. Continues to going up. We still have an account
+[00:06:12] that is run by computers that perform straightforward tasks as the leader with about 46 votes.
+[00:06:19] Okay that's awesome. So actually bots indeed are accounts that are run by computers and they
+[00:06:26] perform straightforward tasks. This might involve following a prominent politician for example
+[00:06:33] to make them seem like they have a greater support base because bots can give a synthetic
+[00:06:38] boost in popularity. And since their computer operated, they can pump out what looks like
+[00:06:44] genuine positive feedback at a very fast pace. And they can also share or retweet content and
+[00:06:50] they can help it go viral. And I actually found it really interesting to know that
+[00:06:56] this is something that you can actually pay for. Can you guess how much it costs to buy bots?
+[00:07:02] And that question was just posed in the chat, just waiting for it.
+[00:07:14] We have response cheap, $20, Ness to nothing, $2, $5, $10 and a half, 50 cents.
+[00:07:25] You guys are pretty close to it.
+[00:07:27] It's really cheap and it's really easy.
+[00:07:30] I just went on Google and I typed in, I want to buy tweets and anyone can buy likes
+[00:07:36] or retweets.
+[00:07:37] a bunch of services. So here there was one where it was like a dollar for 50. So someone actually
+[00:07:44] said like two cents there or you know five cents. You're really close. And so you know once I can
+[00:07:51] buy the amount of likes or retweets I want in a day or two I'll see a bunch of fake automated
+[00:07:57] accounts or bots engage with my content to generate those likes or retweets that I bought
+[00:08:03] and make me look really popular and those and so those purchase tweets will make me look popular
+[00:08:10] and help me spread my message um get my message some momentum and i think this is just an
+[00:08:16] interesting illustration in this slide that when you look at some of the most popular figures
+[00:08:20] that we see on twitter we actually don't really know how large their authentic genuine following
+[00:08:27] is, even for major politicians or entertainers.
+[00:08:31] And now you can see that this chart is a little bit
+[00:08:34] dated because you'll see Donald Trump on it,
+[00:08:37] and he has been kicked off of Twitter for about a month now.
+[00:08:42] But there are estimates that at the time he was on Twitter
+[00:08:46] that only 63% of his followers were real people,
+[00:08:50] and anywhere between 30% to 50% of the accounts following
+[00:08:54] him were fake.
+[00:08:57] So another way to spread disinformation is to manipulate the algorithm. So what does
+[00:09:06] manipulating the algorithm mean? So I'm going to ask you this. Take a look at these two images
+[00:09:13] and could you guess which one would get more virality? Is it the cute cat on the left
+[00:09:21] or is it the proud boys with their tiki torches shouting racist and anti-semitic
+[00:09:26] Logans and Charlotte Bell on the right. And if you notice another poll is also launched and you
+[00:09:33] could go ahead and enter the poll by clicking on activities tab and so right now we have the image
+[00:09:42] on the right the angry oh they're about they're tied right now and as they keep moving forward
+[00:09:48] we do have the image of the mob pulling in with 24 votes 26 votes. And people are writing
+[00:09:54] some thoughtful comments in the chat, which is really interesting. And so, you know, definitely
+[00:10:04] there's some nuance there in terms of what would get more engagement and which the algorithm
+[00:10:12] might privilege. But, you know, I just put this out there that given the way that the algorithms
+[00:10:18] on social media work. They probably most likely will favor the content on the right. And data
+[00:10:27] scientists have learned that emotional content, but emotional content, especially if it evokes
+[00:10:33] fear, disgust, or outrage, is what tends to go viral on our social media platforms.
+[00:10:39] Because social media thrives on paleolithic and primal emotions. And this was the conclusion
+[00:10:46] of a famous 2018 MIT study that showed that false information, quote, diffuse significantly
+[00:10:55] farther, faster, deeper, and more broadly than the truth.
+[00:11:00] And this suggests that people are more likely to share false stories for their novelty,
+[00:11:05] and especially when, as the MIT study says, when they inspire fear, disgust, and surprise
+[00:11:11] in their replies.
+[00:11:13] So we know that lies laced with anger and hate spread faster online than authentic true
+[00:11:20] news stories because of the algorithms.
+[00:11:25] And finally, the third way to spread disinformation is through professional trolls.
+[00:11:32] So anyone want to just venture, what does it mean to troll?
+[00:11:36] All right.
+[00:11:48] The question was just posted in chat.
+[00:11:50] have some great answers, bait people, why Sushimi is bullying his rampant, incite anger
+[00:11:56] and fear.
+[00:11:57] So yeah, I get a sense that people are not strangers to trolls here.
+[00:12:07] Great answers.
+[00:12:08] So trolls tend to be real people sitting behind their computer and engaging in conversations
+[00:12:16] with real people online.
+[00:12:19] They tend to be negative and mean.
+[00:12:22] They also tend to target particular people, particular communities, and harass, bully,
+[00:12:29] prey on them, and they do this in order to make people feel unsafe, to make people feel
+[00:12:35] unwilling to participate in conversations about politics online.
+[00:12:39] So a lot of the answers people hear are spot on correct.
+[00:12:44] But the thing about trolls is that they are real people, and as real people, they
+[00:12:48] the potential to have a bigger impact and to argue their point, to recruit people to
+[00:12:54] their cause, and even to organize events. So when you have a fake account out there
+[00:13:00] like Jenna Abrams, Jenna Abrams was able to spread tailored messages to thousands
+[00:13:07] of people and that can have real consequences. So we have these three ways of spreading
+[00:13:12] disinformation. We've got bots manipulating the algorithm and professional trolls. And so next I'm
+[00:13:20] going to pull up a couple of case studies to see what this is going to look like when they're
+[00:13:26] used all together in a disinformation campaign. And the first case study is from the Philippines
+[00:13:35] from their 2016 elections. And this is a case that's often called patient zero for campaigning
+[00:13:41] using social media manipulation. First a few details about the Philippines.
+[00:13:46] Filipinos are the most active social media users
+[00:13:49] in the world and the average Filipino spends approximately
+[00:13:53] 10 hours and two minutes online daily and four of those hours are spent on
+[00:13:59] social media alone. So social media is really important
+[00:14:03] there. In 2016 there were national elections
+[00:14:09] and the winner, Rodrigo Duterte, he ran an incendiary elections campaign, promising to
+[00:14:17] rid the country of its narcotics problem. And he was quoted as saying, there are 3 million
+[00:14:23] drug addicts, and I'd be happy to slaughter them. And this was one of the main messages
+[00:14:28] of his very aggressive campaign.
+[00:14:34] I'm laughing because of Sarah Swift's comment.
+[00:14:39] So journalists from the Philippine media outlet Rappler
+[00:14:43] such as Maria Ressa saw what was happening
+[00:14:46] before the elections and track what was happening online
+[00:14:49] which they characterized as weaponizing the internet.
+[00:14:55] Social media would be filled with content
+[00:14:57] that looks like this.
+[00:14:59] And just take a moment to look at this post.
+[00:15:03] The image is horrifying.
+[00:15:07] The text discredits human rights defenders
+[00:15:11] and journalists.
+[00:15:12] It calls journalists, prostitutes,
+[00:15:17] and it supports Duterte
+[00:15:19] and his battle against drugs and crime.
+[00:15:24] However, the average viewer would not be able to tell
+[00:15:29] but the photo is actually not from the Philippines.
+[00:15:32] It's from Brazil.
+[00:15:36] And this wasn't just the work
+[00:15:37] of a couple of uncoordinated actors.
+[00:15:40] It was a campaign with a full social media arsenal
+[00:15:46] using everything, bots, trolls, fake accounts,
+[00:15:50] influencers in a toxic mix.
+[00:15:53] And just to reply to one of the comments before,
+[00:15:56] people were paid to do this
+[00:15:58] and President Duterte's campaign manager admitted to it.
+[00:16:03] And this slide actually shows an org chart,
+[00:16:06] the network of paid initiatives
+[00:16:09] that included real people or influencers
+[00:16:11] with millions of followers who supported Duterte.
+[00:16:14] It was coupled with bots and fake accounts
+[00:16:17] that were able to gain Facebook's algorithms.
+[00:16:20] And it included an army of real people,
+[00:16:23] trolls supporting the operation
+[00:16:25] who the Philippine media called sock puppets.
+[00:16:29] So this decentralized network
+[00:16:32] also included overseas Filipino workers.
+[00:16:38] So using nationals and other countries
+[00:16:40] turned the online campaign
+[00:16:41] into a 24-hour operation flooding the zone.
+[00:16:45] And there were also signs emerging
+[00:16:47] that it was more than just Philippines living overseas
+[00:16:51] who were meddling from abroad.
+[00:16:53] foreign powers such as Russia may have been involved as well.
+[00:16:58] Some of the bots involved in this campaign
+[00:17:01] were controlled by Russia.
+[00:17:02] For example, there was one particular bot
+[00:17:05] that was used by Russians in Spain
+[00:17:07] to support the Catalan independence movement
+[00:17:10] and then was being used in the Philippines.
+[00:17:12] This bot, when active during Spain's referendum,
+[00:17:15] was constantly retweeting Russian government news
+[00:17:18] sites like Russia Today, RT, and Sputnik,
+[00:17:21] basically spreading Russian propaganda.
+[00:17:24] And digital forensic investigators who exposed these bots
+[00:17:28] found that months later,
+[00:17:30] this bot had shifted to tweeting about the Philippines.
+[00:17:33] And a lot of the content that that bot started to share
+[00:17:37] aimed to sow distrust in Philippines independent media.
+[00:17:41] And we know that the Duterte administration
+[00:17:45] and his communications team had been trained in Russia
+[00:17:48] on information dissemination.
+[00:17:51] And on top of that, the UK-based Cambridge Analytica
+[00:17:56] was working in the Philippines for years
+[00:17:58] before their presidential election.
+[00:18:00] And for those who don't know and haven't seen the great hack
+[00:18:04] documentary on Netflix, which I strongly recommend,
+[00:18:07] Cambridge Analytica was the UK-based political consultancy
+[00:18:11] firm that was shuttered after a former employee, Chris
+[00:18:15] Wiley, photographed here, famous for his pink hair
+[00:18:20] and author of this book blew the whistle on their tactics to use military-grade psychological
+[00:18:28] operations online to influence political behavior and elections around the world.
+[00:18:34] And the Philippines had always been Cambridge Analytica's test site because it was an English
+[00:18:40] speaking country and it had a weak rule of law so there'd be no consequences and high
+[00:18:47] social media use. And they used to call at Cambridge Analytica, they called the Philippines
+[00:18:53] an ideal petri dish to experiment with their campaigning methodologies. And the documentary
+[00:18:58] again is called The Great Hack. So when their campaigning methodologies worked, they would,
+[00:19:05] as Wiley said, port their methodologies to other countries. When all of this was
+[00:19:12] happening in 2016 in the Philippines, local journalists, for example, Maria Ressa from
+[00:19:19] Rappler, tried to raise attention to this problem, especially trying to get the attention
+[00:19:24] of Facebook, as well as get the attention of other countries as well. But at the
+[00:19:28] time, few listened. But then this same problem surfaced in elections processes in countries
+[00:19:36] around the world in 2016,
+[00:19:39] most visibly in the UK with Brexit
+[00:19:42] and then the U.S. with their presidential election.
+[00:19:47] And what we found is that no country,
+[00:19:50] regardless of how mature its democracy
+[00:19:53] or how developed or wealthy it was, seemed to be immune.
+[00:19:57] And I just wanted to add and end this case study
+[00:20:01] with a note that since Duterte took office
+[00:20:05] In June 2016, Duterte has carried out a war on drugs
+[00:20:12] that's led to the deaths of over 12,000 Filipinos to death.
+[00:20:16] And most of them are from the urban poor.
+[00:20:18] And it just recalls to me this saying from Voltaire
+[00:20:22] that certainly anyone who has the power
+[00:20:25] to make you believe absurdities
+[00:20:27] has the power to make you commit atrocities.
+[00:20:30] Just to make a note that the impact of disinformation
+[00:20:33] can have all kinds of devastating real-world consequences
+[00:20:38] on a society.
+[00:20:42] The next case I wanted to talk about
+[00:20:44] of coordinated social media manipulation
+[00:20:46] is from Northern Nigeria.
+[00:20:48] And I think this is just an interesting contrast
+[00:20:50] because this is a context where fewer people
+[00:20:53] have online access.
+[00:20:55] But social media manipulation, it shows,
+[00:20:59] can extend beyond the internet
+[00:21:01] and that even someone without the internet
+[00:21:04] doesn't have to be spending hours surfing online
+[00:21:07] or on social media to be a victim
+[00:21:10] or to be manipulated by it.
+[00:21:13] In such an environment, you might hear a story somewhere
+[00:21:17] and then hear it from your pastor in church
+[00:21:19] or in a sermon making reference to that story,
+[00:21:22] for example, and then you might believe it.
+[00:21:25] So this case study comes from the Center for Democracy
+[00:21:28] and Development in Abuja, Nigeria,
+[00:21:31] which does election monitoring.
+[00:21:33] And the Center for Democracy and Development's case
+[00:21:36] shows how social media was used to tap
+[00:21:38] into deeply held cultural beliefs
+[00:21:42] to influence public opinion.
+[00:21:45] And in these elections in 2019,
+[00:21:47] it was around cultural beliefs,
+[00:21:51] cultural aversion to homosexuality.
+[00:21:54] So in the 2019 elections in Nigeria,
+[00:21:58] former president, former vice president,
+[00:22:01] Atiku Abubakar was the main challenger
+[00:22:04] to incumbent president Muhammadu Buhari.
+[00:22:07] And the most successful disinformation campaign
+[00:22:10] working against Abubakar's candidacy
+[00:22:13] was that of the fact that he was supported
+[00:22:16] by a gay rights group.
+[00:22:18] And so this campaign was specifically targeted
+[00:22:21] to voters in the more conservative Northern Nigeria.
+[00:22:25] And the story was made and tailored on WhatsApp,
+[00:22:28] Facebook, Instagram for what they called
+[00:22:31] soldiers of mouth in Northern Nigeria.
+[00:22:34] The soldiers of mouth would take information
+[00:22:37] from social media, and then they would go
+[00:22:39] from house to house, knock on doors
+[00:22:42] to tell people about this so-called news.
+[00:22:45] In this way, rumors that were first circulated
+[00:22:48] on social media were able to spread into off screen
+[00:22:52] and off the grid communities
+[00:22:54] through the use of these messengers.
+[00:22:56] And so it's kind of like gossip,
+[00:22:59] which has a long story tradition,
+[00:23:01] especially in pastoral environments,
+[00:23:04] but it's not quite like gossip
+[00:23:06] because these folks were actually doing a job.
+[00:23:10] They were paid to go from home to home
+[00:23:12] to tell people this story.
+[00:23:14] And this particular gossip had real impact on voters.
+[00:23:18] And so this whole scenario,
+[00:23:22] scenario, it comes from Center for Democracy and Development. And according to them, this story
+[00:23:30] resonated in northern Nigeria so that even on elections day, there were reports that people
+[00:23:35] who were seen to be voting for Abu Bakr were dragged off and asked, why would you vote for
+[00:23:41] somebody who's been supported by gay rights activists? The strategy was also used, spread
+[00:23:47] rumors of violence aimed at frightening off voters from casting their ballot. And as Nigeria
+[00:23:53] has a young demographic and high unemployment, there were many people who could be recruited
+[00:23:59] into the ranks of soldiers of mouth because they could get paid anywhere between a hundred
+[00:24:04] to a thousand dollars for spreading these rumors. And after those elections, the Nigerian
+[00:24:10] government said that it would start regulating online activity. The government pretty much said
+[00:24:15] that no responsible government in its right mind would want the activities of social media
+[00:24:20] capable of creating such chaos in the country. And the Senate took up a social media bill,
+[00:24:25] which is very controversial. And there's some questions that I want us to think about,
+[00:24:30] and we'll talk about at the end of this, is to whether or not we want governments getting
+[00:24:36] involved in free speech online, and also to think about what's the difference between free
+[00:24:42] speech and fair comments and something more insidious like online manipulation.
+[00:24:48] And this phenomenon is happening more and more in more countries and it's growing more
+[00:24:53] sophisticated. And the Oxford Internet Institute, which puts out a survey every year, published its
+[00:24:59] annual inventory of organized social media manipulation last month. And their main
+[00:25:05] conclusions was that organized social media manipulation campaigns operated in 81 countries
+[00:25:11] last year and that's up from 70 countries in 2019. And that global misinformation is being produced
+[00:25:19] on what they say is an industrial scale by governments, PR firms, and political parties.
+[00:25:28] So what are we to do? So the first step to combating disinformation is to monitor,
+[00:25:35] identify, and expose it. So if you're a USAID officer in the field and you're concerned about
+[00:25:42] this issue, you want to make sure that in your programming, there's this kind of research capacity.
+[00:25:47] This is the kind of work that think tanks, academic departments, specialized CSOs, and
+[00:25:54] specialized media do as well. These organizations track this information online and they expose the
+[00:26:03] tactics used to amplify them. And part of what they do is bot and troll hunting, which is
+[00:26:09] finding out who's behind the bot or the troll and finding out what their motivations are.
+[00:26:14] And the thinking behind that is that if you saw a person on the street like this fellow wearing
+[00:26:20] the bag over his head and he was coming up to you and going on about a crazy conspiracy theory,
+[00:26:26] would you believe them? Probably not. And the standard shouldn't be any different online.
+[00:26:33] So just some basic, really basic stuff about how you identify a bot and troll.
+[00:26:42] So finding a bot is actually pretty straightforward.
+[00:26:45] Generally, there are three qualities in the social media account that indicate if something is a bot or not.
+[00:26:50] And that's activity, anonymity, or amplification.
+[00:26:55] So activity means...
+[00:26:57] You're muted, Josh.
+[00:27:08] Sorry. I don't know how that happened.
+[00:27:12] Can you hear me now?
+[00:27:17] Yes.
+[00:27:20] So I'll go back and just start.
+[00:27:23] For activity, that's about how often an account will post.
+[00:27:29] And if an account posts once or twice a day, then it's probably normal.
+[00:27:34] But if it's posting 1,000 times a day, then it looks suspicious
+[00:27:38] because the maximum a human person can post is somewhere between 50 to 100 times a day.
+[00:27:44] and that's if you're really active.
+[00:27:47] Anonymity refers to whether an account
+[00:27:49] has any kind of personal identifying features
+[00:27:52] like a name, a photograph, some biographical details.
+[00:27:57] And then the third issue, amplification,
+[00:27:59] refers to whether the account
+[00:28:01] is posting its own authored content,
+[00:28:03] whether all it does is share other people's content
+[00:28:06] and retweet stuff,
+[00:28:08] like the box that I was gonna buy
+[00:28:11] to make myself look popular.
+[00:28:13] And I'm just gonna put out an account.
+[00:28:17] It's clearly a bot.
+[00:28:19] And just ask folks to tell me,
+[00:28:23] what do you think is wrong with it
+[00:28:24] based on those three principles
+[00:28:26] of activity anonymity and amplification?
+[00:29:02] I'm seeing from the response there
+[00:29:05] that people can recognize a bot pretty much.
+[00:29:11] I like that.
+[00:29:12] That name looks hard to pronounce.
+[00:29:16] Good.
+[00:29:17] actually pointed out like how many followers it has, like if it has few followers but
+[00:29:22] follows a lot more, that's oftentimes an indication for a bot. And we'll share out
+[00:29:27] some documentation about more detailed work about how to find a bot. And additionally,
+[00:29:33] you know, a lot of the researchers have created a bot archive as well, especially of that,
+[00:29:39] for example, that Philippine bot that I mentioned before that was actually controlled
+[00:29:43] by the Russians. Digital forensic researchers actually archive these things for future use to
+[00:29:48] track how their activity changes over time. So finding a bot is pretty easy. Identifying a troll,
+[00:29:59] this is a lot trickier. And you need to be able to tell whether the post being shared looks
+[00:30:06] like it was written by a human being. So if you see spelling mistakes in there, does it reply
+[00:30:12] to people? Is it having a conversation or an argument like a human person would? Because
+[00:30:19] they're human, trolls are more difficult to spot, and social networks are having a hard
+[00:30:25] time to identify them and take them down. And I just see the question in there about
+[00:30:29] whether or not Twitter can identify the bots, and increasingly they can, and I'll
+[00:30:33] get to that in a moment. You know, because both Facebook and Twitter have come under
+[00:30:39] a lot of pressure to police their sites, both for bots and for trolls. But I just wanted
+[00:30:44] to point out that slight nuance difference in finding a bot is a lot easier than finding
+[00:30:50] the troll because trolls seem and are actually controlled by humans. And I just wanted
+[00:30:58] to point out that these were findings in the 2018 Senate Intelligence Committee report
+[00:31:04] that concluded, that talked about
+[00:31:07] the major Russian influence operation
+[00:31:09] targeting the U.S. election in 2016,
+[00:31:12] and that that Russian operation was running accounts
+[00:31:15] on Twitter, on Instagram, on Facebook.
+[00:31:18] It was building up tens of thousands of real followers,
+[00:31:23] and it was posting a lot of polemic content.
+[00:31:26] And the report conclude that it seemed
+[00:31:28] that the social media platforms
+[00:31:29] were asleep at the wheel at the time,
+[00:31:32] because essentially you could create a Twitter account,
+[00:31:36] pretend to be an American like Jenna Abrams,
+[00:31:40] run it from a Russian mobile phone and phone number
+[00:31:44] and get away with it.
+[00:31:46] So social media companies have been a big part
+[00:31:50] of the problem.
+[00:31:52] And they're also trying to be more
+[00:31:54] of a part of the solutions.
+[00:31:57] And some of them are taking new approaches
+[00:31:58] to mitigate the spread of disinformation
+[00:32:00] on their platforms to help users recognize trolls.
+[00:32:04] And this is an effort from last year
+[00:32:09] that I wanted to put up.
+[00:32:10] It's a recent effort on Facebook
+[00:32:12] that provides more transparency about Facebook pages,
+[00:32:16] especially if it's a page
+[00:32:17] that has a certain high number of followers,
+[00:32:20] you'll see where the account is run from.
+[00:32:22] And now you can look at the page and say,
+[00:32:24] okay, this page claims to be
+[00:32:27] from an American political news junkie,
+[00:32:30] But actually, it's run from North Macedonia.
+[00:32:33] And then you should ideally come to the conclusion
+[00:32:36] that this is inauthentic behavior
+[00:32:38] and might be part of a disinformation campaign.
+[00:32:42] Or here, Twitter actually has cracked down
+[00:32:46] on bot activity and large scale automation.
+[00:32:48] And there's actually increasingly more AI generated ways
+[00:32:54] to determine whether a bot is a bot or not.
+[00:32:58] In fact, the program is called a bot or not.
+[00:33:00] And in the past, people were able to automate lots of accounts
+[00:33:05] to do the same thing at the same time.
+[00:33:07] But in the last two years, Twitter has cracked down on that.
+[00:33:10] And that's why you sometimes see major figures,
+[00:33:14] for example, the former president
+[00:33:18] complaining about how their following numbers dropped.
+[00:33:21] And a lot of that is really just Twitter
+[00:33:23] kind of taking out what they've
+[00:33:25] determined to be inauthentic behavior on the platform.
+[00:33:30] So these are some small efforts, they're tweaks to clean up social media.
+[00:33:37] But if you're like me, it feels a little too little and too late.
+[00:33:45] And so we're starting to see the extent, some extent governments are stepping in to
+[00:33:51] provide a clearer framework about how social media should operate in their countries.
+[00:33:56] And this is really tricky and something many of us are seeing in countries where
+[00:34:00] we work when governments are getting involved. So this is one initiative to create an International
+[00:34:08] Grand Commission on Fake News, which is an inter-parliamentary group from about 10 different
+[00:34:13] countries which are discussing coordinated responses to disinformation. And the countries
+[00:34:19] that are included in this grand committee are the U.S., Estonia, France, Australia,
+[00:34:27] UK, Sweden, and the Republic of Georgia. And most of these countries are democracies with robust
+[00:34:34] traditions of respect for freedom of speech. So on the one hand, the intervention of the state
+[00:34:44] is welcome, but in some cases has been met with caution, which is the subject of a debate and
+[00:34:52] discussion that I'd like to open up to this group. And that is essentially, should we let
+[00:35:00] governments regulate speech online? And there are two things that I just want to put out there.
+[00:35:08] As people who care about democracy and freedom of speech in our societies are concerned about
+[00:35:13] disinformation. And that's the question, are we heading into territory? We're actually
+[00:35:18] we're going to legitimize governments stifling free speech. And just to keep in mind, if you
+[00:35:22] empower a democratic government to take down stuff which is happening online,
+[00:35:27] how do you make sure that you don't empower undemocratic governments to do the same thing?
+[00:35:32] So some of the recent examples of this is in Germany, which create this law that they call
+[00:35:38] NetzDG. And in Germany, they have even before the internet, some regulations around speech,
+[00:35:45] for example, on hate speech and Holocaust denial. And the NetzDG law requires social media
+[00:35:52] to take down content that is deemed illegal or hate speech in German legislation within 24 hours.
+[00:35:59] But at the same time, we know that there's fiercely undemocratic governments that are
+[00:36:04] watching very carefully and they see the German precedent and seek to do something similar,
+[00:36:10] to effectively censor their own opposition, silence their critical journalists, and then say,
+[00:36:16] hey, look, we're just basing our laws on what those people in the West are doing as well.
+[00:36:20] So I'm going to pause here, open it up for folks to get their opinions and enrich the
+[00:36:26] conversation. And, you know, I'd like to use most of the rest of our time for discussion,
+[00:36:32] but I also saw that there are a ton of questions that I kind of blasted through,
+[00:36:39] and I want to give time to answer that. But, you know, because I think we have people on the
+[00:36:45] line from all over the world, I would like to hear about your experiences where you're seeing
+[00:36:50] this kind of legislation happening, what kind of responses you're seeing, whether or not you
+[00:36:56] think it's a good idea or not. And so maybe let's start with that, and then I can
+[00:37:01] get into some questions. Actually, if you want to speak, I mean, I know it's hard to sort
+[00:37:22] of type things into the side. But also if you want to go on mic and talk from a country
+[00:37:32] with some country experience or just be polemical, please raise your hand and we'll call on you.
+[00:37:47] I just want to mention John's interesting point there. I'm not sure if you need the government
+[00:37:52] to police speech online, but we also need to give in blanket immunity to tech companies for
+[00:37:57] what's on their platform. So it's a good point. But just to know that, you know, every country has
+[00:38:11] its own kind of cultural and legislative frameworks for what's acceptable public speech. So this is
+[00:38:22] super complicated. Adrian has a really good point. Can the standard for government regulation
+[00:38:34] be somewhat aligned with that of the legal standard for hate speech and incitement? Great
+[00:38:40] point and thank you. And I think increasingly what we're starting to see is that international
+[00:38:47] human rights standards are increasingly being used as a framework for those legal standards.
+[00:39:01] That's a good point of departure, and it's a good start. It's problematic to have tech companies,
+[00:39:12] police content. Yes, they have a lot of power. I saw in the comment earlier, which I didn't
+[00:39:18] really respond to like if people have been tracking in Australia. Australia news producers
+[00:39:26] are in a battle with Facebook right now. News producers want Facebook to pay for their content
+[00:39:36] appearing on the platform and so what Facebook has done is just prevented anyone from in Australia
+[00:39:43] sharing any news on the platform. And whether or not that's right or wrong, I think one of the
+[00:39:49] amazing things that that shows is just how much power these platforms have. Do we feel comfortable
+[00:39:57] with that amount of power in the hands of a platform? Adam says, can you speak to the
+[00:40:11] emerging understanding that the challenge is one that actually requires the engagement of
+[00:40:14] government civil society industry? So Adam, that's fantastic. And I actually think that
+[00:40:20] multi-stakeholderism is really one of the strongest approaches that we're starting to see emerge.
+[00:40:32] And I wonder, Adam, if you might want to follow up with that, if you know of any initiatives
+[00:40:37] in any of the countries that you work in to kind of do that.
+[00:40:44] Yeah, there's a new initiative in Ukraine, a disinformation hub that's looking
+[00:40:51] in collaboration with some of those
+[00:40:54] that are kind of on the front edge of this thinking
+[00:40:57] to try to figure out how to solve the problem.
+[00:41:02] Essentially, the question comes from the fact
+[00:41:04] that the incentives to not engage in this
+[00:41:09] are so strong across all the various players, right?
+[00:41:14] If a politician is going to gain following
+[00:41:17] by speaking in ways that are just truthful,
+[00:41:22] it's very, very difficult to dissuade them.
+[00:41:24] If the tech platforms and media make money
+[00:41:28] off of the spreading of content that is not truthful,
+[00:41:33] then it's very difficult to dissuade them.
+[00:41:36] Similarly, getting civil society to step up into the space
+[00:41:39] and act as a model of authority
+[00:41:41] when those two others are so incredibly incentivized
+[00:41:45] not to participate is difficult.
+[00:41:48] So you actually need to be able to step back
+[00:41:51] from the problem and say, okay,
+[00:41:54] these are all of the players involved,
+[00:41:56] we need to address this systemically, we can't.
+[00:41:58] So content moderation by itself is not going to work.
+[00:42:03] And then the other significant piece of all of this
+[00:42:06] is us and our own brains and our inability
+[00:42:11] to increasingly discern what is true and not.
+[00:42:13] Don't blame the victim here.
+[00:42:15] You're blaming the victim.
+[00:42:16] No, I'm just joking.
+[00:42:18] But no, I just wanted to circle back
+[00:42:20] to something that you said before
+[00:42:22] and something that I said before,
+[00:42:23] noted how the Senate report on Russian active measures
+[00:42:27] had said that it seemed like the social media players
+[00:42:31] were asleep at the wheel.
+[00:42:33] And I feel like it's an interesting point
+[00:42:35] that they made that because it sort of shifts the blame
+[00:42:38] on the social media platforms
+[00:42:40] when actually the Senate never regulated as well.
+[00:42:43] And someone had mentioned section 230
+[00:42:46] and reforming section 230.
+[00:42:48] I mean, there's a lot of talk about it,
+[00:42:50] but they haven't actually done anything.
+[00:42:52] And they haven't gone deeper into,
+[00:42:54] not just the law, but even regulation.
+[00:42:57] So it's not just like the Senate,
+[00:42:59] it's the regulatory bodies as well.
+[00:43:01] And that's just in the US.
+[00:43:03] So even talk about other countries as well
+[00:43:05] and their own, the culture of their legislative
+[00:43:09] and regulatory bodies, which may be different
+[00:43:13] or may be more functional or less functional than ours,
+[00:43:18] that definitely complicates the issue.
+[00:43:27] So there's an interesting comment here from Myra
+[00:43:31] about international definitions of free speech
+[00:43:33] versus hate speech and seditious speech
+[00:43:36] and also education of consumers,
+[00:43:37] which is just an interesting point
+[00:43:39] because it talks about education of consumers
+[00:43:42] I kind of dismissed Adam there. And I actually want to say that I completely agree with it that,
+[00:43:48] you know, educating consumers is really important. Increased media literacy,
+[00:43:54] increased digital literacy is a good in and of itself. I don't know that it's going to solve
+[00:43:59] it all. But, you know, also, I feel like it's a lot to expect that the responsibility is fully
+[00:44:08] on the consumer. Christopher Wiley, who I think has a lot of really interesting things
+[00:44:15] to say about the way the social media platforms work, talks about how social media is completely
+[00:44:21] unregulated and that everything in his house, his toaster, is more regulated. If you have
+[00:44:28] a toaster, that toaster and the manufacturer of that toaster has been regulated so that
+[00:44:34] each time you make toast, it doesn't set your house on fire.
+[00:44:38] And I think that would be a similar point
+[00:44:40] to make with social media is that
+[00:44:42] it just hasn't really been tested.
+[00:44:49] And you could be testing it more,
+[00:44:53] looking at the algorithms.
+[00:44:55] It's something I, it's dealt with a little bit more
+[00:44:57] in the primer is that the algorithms
+[00:45:00] are kind of allowing this stuff to surface.
+[00:45:03] The algorithms are designed to privilege engagement
+[00:45:06] and heat and these different kinds of emotions. The algorithms are not incentivized to privilege
+[00:45:14] truth. I don't know if that's even possible to make an algorithm privilege truth so that you
+[00:45:23] see more truth in your newsfeed. And truth is a really debatable, debated topic in our very
+[00:45:31] relativistic and polarized environments. But still, you know, should it be privileging the
+[00:45:40] emotions that it's privileging now? Is that intrinsic to the algorithms? I mean, algorithms
+[00:45:45] are created by people. So, you know, that doesn't necessarily have to be. And there
+[00:45:52] was also a comment there by Tashvi about supporting independent media and fact-based media.
+[00:45:57] And I have to say that I'm a huge supporter of this.
+[00:46:01] And in the disinfo primer,
+[00:46:02] I think we kind of really make a pitch
+[00:46:05] that you support fact-based information,
+[00:46:11] because if that's a void,
+[00:46:15] I'm sure disinformation is going to fill it.
+[00:46:17] And one of the early things that we're starting to see
+[00:46:20] from this recent issue in Australia,
+[00:46:25] where news is banned from the Facebook platform
+[00:46:28] is that now you're starting to see a lot of
+[00:46:33] kind of pages for fake news and anti-vaccination pages
+[00:46:38] are really aggressively trying to get the attention
+[00:46:43] of Australian news consumers on the Facebook platform.
+[00:46:52] So I'm just scrolling down through a lot of
+[00:46:58] Um also, you know, so i'm going to scroll through a couple of these and try to respond as best and
+[00:47:03] bring these up for discussion but shachi actually brings up the really interesting
+[00:47:07] thing about requiring social media platforms to hire digital forensics experts and actual
+[00:47:11] media representatives so there's some teeth behind policing content on their platforms
+[00:47:16] and to some degree um they are funding a fair amount of this work um external but um from
+[00:47:25] a lot of what we're learning of the experience of those think tanks that are doing the forensics
+[00:47:33] is that Facebook isn't really sharing a lot of their data. They're not showing
+[00:47:41] exactly who's engaging with a lot of the disinformation and that really leaves a huge
+[00:47:49] blind spot. But I think what gets at the crux of that issue is that there's just not enough
+[00:47:56] transparency as to how these platforms are working and what these algorithms are. I do
+[00:48:04] encourage you in the countries where you work, if there is a disinformation problem in your
+[00:48:10] context or around an election, to look at the Facebook transparency pages. There's some
+[00:48:15] information there. They'll tell you when there's a coordinated and authentic campaign online and
+[00:48:23] that they've taken it down, but that's really it's kind of after the fact and it's not enough.
+[00:48:28] I think we kind of want to see a little bit more about how their algorithms work and subject
+[00:48:35] those algorithms to more audits. And that's some of the interesting suggestions that people are
+[00:48:40] calling for for reform is to kind of create like, you know, a test bed, a sandbox to really
+[00:48:47] see how those algorithms are operating in a particular context. And really, you know,
+[00:48:53] because that content that we see in a lot of ways is really just the tip of the iceberg.
+[00:48:57] That's like the outcome when we see really bad, harmful disinformation spreading, but
+[00:49:05] It's really that deeper level that's completely opaque to regulators, to citizens who want
+[00:49:12] to get involved to better understand what are the forces driving that misinformation to
+[00:49:19] spread and reach so many, so many people.
+[00:49:25] Richard puts out there that the financial sector has enforced know your client regulations
+[00:49:29] for financial institutions to encourage transparency in financial transactions in an attempt
+[00:49:34] to identify suspicious, illicit financial transactions.
+[00:49:37] Could this type of know your client user approach
+[00:49:40] be applied in some way to social media companies
+[00:49:42] to promote more transparency on these sites
+[00:49:45] in an effort to identify bots, trolls, et cetera,
+[00:49:47] that are driving disinformation on the sites?
+[00:49:50] I think this is a really interesting point.
+[00:49:53] There's a lot of talk about getting rid of anonymity
+[00:49:58] on social media platform,
+[00:50:00] which may seem like a solution,
+[00:50:02] but it also opens up a whole set of new problems.
+[00:50:08] If you are a dissident that wants to post
+[00:50:13] in a really dangerous environment, in a war zone,
+[00:50:16] in a strict authoritarian regime,
+[00:50:22] you might not wanna use your real name
+[00:50:25] and you might not necessarily trust the platforms
+[00:50:29] with sharing that information.
+[00:50:32] But I do think that, you know, a lot,
+[00:50:33] there's probably a lot more around anti-corruption work
+[00:50:39] that could be used in solving some of these problems,
+[00:50:45] especially overseas.
+[00:50:47] And one of actually the interesting ideas put out there
+[00:50:51] that I've seen is the use
+[00:50:52] of the Foreign Corrupt Practices Act.
+[00:50:54] Well, actually, first, one of the things is, you know,
+[00:50:57] a little more transparency in advertising around elections.
+[00:51:04] And that's a practice that's being adopted
+[00:51:06] in a lot of places where Facebook
+[00:51:10] particularly has gotten involved.
+[00:51:12] In Taiwan, they create an open registry
+[00:51:16] of who was buying ads.
+[00:51:18] But that doesn't necessarily account
+[00:51:20] for all the organic content
+[00:51:21] or the people who don't disclose.
+[00:51:25] But the Foreign Corrupt Practices Act
+[00:51:28] is just an interesting case
+[00:51:30] because it is what the U.S. designed in the 70s
+[00:51:38] to prevent bribery and corruption,
+[00:51:41] which was seen as detrimental to U.S. foreign policy.
+[00:51:46] And if our U.S. foreign policy is,
+[00:51:51] as we work at USAID to promote democracies,
+[00:51:55] promote good electoral processes,
+[00:52:00] maybe to promote vaccination,
+[00:52:03] you could say that the effects
+[00:52:06] of what these platforms are doing
+[00:52:08] is working counter to US foreign policy
+[00:52:11] and that we might need some kind of thinking
+[00:52:15] about that in when we're regulating these platforms.
+[00:52:19] So I just wanted to throw that out there.
+[00:52:22] A lot of recommendations for Social Dilemma.
+[00:52:27] Thank you, Nicole.
+[00:52:31] What are emerging best practices being deployed by USAD missions around the world to combat
+[00:52:36] disinformation?
+[00:52:37] Well, I know that our producers are going to soon share out the disinformation primer,
+[00:52:45] which actually includes sections on some promising practices that we're seeing at
+[00:52:51] different missions around USAID, and it's a start.
+[00:52:58] And I think that this is probably gonna,
+[00:52:59] this primer is gonna need to be updated
+[00:53:01] towards the end of the year as more programs
+[00:53:04] and activities go online.
+[00:53:07] But there's also some really practical guidance
+[00:53:09] in there about what are the things you need to think
+[00:53:12] about if you're going to design an activity
+[00:53:17] to counter disinformation.
+[00:53:20] and a lot of questions, and I know that our producers are going to drop a link to a survey,
+[00:53:30] and I don't think I'm going to get to all the questions right now, but we are going to save
+[00:53:35] them, and I will attempt to respond to most of them in a follow-up email to participants,
+[00:53:43] where I hope to refer to links to articles and materials to respond to these issues,
+[00:53:50] as well as the sections of the primer that are addressing a lot of the questions that we're
+[00:53:58] talking about. I'm encouraging you all to, and I know USAD folks are really busy, but just the
+[00:54:05] fact that you've spent an hour today talking about this with me shows to me that you really
+[00:54:11] care about it. So I encourage you to try and read the primer. It's a little bit of a lengthy
+[00:54:18] document, but we try to keep it engaging and in a month's time we would have a follow-up webinar
+[00:54:25] where we can actually dig deep into some of these topics that are surfacing in this discussion.
+[00:54:34] We also want to hear your feedback on the primer. It's the first effort of its type for
+[00:54:39] USAID and we want to refine it and tailor it to make it more responsive to your demands and your
+[00:54:49] needs. This is an evolving problem disinformation. This primer is something we started working on
+[00:54:59] over a year ago and we've had to continually update it as new research comes. And even in
+[00:55:06] in the time that I started preparing this webinar,
+[00:55:09] a lot of things have changed.
+[00:55:12] And you're starting to see a lot more aggressive takedowns
+[00:55:15] of major political figures.
+[00:55:17] So I think that in a month's time,
+[00:55:20] we'll have a really interesting
+[00:55:21] and maybe even different conversation.
+[00:55:23] And we just wanna remain engaged with you
+[00:55:27] to see how we can respond to your questions
+[00:55:30] and your needs and that we're able to program
+[00:55:33] more effectively in the field.
+[00:55:37] Thanks.

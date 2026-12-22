@@ -1,0 +1,327 @@
+{
+ "acronyms": {
+  "AA": [
+   "Assistant Administrator",
+   ""
+  ],
+  "A/AID": [
+   "Acting Administrator",
+   ""
+  ],
+  "ADS": [
+   "Automated Directives System",
+   "USAID's internal policy repository (the 'Resilience Leadership Council' collision of 2022 lives in it)"
+  ],
+  "B/IO": [
+   "Bureaus and Independent Offices",
+   "how USAID refers to its internal units collectively"
+  ],
+  "CDDRO": [
+   "Chief Digital Democracy and Rights Officer",
+   "Vera Zakem's title from Jan 2023 (verified from her briefer signature block)"
+  ],
+  "CN": [
+   "Concept Note",
+   "early funding-proposal document; the Murthy-era guidance told staff to avoid buzzwords in CNs"
+  ],
+  "DA": [
+   "Deputy Administrator",
+   "Isobel Coleman during this period"
+  ],
+  "DGB": [
+   "Disinformation Governance Board",
+   "DHS body dismantled in a press firestorm, May 2022 — the founding fear of the IRC (F-001)"
+  ],
+  "DDI": [
+   "Center for Democracy, Development, and Innovation",
+   "the DRG center's successor name"
+  ],
+  "DRG": [
+   "Democracy, Rights and Governance",
+   "USAID bureau/center owning this portfolio"
+  ],
+  "E&E": [
+   "Europe and Eurasia",
+   "USAID regional bureau where much of the MDM money sat (72% of 2021 funding)"
+  ],
+  "FIMI": [
+   "Foreign Information Manipulation and Interference",
+   "the European/interagency successor term to 'disinformation'"
+  ],
+  "FOIA": [
+   "Freedom of Information Act",
+   "route by which internal documents enter the public record"
+  ],
+  "GC": [
+   "General Counsel",
+   "USAID's legal office; issued the social-media-contact FAQs after Missouri v. Biden"
+  ],
+  "GDI": [
+   "Global Disinformation Index",
+   "UK-based ratings organization; presented 'adversarial narratives' inside USAID, Jan 2022 (F-048)"
+  ],
+  "GEC": [
+   "Global Engagement Center",
+   "State Department's disinformation coordinator — USAID's interagency rival for the portfolio (F-003)"
+  ],
+  "HCTM": [
+   "Human Capital and Talent Management",
+   "USAID office"
+  ],
+  "HSD": [
+   "Hate Speech and Disinformation",
+   "mission-level usage; IRC minutes call the HSD/MDM split 'twin-speech' (F-022)"
+  ],
+  "IIR": [
+   "Information Integrity and Resilience",
+   "the portfolio's renamed framing from 2022 onward (F-022)"
+  ],
+  "IM": [
+   "Information Memorandum",
+   "formal briefing memo to agency leadership"
+  ],
+  "IPC": [
+   "Interagency Policy Committee",
+   "working-level interagency body; the first one 'met an untimely end'"
+  ],
+  "IRC": [
+   "Information Resilience Council",
+   "USAID's coordination body, Aug 2022 – Dec 2024 (F-004, F-025)"
+  ],
+  "KER": [
+   "not expanded in the corpus",
+   "program-review identifier (KER II MDM program review, Aug 2023)"
+  ],
+  "LAC": [
+   "Latin America and the Caribbean",
+   "USAID bureau"
+  ],
+  "LPA": [
+   "Legislative and Public Affairs",
+   "USAID bureau; ran the House Judiciary document production"
+  ],
+  "MCC": [
+   "Millennium Challenge Corporation",
+   "US foreign-assistance agency (Nepal case study)"
+  ],
+  "MDM": [
+   "Misinformation, Disinformation, and Malinformation",
+   "the portfolio's core term, 2020–2022; defined in the Primer (F-015)"
+  ],
+  "NDI": [
+   "National Democratic Institute",
+   "democracy implementer; its Libya staff were doxxed on Facebook (F-039)"
+  ],
+  "NSC": [
+   "National Security Council",
+   "White House policy coordination"
+  ],
+  "NSM": [
+   "National Security Memorandum",
+   "the draft interagency policy that collapsed over domestic-vs-foreign (F-035)"
+  ],
+  "OE": [
+   "Operating Expenses",
+   "USAID's core agency funding, distinct from program funds"
+  ],
+  "OKR": [
+   "Objectives and Key Results",
+   "goal framework; Agency IIR OKRs presented Sept 2023 (F-007)"
+  ],
+  "OTI": [
+   "Office of Transition Initiatives",
+   "USAID's fast-moving program office; home of the 2013 Facebook deal and the Primer"
+  ],
+  "PAC": [
+   "Policy Advisory Council",
+   "absorbed the IRC as a sub-committee in Dec 2024 (F-025)"
+  ],
+  "PLR": [
+   "Policy, Learning, and Resources",
+   "USAID policy bureau (successor to PPL); chosen Dec 2024 as the IRC's 'lower profile' home"
+  ],
+  "PPL": [
+   "Policy, Planning and Learning",
+   "PLR's predecessor name"
+  ],
+  "RIF": [
+   "Reduction in Force",
+   "the Feb 23, 2025 notice that replaced the usaid.gov homepage"
+  ],
+  "SBU": [
+   "Sensitive But Unclassified",
+   "handling marking on many released documents"
+  ],
+  "SMM": [
+   "Senior Management Meeting",
+   "agency leadership meeting where the IRC was quietly announced"
+  ],
+  "TDY": [
+   "Temporary Duty",
+   "official travel (the 2022 EE trip that seeded the IRC)"
+  ],
+  "TPP": [
+   "Trusted Partner Program",
+   "Meta's vetted-NGO content-flagging program; Internews' critical report went unanswered (F-039)"
+  ],
+  "ToU": [
+   "Terms of Use",
+   "Facebook's platform rules in the 2013 analytics deal"
+  ],
+  "USG": [
+   "United States Government",
+   ""
+  ],
+  "EUR/ACE": [
+   "State — Bureau of European and Eurasian Affairs / assistance-coordination office",
+   "co-author of the $358M / 72–28 funding analysis (F-003)"
+  ],
+  "SEC": [
+   "not expanded in the corpus",
+   "USAID office appearing in IRC co-chair and distribution lists"
+  ],
+  "ODT": [
+   "not expanded in the corpus",
+   "new office 'being designed' in the 2024 reorg; considered as an IRC home"
+  ],
+  "BCL": [
+   "not expanded in the corpus",
+   "office identifier on Zakem's 2023 briefing documents"
+  ]
+ },
+ "terms": [
+  {
+   "t": "Misinformation / Disinformation / Malinformation (MDM)",
+   "d": "The Primer's foundational triad: misinformation is false information shared without intent to deceive; disinformation is deliberately created to deceive; malinformation is genuine information deployed to harm (e.g., the doxxing of USAID staff).",
+   "f": [
+    15
+   ]
+  },
+  {
+   "t": "Information Integrity and Resilience (IIR)",
+   "d": "The renamed framing from 2022 onward: 'integrity' for healthy information environments, 'resilience' for the capacity of societies and the agency to withstand manipulation. Each rename marks a political pressure point.",
+   "f": [
+    22
+   ]
+  },
+  {
+   "t": "Platform accountability",
+   "d": "2021 USAID webinar framing: defining standards for technology companies and 'press[ing] them from the outside to change.' The phrase disappears from the record by Aug 2023.",
+   "f": [
+    47,
+    49
+   ]
+  },
+  {
+   "t": "Trust and safety strengthening",
+   "d": "The Aug 2023 replacement vocabulary for platform-facing work in program reviews — the same year the Murthy injunction redrew agency-platform contacts.",
+   "f": [
+    33,
+    41
+   ]
+  },
+  {
+   "t": "Adversarial narratives",
+   "d": "GDI's ratings concept — coordinated narratives that undermine trust in institutions. Presented inside USAID's own speaker series with a US partisan outlet as the example.",
+   "f": [
+    48,
+    46
+   ]
+  },
+  {
+   "t": "Trusted Partner Program (TPP)",
+   "d": "Meta's program allowing vetted NGOs (IFES, Internews) to flag content. Internews' critical report on it went unanswered by Meta while USAID watched.",
+   "f": [
+    39
+   ]
+  },
+  {
+   "t": "Cross Check / inclusion list",
+   "d": "Meta vetting programs referenced in USAID/Belarus' plan to route independent media around enforcement flags.",
+   "f": [
+    40
+   ]
+  },
+  {
+   "t": "Prebunking",
+   "d": "Preemptive debunking of expected narratives. USAID's own evidence review flagged it as 'controversial' — it was scaled anyway.",
+   "f": [
+    14
+   ]
+  },
+  {
+   "t": "Reputation-building campaigns",
+   "d": "The Campaigns Report's own description of the four-country ad program: $299,000 'to boost and place digital ads' promoting USAID's image.",
+   "f": [
+    31,
+    32,
+    37
+   ]
+  },
+  {
+   "t": "Bright spots",
+   "d": "Campaign strategy of advertising in countries where USAID looked good (Kenya → Serbia → Nepal → Solomon Islands).",
+   "f": [
+    13
+   ]
+  },
+  {
+   "t": "Viewpoint neutral / threat-actor neutral",
+   "d": "Post-Murthy constraints: USAID work 'must be viewpoint neutral' and cannot 'categoriz[e] all negative views of USAID's work as misinformation.'",
+   "f": [
+    41
+   ]
+  },
+  {
+   "t": "Sub-PAC",
+   "d": "The IRC's final form: a sub-committee of the Policy Advisory Council — coordination retained, authority never granted.",
+   "f": [
+    25
+   ]
+  },
+  {
+   "t": "Soft launch",
+   "d": "The IRC's quiet start, Aug 19, 2022 — the same morning its first $50k ad pilot was funded.",
+   "f": [
+    5
+   ]
+  },
+  {
+   "t": "Deputies Committee (DC) / IPC",
+   "d": "The interagency hierarchy where the disinformation portfolio fight played out: the DC deadlock of Mar 2022 killed the first NSM draft.",
+   "f": [
+    35
+   ]
+  },
+  {
+   "t": "Strategic communications",
+   "d": "The State/DoD lane USAID said was not its job — while its own campaigns ran influencer partnerships, paid amplification, and polling on USAID's image.",
+   "f": [
+    3,
+    31
+   ]
+  },
+  {
+   "t": "Twin-speech",
+   "d": "Documented in IRC minutes: missions using 'HSD' while headquarters used 'MDM' for the same problem — the definition-migration theme in miniature.",
+   "f": [
+    22
+   ]
+  },
+  {
+   "t": "Doxxing",
+   "d": "Publishing personal information to endanger. Documented against USAID staff in Kazakhstan (Russian media) and NDI staff in Libya (Facebook).",
+   "f": [
+    3,
+    39
+   ]
+  },
+  {
+   "t": "Infodemic",
+   "d": "WHO-era term for the COVID information flood; gave the 2021 webinar series ('The Other Epidemic') its name and the Primer its audience.",
+   "f": [
+    47
+   ]
+  }
+ ]
+}

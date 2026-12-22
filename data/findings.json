@@ -1,0 +1,1296 @@
+[
+ {
+  "id": "F-001",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "The Feb 2022 interagency NSM collapsed over domestic-vs-foreign disinfo, and the DHS \"Disinformation Governance Board\" backlash is the named cause.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/White Paper_ USAID_s Efforts…",
+    "doc": "White Paper_ USAID_s Efforts & Activities to Address MDM.pdf",
+    "official": "https://www.usaid.gov/files/White%20Paper_%20USAID_s%20Efforts%20%26%20Activities%20to%20Address%20MDM.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/fbs-5i-mdm-response…",
+    "doc": "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "official": "https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/3i. IM on Digital Democracy Update June 2023",
+    "doc": "3i. IM on Digital Democracy Update June 2023 (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/3i.%20IM%20on%20Digital%20Democracy%20Update%20June%202023%20%286.9.23%29.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-002",
+   "F-016"
+  ],
+  "external": [
+   {
+    "phase": "P4",
+    "date": "2026-12-21",
+    "text": "Techdirt independently documents the DGB-trauma psychology ('staff terrified of being called censors') — our F-001 framing corroborated from outside."
+   }
+  ],
+  "ext_status": [
+   "corroborated"
+  ]
+ },
+ {
+  "id": "F-002",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "The IRC was deliberately kept secret at launch to avoid domestic-politics contamination (\"do not intend to publicly announce the IR Council at this time\").",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/White Paper_…",
+    "doc": "White Paper_ USAID_s Efforts & Activities to Address MDM.pdf",
+    "official": "https://www.usaid.gov/files/White%20Paper_%20USAID_s%20Efforts%20%26%20Activities%20to%20Address%20MDM.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-001"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-003",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "USAID claimed co-ownership of the foreign-disinfo portfolio on program dollars: 72% of 2021 E&E media/MDM funding ($358M) vs State 28%.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/fbs-5i-mdm-response…",
+    "doc": "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "official": "https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/3a-im-…february-22-2022",
+    "doc": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "official": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-016"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-004",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "The IRC was designed to be \"fundamentally informal\" as a compromise (\"'council' is the compromise term that Isobel supports\"), with no staff or org-chart placement.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/Re_ Informal write-up of mis_dis_malinformation proposal",
+    "doc": "Re_ Informal write-up of mis_dis_malinformation proposal.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Informal%20write-up%20of%20mis_dis_malinformation%20proposal.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/White Paper_…",
+    "doc": "White Paper_ USAID_s Efforts & Activities to Address MDM.pdf",
+    "official": "https://www.usaid.gov/files/White%20Paper_%20USAID_s%20Efforts%20%26%20Activities%20to%20Address%20MDM.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-005"
+  ],
+  "external": [
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "C-tier press (Right Side News, Dec 2025) independently confirms the Council charter and its MDM/reputational-risk framing — see analysis/external/RESEARCH_LOG.md."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-005",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "Power personally accelerated the IRC (\"Please move fast\"); soft launch with DA Coleman Aug 19, 2022; Kenya ad pilot funded ($50k) the same morning.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/a-aid-feedback-on-drg-mdm-memo",
+    "doc": "a-aid-feedback-on-drg-mdm-memo-196e4164da5b.pdf",
+    "official": "https://www.usaid.gov/files/a-aid-feedback-on-drg-mdm-memo-196e4164da5b.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ Meeting today with AA's on MDM",
+    "doc": null,
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-004",
+   "F-019"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-006",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "The CDDRO role was built around one person, fast (Sr Advisor May 2022 → IRC coordinator late 2022 → first CDDRO Jan 2023 → presenting Agency-wide OKRs Sept 2023), and her job title was changed \"due to some risk factors.\"",
+  "evidence": [
+   {
+    "ref": "or:drg-digital-democracy/fwd-new-senior-advisor…",
+    "doc": "fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pdf",
+    "official": "https://www.usaid.gov/files/fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:trip-reports/Fwd_ TDY…",
+    "doc": "Fwd_ TDY to EE region for Senior Advisor Vera Zakem.pdf",
+    "official": "https://www.usaid.gov/files/Fwd_%20TDY%20to%20EE%20region%20for%20Senior%20Advisor%20Vera%20Zakem.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/re-mdm-leaders-in-usg-external",
+    "doc": "re-mdm-leaders-in-usg-external-flagged-a5a1e1181c47.pdf",
+    "official": "https://www.usaid.gov/files/re-mdm-leaders-in-usg-external-flagged-a5a1e1181c47.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-007"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-007",
+  "theme": "Institutional origins & politics of the IRC",
+  "statement": "Resource precarity underneath institutional ambition: IRC coordinator's first trip cost-shared by two missions; $10.04M ask (Dec 2022); \"volunteer fire department\" complaint; three funding scenarios.",
+  "evidence": [
+   {
+    "ref": "or:trip-reports/Fwd_ TDY to EE region…",
+    "doc": "Fwd_ TDY to EE region for Senior Advisor Vera Zakem.pdf",
+    "official": "https://www.usaid.gov/files/Fwd_%20TDY%20to%20EE%20region%20for%20Senior%20Advisor%20Vera%20Zakem.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/3i. IM…June 2023",
+    "doc": "3i. IM on Digital Democracy Update June 2023 (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/3i.%20IM%20on%20Digital%20Democracy%20Update%20June%202023%20%286.9.23%29.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Participant Agenda Dig Dem OKR…",
+    "doc": "Participant Agenda Dig Dem OKR and other event Aug 2023.pdf",
+    "official": "https://www.usaid.gov/files/Participant%20Agenda%20Dig%20Dem%20OKR%20and%20other%20event%20Aug%202023.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-010"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-008",
+  "theme": "Strategy & self-concept",
+  "statement": "Information integrity is framed as a universal development issue (\"affects every sector\"), the core institutionalization argument.",
+  "evidence": [
+   {
+    "ref": "or:trip-reports/C_AID Trip Report May 2023",
+    "doc": "C_AID Trip Report May 2023_Redacted.pdf",
+    "official": "https://www.usaid.gov/files/C_AID%20Trip%20Report%20May%202023_Redacted.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Digital Democracy Update (June 2023)",
+    "doc": "Digital Democracy Update (June 2023).docx.pdf",
+    "official": "https://www.usaid.gov/files/Digital%20Democracy%20Update%20%28June%202023%29.docx.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/MDM Webinar on March 27th",
+    "doc": "MDM Webinar on March 27th.pdf",
+    "official": "https://www.usaid.gov/files/MDM%20Webinar%20on%20March%2027th.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-009",
+   "F-012"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-009",
+  "theme": "Strategy & self-concept",
+  "statement": "USAID self-defines as the *development* lane: resilience-building, not information/psychological operations or policy-narrative amplification (reserved for DOD/State).",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/3a-im-…february-22-2022",
+    "doc": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "official": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-003",
+   "F-016"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-010",
+  "theme": "Strategy & self-concept",
+  "statement": "Technology ambitions outran policy: MIT Lincoln Lab partnership for automated fact-checking and automated counter-narrative generation; AI-vendor search for disinfo detection; OSINT pilot.",
+  "evidence": [
+   {
+    "ref": "or:drg-digital-democracy/3i. IM…June 2023",
+    "doc": "3i. IM on Digital Democracy Update June 2023 (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/3i.%20IM%20on%20Digital%20Democracy%20Update%20June%202023%20%286.9.23%29.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/budget-resources/*",
+    "doc": null,
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-011",
+  "theme": "Strategy & self-concept",
+  "statement": "Washington↔field \"Iceberg Problem\": 67% of consulted missions call disinfo a significant concern; 71+ programs in 38 countries; funding lopsided toward E&E; GEC offerings unknown to the field.",
+  "evidence": [
+   {
+    "ref": "or:drg-digital-democracy/2. Briefer AAID…",
+    "doc": "2. Briefer AAID Digital Democracy Mission Director Engagement (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/2.%20Briefer%20AAID%20Digital%20Democracy%20Mission%20Director%20Engagement%20%286.9.23%29.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/update-on-mdm-related-dri-efforts",
+    "doc": "update-on-mdm-related-dri-efforts-31ce1bd86da1.pdf",
+    "official": "https://www.usaid.gov/files/update-on-mdm-related-dri-efforts-31ce1bd86da1.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-008"
+  ],
+  "external": [
+   {
+    "phase": "P6",
+    "date": "2026-12-21",
+    "text": "ICTworks (B) covered the $95M ADD RFP (Oct 2025) — ADD procurement continued into 2025."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-012",
+  "theme": "Strategy & self-concept",
+  "statement": "Counter-disinfo merges with reputation management: \"threat-actor neutral\" affirmative campaigns, USAID-as-brand (\"all employees brand ambassadors\"), influencer outreach.",
+  "evidence": [
+   {
+    "ref": "or:drg-digital-democracy/3i. IM…June 2023",
+    "doc": "3i. IM on Digital Democracy Update June 2023 (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/3i.%20IM%20on%20Digital%20Democracy%20Update%20June%202023%20%286.9.23%29.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/second-summit…influencer-campaign",
+    "doc": "second-summit-for-democracy-social-media-call-to-action-influencer-campaign-b624ca62da47.pdf",
+    "official": "https://www.usaid.gov/files/second-summit-for-democracy-social-media-call-to-action-influencer-campaign-b624ca62da47.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-013",
+  "theme": "Strategy & self-concept",
+  "statement": "Small-budget influence campaigns with outsized claimed metrics recur and cross directories (Jordan $2k→3.9M reach; Serbia $80k→2.5M; Georgia \"NOW\" 1.2M; Kenya 773%).",
+  "evidence": [
+   {
+    "ref": "or:trip-reports/C_AID Trip Report",
+    "doc": "C_AID Trip Report May 2023_Redacted.pdf",
+    "official": "https://www.usaid.gov/files/C_AID%20Trip%20Report%20May%202023_Redacted.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:trip-reports/CDDRO Vera Zakem Balkans Trip Report",
+    "doc": "CDDRO Vera Zakem Balkans Trip Report.pdf",
+    "official": "https://www.usaid.gov/files/CDDRO%20Vera%20Zakem%20Balkans%20Trip%20Report.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/communications-campaigns/*",
+    "doc": null,
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/monitoring-reporting/sa-resilience…",
+    "doc": "sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf",
+    "official": "https://www.usaid.gov/files/sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "external": [
+   {
+    "phase": "P6",
+    "date": "2026-12-21",
+    "text": "NEGATIVE RESULT — the campaigns' claimed outcomes (13.6M reach, 773%, 44%→83% survey) appear nowhere outside the corpus; no independent outcome coverage exists. Only external mention: Breitbart (C) confirms the influencer campaigns' existence."
+   }
+  ],
+  "ext_status": [
+   "uncovered"
+  ]
+ },
+ {
+  "id": "F-014",
+  "theme": "Evidence & effectiveness",
+  "statement": "The evidence base for IIR programming is thin and the agency knows it: media development rarely measures MDM-harm reduction; media literacy under-tested; prebunking \"more controversial within the agency\" in political domains.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/drg-ker-ii-mdm-program-review-n088…",
+    "doc": "drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+    "official": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/3i",
+    "doc": "3i. IM on Digital Democracy Update June 2023 (6.9.23).pdf",
+    "official": "https://www.usaid.gov/files/3i.%20IM%20on%20Digital%20Democracy%20Update%20June%202023%20%286.9.23%29.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-015"
+  ],
+  "external": [
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "NORC review not found on public endpoints this pass — moved to P3 sweep."
+   },
+   {
+    "phase": "P3",
+    "date": "2026-12-21",
+    "text": "Scholarly check (OpenAlex) confirms the prebunking literature is split — efficacy claims (HKS 2020; Big Data & Society 2021) coexist with comparative/systematic reviews stressing limitations and implementation (BJP 2021; J Env Psych 2026; Zenodo 2026 integrative review). NORC's 'controversial' caution was mainstream; the campaigns scaled anyway."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-015",
+  "theme": "Evidence & effectiveness",
+  "statement": "The intellectual foundation is the Disinformation Primer (Mar 2021, Machleder/Maguire + NORC, GEC-reviewed); its \"Ten Steps\" map almost 1:1 onto the IRC's four working groups.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/usaid-disinformation-primer-3-5-21-final-public",
+    "doc": "usaid-disinformation-primer-3-5-21-final-public-18db212f9db2.pdf",
+    "official": "https://www.usaid.gov/files/usaid-disinformation-primer-3-5-21-final-public-18db212f9db2.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/disinfo-primer-draft-outline-references",
+    "doc": "disinfo-primer-draft-outline-references-6cc885b5e57c.pdf",
+    "official": "https://www.usaid.gov/files/disinfo-primer-draft-outline-references-6cc885b5e57c.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/fwd-usaid-disinformation-primer",
+    "doc": "fwd-usaid-disinformation-primer-f0b0e012dfeb.pdf",
+    "official": "https://www.usaid.gov/files/fwd-usaid-disinformation-primer-f0b0e012dfeb.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-004"
+  ],
+  "external": [
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "Contemporaneous coverage (ICTworks, Nov 4 2021, B) confirms public launch; Monthly Review (2024) contests ('global censorship')."
+   }
+  ],
+  "ext_status": [
+   "contested"
+  ]
+ },
+ {
+  "id": "F-016",
+  "theme": "Evidence & effectiveness",
+  "statement": "USAID vs State/GEC turf war is persistent and personal: statutory authority (GEC) vs program dollars (USAID 72%); \"Rubin… can go to SP and ignore me entirely\"; \"mission and resource creep\" worries; NSC as referee.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/3a-im…",
+    "doc": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "official": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/fbs-5i…",
+    "doc": "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "official": "https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ Disinfo",
+    "doc": "Re_ Disinfo Council WG Meeting.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Disinfo%20Council%20WG%20Meeting.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Briefer For Disinformation Spotlight Meeting",
+    "doc": "Briefer For Disinformation Spotlight Meeting.pdf",
+    "official": "https://www.usaid.gov/files/Briefer%20For%20Disinformation%20Spotlight%20Meeting.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-003",
+   "F-009"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-017",
+  "theme": "Field stakes & people",
+  "statement": "Staff safety is the sleeper driver: Russia doxxed a named USAID officer (Kazakhstan); Kyrgyz diplomat doxxing; El Salvador logo-fear; Nepal branding misuse; drives ERM/Agency Risk Profile interest.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/3a-im…",
+    "doc": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "official": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ Mis_Dis_Malinformation Risk on the Agency Risk Profile",
+    "doc": "Re_ Mis_Dis_Malinformation Risk on the Agency Risk Profile.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Mis_Dis_Malinformation%20Risk%20on%20the%20Agency%20Risk%20Profile.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ DEPP and Jessica…",
+    "doc": "Re_ DEPP and Jessica RE_ guidance and_or support for field mission ....regarding disinformation campaigns__.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20DEPP%20and%20Jessica%20RE_%20guidance%20and_or%20support%20for%20field%20mission%20....regarding%20disinformation%20campaigns__.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-018",
+  "theme": "Field stakes & people",
+  "statement": "Gendered dimension is constant: TF-GBV (Telegram deepfakes Kosovo; Amanha app; Transform $6M in Georgia/Guatemala/Kenya); women journalists attacked in Mitrovica; Libya \"HSD\" targeting women/minorities.",
+  "evidence": [
+   {
+    "ref": "or:trip-reports/CDDRO Vera Zakem Balkans Trip Report",
+    "doc": "CDDRO Vera Zakem Balkans Trip Report.pdf",
+    "official": "https://www.usaid.gov/files/CDDRO%20Vera%20Zakem%20Balkans%20Trip%20Report.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:trip-reports/C_AID Trip Report",
+    "doc": "C_AID Trip Report May 2023_Redacted.pdf",
+    "official": "https://www.usaid.gov/files/C_AID%20Trip%20Report%20May%202023_Redacted.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Digital Democracy Update (June 2023)",
+    "doc": "Digital Democracy Update (June 2023).docx.pdf",
+    "official": "https://www.usaid.gov/files/Digital%20Democracy%20Update%20%28June%202023%29.docx.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-013"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-019",
+  "theme": "Field stakes & people",
+  "statement": "Platform interaction was operational: Georgia partners hand Meta account lists (Trusted Partners/IFCN); OTI Ethiopia reports flow GEC→platforms for flagging; NDI reported Nepal case to Twitter.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/responding-to-social-media-targeting-2022-03-30",
+    "doc": "responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf",
+    "official": "https://www.usaid.gov/files/responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/3a-im…",
+    "doc": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "official": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ DEPP and Jessica…",
+    "doc": "Re_ DEPP and Jessica RE_ guidance and_or support for field mission ....regarding disinformation campaigns__.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20DEPP%20and%20Jessica%20RE_%20guidance%20and_or%20support%20for%20field%20mission%20....regarding%20disinformation%20campaigns__.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-020"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-020",
+  "theme": "Field stakes & people",
+  "statement": "Platforms actively court USAID: YouTube offered a Section 230 brief while dangling Administrator access for Google execs (Nov 2022).",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/re-request-for-meeting-on-misinfo…",
+    "doc": "re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf",
+    "official": "https://www.usaid.gov/files/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-019"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-021",
+  "theme": "Longitudinal",
+  "statement": "The workstream predates the \"MDM era\": OTI tracked social-media hate speech by 2013 (Sri Lanka brief).",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/fwd-emailing-brief-on-use-of-social-media-for-hate-speech…",
+    "doc": "fwd-emailing-brief-on-use-of-social-media-for-hate-speech-18dc2a32daba.pdf",
+    "official": "https://www.usaid.gov/files/fwd-emailing-brief-on-use-of-social-media-for-hate-speech-18dc2a32daba.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-022",
+  "theme": "Longitudinal",
+  "statement": "Framing evolution visible in vocabulary: disinformation (2013–2021) → MDM (2021–22) → information integrity/resilience (2022–23) → FIMI/foreign information manipulation (2024).  Mechanism documented:** the IRC Lexicon Survey (Aug 2022) shows the Agency deliberately dropped \"MDM\" to align with other agencies and clarify \"what we are 'countering.'\"**",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/Interagency Review of Counter-FIMI Response - One Pager",
+    "doc": "Interagency Review of Counter-FIMI Response - One Pager.pdf",
+    "official": "https://www.usaid.gov/files/Interagency%20Review%20of%20Counter-FIMI%20Response%20-%20One%20Pager.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:trip-reports/CDDRO…Balkans",
+    "doc": "CDDRO Vera Zakem Balkans Trip Report.pdf",
+    "official": "https://www.usaid.gov/files/CDDRO%20Vera%20Zakem%20Balkans%20Trip%20Report.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-023",
+  "theme": "Longitudinal",
+  "statement": "Ambition exceeded DRG walls: \"new bureau in the future\" (Jan 2023); IRC brand extended into EUCOM by 2024 (\"Coordinator – EUCOM, Information Resilience Council\").",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/Re_ Question -- Winter Portfolio Review…",
+    "doc": "Re_ Question -- Winter Portfolio Review_ Digital Democracy & MDM (Mis_Dis_Malinformation).pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Question%20--%20Winter%20Portfolio%20Review_%20Digital%20Democracy%20%26%20MDM%20%28Mis_Dis_Malinformation%29.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:mdm-disinformation/Re_ FYI_ 2023 DOD Global Information Conference",
+    "doc": "Re_ FYI_ 2023 DOD Global Information Conference.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20FYI_%202023%20DOD%20Global%20Information%20Conference.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [],
+  "ext_status": []
+ },
+ {
+  "id": "F-024",
+  "theme": "Longitudinal",
+  "statement": "Platform gaps in the field: no escalation channel for doxxing/deepfakes in unsupported languages; local-language monetization failure (raised for Google).",
+  "evidence": [
+   {
+    "ref": "or:trip-reports/CDDRO…Balkans",
+    "doc": "CDDRO Vera Zakem Balkans Trip Report.pdf",
+    "official": "https://www.usaid.gov/files/CDDRO%20Vera%20Zakem%20Balkans%20Trip%20Report.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-019"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-025",
+  "theme": "IRC governance & endgame (added session 4)",
+  "statement": "The IRC never received formal authority.  PPL couldn't classify it (ADS 112 Task Force / 101 Leadership Council / Sector Council); the question was dodged via announcement at an SMM; two years later it was folded into the Policy Advisory Council as an IIR sub-PAC (Dec 2024, co-chairs PLR/LPA/ODT/SEC) — coordination retained, authority never granted; the consultation-record demand for \"permanent staff\" went unmet.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/governance-institutionalization/Re_ clearing the Action Memo…",
+    "doc": "Re_ clearing the Action Memo on information resilience.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20clearing%20the%20Action%20Memo%20on%20information%20resilience.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-004",
+   "F-007"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-026",
+  "theme": "IRC governance & endgame (added session 4)",
+  "statement": "Institutional knowledge was personalized in the coordinator; her December 2024 exit triggered an explicit scramble to extract it (\"get all the stuff out of my head… handover memo\").",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/governance-institutionalization/Re_ Touching base on IRC finalisation plan",
+    "doc": "Re_ Touching base on IRC finalisation plan.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Touching%20base%20on%20IRC%20finalisation%20plan.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-006",
+   "F-025"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-027",
+  "theme": "Guidance, legal guardrails & the Primer (added session 5)",
+  "statement": "The Agency IIR Guidance (approved May 2024) was explicitly a response to \"increased congressional scrutiny and legal challenges\"; its substance is definitional + GC legal guardrails for platform engagement — the domestic-sensities constraint matured into compliance form.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/guidance-primers/APPROVED - Action Memo_ Agency IIR Guidance",
+    "doc": "APPROVED - Action Memo_ Agency IIR Guidance.pdf",
+    "official": "https://www.usaid.gov/files/APPROVED%20-%20Action%20Memo_%20Agency%20IIR%20Guidance.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-001",
+   "F-002",
+   "F-019"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-028",
+  "theme": "Guidance, legal guardrails & the Primer (added session 5)",
+  "statement": "Revolving door: NSC's Rob Berschinski (2022 IRC non-paper interlocutor) joined USAID's policy team by Jan 2024, working the IIR guidance.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/Re_ Informal write-up…",
+    "doc": "Re_ Informal write-up of mis_dis_malinformation proposal.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20Informal%20write-up%20of%20mis_dis_malinformation%20proposal.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/guidance-primers/Re_ huddle…",
+    "doc": "Re_ huddle on next steps on Info Integrity Field Guidance.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20huddle%20on%20next%20steps%20on%20Info%20Integrity%20Field%20Guidance.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-004"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-029",
+  "theme": "Guidance, legal guardrails & the Primer (added session 5)",
+  "statement": "Two years into the IRC, victim-response capability remained \"very minimal\" on the LPA/SEC side — the operational promise behind the institutionalization argument stayed unbuilt.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/guidance-primers/Re_ huddle on next steps…",
+    "doc": "Re_ huddle on next steps on Info Integrity Field Guidance.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20huddle%20on%20next%20steps%20on%20Info%20Integrity%20Field%20Guidance.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-007",
+   "F-017",
+   "F-025"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-030",
+  "theme": "Guidance, legal guardrails & the Primer (added session 5)",
+  "statement": "The IIR Primer (2024) is the official successor to the 2021 Disinformation Primer: modular drafts (AI, gendered disinfo, elections, trust & safety) with a full GC/DAA clearance chain; its AI module is the corpus's most direct AI-era statement.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/guidance-primers/IIR Tools and Resource Examples",
+    "doc": "IIR Tools and Resource Examples.pdf",
+    "official": "https://www.usaid.gov/files/IIR%20Tools%20and%20Resource%20Examples.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-015",
+   "F-022"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-031",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "Campaign evaluation admits null effects on most surveyed variables (Kenya endline); gains concentrated in older, less-educated respondents; metric drift across documents (775% vs 773%; \"users\" vs \"engagement\"; Serbia 200K vs 2.5M reach).",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/communications-campaigns/IRC Campaigns Report",
+    "doc": "IRC Campaigns Report.pdf",
+    "official": "https://www.usaid.gov/files/IRC%20Campaigns%20Report.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:drg-digital-democracy/Vera OKR TPs",
+    "doc": "Vera OKR TPs.pdf",
+    "official": "https://www.usaid.gov/files/Vera%20OKR%20TPs.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-012",
+   "F-013"
+  ],
+  "external": [
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "same C-tier piece headlines the Council's 'reputational risk' mandate — consistent with the campaigns' self-description."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-032",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "Organic-reach collapse is the stated rationale for institutionalized paid amplification: \"extremely difficult to significantly expand… without boosting posts through ad purchases or influencer/thought leader partnerships.\"",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/communications-campaigns/DAPP Queries…",
+    "doc": "DAPP Queries on 0. IM IRC Communications Campaigns Report.pdf",
+    "official": "https://www.usaid.gov/files/DAPP%20Queries%20on%200.%20IM%20IRC%20Communications%20Campaigns%20Report.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-012"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-033",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "Language sanitization: \"Trust and Safety Strengthening\" adopted over \"Platform Accountability\"/\"Content Moderation\" as \"a bit less polarizing… especially now!\"",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/monitoring-reporting/Re_ DRG LER II N088 IIR Program review_ FINAL DRAFT",
+    "doc": "Re_ DRG LER II N088 IIR Program review_ FINAL DRAFT.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20DRG%20LER%20II%20N088%20IIR%20Program%20review_%20FINAL%20DRAFT.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-022",
+   "F-027"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-034",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "The USAID–GEC data relationship quantified: 86% of USAID-sponsored information-manipulation research (2020–) is unclassified/shareable; 14% SBU.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/monitoring-reporting/Info Memo for A_AID - Information Manipulation Reporting",
+    "doc": "Info Memo for A_AID - Information Manipulation Reporting.pdf",
+    "official": "https://www.usaid.gov/files/Info%20Memo%20for%20A_AID%20-%20Information%20Manipulation%20Reporting.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-016",
+   "F-003"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-035",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "The domestic-vs-foreign fight was structural before the DGB: at the Mar 1, 2022 Deputies Committee (Finer/Sherwood-Randall) USAID argued for \"a single policy with two coordination processes\" and against a Task Force impinging on program control (\"the bulk of concrete USG efforts against disinformation\"). The IPC lived until later 2022 (NATO risk-framework pilot; Zakem+Walsh as POCs) before collapsing.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/DA_AID DC on USG Efforts to Counter Information Manipulation",
+    "doc": "DA_AID DC on USG Efforts to Counter Information Manipulation.pdf",
+    "official": "https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-001",
+   "F-003"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-036",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "Congressional investigation concretized: House Judiciary inquiry answered with Tranche 1 = 40 documents / 3,400 pages (briefed Jan 12, 2024 by Zakem, Runyan, Akpaninyie + GC); Power later conceded IIR work \"has come under the microscope… heightened scrutiny\" of partners, researchers, and staff.",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/external-engagement/Readout of 01.12.2024 Briefing for House Judiciary…",
+    "doc": "Readout of 01.12.2024 Briefing for House Judiciary on Information Resilience.pdf",
+    "official": "https://www.usaid.gov/files/Readout%20of%2001.12.2024%20Briefing%20for%20House%20Judiciary%20on%20Information%20Resilience.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/briefers-talking-points/A_AID IRC Briefer 07.23.24",
+    "doc": "A_AID IRC Briefer 07.23.24.pdf",
+    "official": "https://www.usaid.gov/files/A_AID%20IRC%20Briefer%2007.23.24.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-027",
+   "F-001"
+  ],
+  "external": [
+   {
+    "phase": "P6",
+    "date": "2026-12-21",
+    "text": "Live litigation — judge has blocked additional USAID documents (AMAC Dec 15; NY Post Dec 7), with Power named; post-corpus development affecting future pulls."
+   },
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "Release corroborated across tiers — Taibbi/Racket News (B), Townhall, Florida's Voice, The Federalist, WJLA, Hindustan Times. Status: corroborated."
+   },
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "Tranche-1 documents are publicly circulating via third-party mirrors (omb.report, usaidfiles.com/.net) beyond the official release."
+   }
+  ],
+  "ext_status": [
+   "corroborated"
+  ]
+ },
+ {
+  "id": "F-037",
+  "theme": "Campaigns, scrutiny & endgame (added sessions 6–7)",
+  "statement": "Post-Zakem normalization: campaigns shift to a mission-funded model; new targets proposed on reputational-defense grounds (Paraguay, \"the ongoing effort to delegitimize USAID and our staff\").",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/Re_ IRC memos for your clearance next",
+    "doc": "Re_ IRC memos for your clearance next.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20IRC%20memos%20for%20your%20clearance%20next.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-012",
+   "F-025",
+   "F-026"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-038",
+  "theme": "Platform engagement (added session 8)",
+  "statement": "USAID directly requested post takedowns by name (2022): Sudan (38 Chemonics staff doxxed as CIA operatives, \"immediate danger\") and Libya (NDI partner hate campaign) — and Meta actioned the removals. This operational baseline was later foreclosed.",
+  "evidence": [
+   {
+    "ref": "or:tech-platform-engagement/meta-facebook/sudan-facebook-post-removal-request…",
+    "doc": "sudan-facebook-post-removal-request-981da90fd94e.pdf",
+    "official": "https://www.usaid.gov/files/sudan-facebook-post-removal-request-981da90fd94e.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-019",
+   "F-041"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-039",
+  "theme": "Platform engagement (added session 8)",
+  "statement": "Meta–Internews retaliation: after Internews published a TPP-critical report, \"Meta broke its ties with Internews\" and coalition partners went silent; USAID declined to confront (\"not comfortable pressing further\").",
+  "evidence": [
+   {
+    "ref": "or:tech-platform-engagement/meta-facebook/re-follow-up-on-meta-tpp-internews-report…",
+    "doc": "re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf",
+    "official": "https://www.usaid.gov/files/re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-038",
+   "F-041"
+  ],
+  "external": [
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "TPP 'failing' coverage exists (PetaPixel/Verge Aug 2023, Rest of World Jun 2023, SciDev.Net Dec 2023) — the report USAID discussed internally was publicly covered. Status: corroborated."
+   },
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "Internews TPP report public copy not located — flagged for P2 (direct request/Wayback)."
+   }
+  ],
+  "ext_status": [
+   "corroborated",
+   "uncovered"
+  ]
+ },
+ {
+  "id": "F-040",
+  "theme": "Platform engagement (added session 8)",
+  "statement": "Sanctions self-defeat advocacy: USAID formally argued denial-of-service policies \"significantly handicap those who oppose the war\" and asked platforms for exceptions \"for verified activists, journalists, CSOs, media\" via third-party-curated inclusion lists; State opposed USG-curated lists on First Amendment grounds.",
+  "evidence": [
+   {
+    "ref": "or:tech-platform-engagement/multi-platform/5a-e-e-response…",
+    "doc": "5a-e-e-response-to-usaid-engagement-on-tech-sanctions-on-russia-june-20-2023-sp-comments-redacted-4eb198c8ca50.pdf",
+    "official": "https://www.usaid.gov/files/5a-e-e-response-to-usaid-engagement-on-tech-sanctions-on-russia-june-20-2023-sp-comments-redacted-4eb198c8ca50.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-024",
+   "F-038"
+  ],
+  "external": [
+   {
+    "phase": "P4",
+    "date": "2026-12-21",
+    "text": "Techdirt's independent files-read ('no censorship operations in the release') matches our honest-limits section — the hostile 'censorship' framing is contested by the documents themselves."
+   }
+  ],
+  "ext_status": [
+   "contested"
+  ]
+ },
+ {
+  "id": "F-041",
+  "theme": "Platform engagement (added session 8)",
+  "statement": "Murthy v. Missouri became the relationship's constitutional settlement: GC FAQ (Oct 2023, edited Sep 2024), listening-mode meetings, GC-blocked readouts (\"ongoing Supreme Court litigation\"), internal rules (\"viewpoint neutral… keep it out of the Washington Post\"), and the same caution migrating to AI brokers (Anthropic: \"this is not a USG thing\").",
+  "evidence": [
+   {
+    "ref": "or:tech-platform-engagement/multi-platform/faq-on-communications-with-social-media-companies",
+    "doc": "faq-on-communications-with-social-media-companies-9a21916d6f11.pdf",
+    "official": "https://www.usaid.gov/files/faq-on-communications-with-social-media-companies-9a21916d6f11.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:tech-platform-engagement/meta-facebook/04-09-24-briefer…",
+    "doc": "04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b54.pdf",
+    "official": "https://www.usaid.gov/files/04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b54.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-027",
+   "F-038",
+   "F-039"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-042",
+  "theme": "Origins, candor & hidden architecture (added sessions 9–10)",
+  "statement": "The platform-ask apparatus dates to 2013 under OTI: a 3-point proposal to Facebook for beneficiary training, \"better access to Facebook analytics\" for audience targeting, and \"assisting Facebook to identify… violations of FB's Terms of Use in order to promote violence and hate speech\" — with a hand-compiled target list of Sri Lankan hate pages. A decade before \"MDM.\"",
+  "evidence": [
+   {
+    "ref": "or:general-correspondence/re-contact-info…",
+    "doc": "re-contact-info-2d144394309d.pdf",
+    "official": "https://www.usaid.gov/files/re-contact-info-2d144394309d.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:spreadsheets/fb-tracking-4-30-2013-sri-lanka…xlsx",
+    "doc": "fb-tracking-4-30-2013-sri-lanka-6ea2106a470f.xlsx",
+    "official": "https://www.usaid.gov/files/fb-tracking-4-30-2013-sri-lanka-6ea2106a470f.xlsx",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-021",
+   "F-038",
+   "F-044"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-043",
+  "theme": "Origins, candor & hidden architecture (added sessions 9–10)",
+  "statement": "Midterm leak-avoidance was an explicit operational driver of IRC secrecy: WH atmospherics (DHS/CISA/NSF misinfo projects under attack; Kate Starbird named) tracked in Oct 2022 with Zakem's directive: \"we need to get through the midterms without any leaks!\"",
+  "evidence": [
+   {
+    "ref": "or:general-correspondence/re-you-may-be-interested…",
+    "doc": "re-you-may-be-interested-98add711d1bb.pdf",
+    "official": "https://www.usaid.gov/files/re-you-may-be-interested-98add711d1bb.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-001",
+   "F-002",
+   "F-025"
+  ],
+  "external": [
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "Rebel News (C): council 'told staff to keep it from the public' — secrecy design corroborated."
+   }
+  ],
+  "ext_status": [
+   "corroborated"
+  ]
+ },
+ {
+  "id": "F-044",
+  "theme": "Origins, candor & hidden architecture (added sessions 9–10)",
+  "statement": "The platforms' semi-hidden protective architecture was mapped by USAID and used as routing infrastructure: Facebook Protect, Human Rights Defender Fund, Journalist Registration, Trusted Partner Program (\"Semi-Public\"), and programs up to \"Private (Sensitive): Company actively tries to limit information about program.\"",
+  "evidence": [
+   {
+    "ref": "or:spreadsheets/tech-hr-defenders-mapping-spreadsheet…",
+    "doc": "tech-hr-defenders-mapping-spreadsheet-working-draft-45f510733cb1.xlsx",
+    "official": "https://www.usaid.gov/files/tech-hr-defenders-mapping-spreadsheet-working-draft-45f510733cb1.xlsx",
+    "kind": "or"
+   },
+   {
+    "ref": "or:tech-platform-engagement/meta-facebook/…tpp…",
+    "doc": "re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf",
+    "official": "https://www.usaid.gov/files/re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-038",
+   "F-042"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-045",
+  "theme": "Origins, candor & hidden architecture (added sessions 9–10)",
+  "statement": "Personnel interchange was bidirectional across the USG-platform boundary: Berschinski (NSC→USAID guidance team), Rebecca Webb (GEC detail into DRG, Apr 2022), Mike Bradow (USAID→Facebook escalation handler), ex-USAID staff hired by FB Philippines.",
+  "evidence": [
+   {
+    "ref": "or:briefers-memos-talking-points/rebecca-webb-action-memo…",
+    "doc": "rebecca-webb-action-memo-flagged-07875cb145d6.pdf",
+    "official": "https://www.usaid.gov/files/rebecca-webb-action-memo-flagged-07875cb145d6.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:information-resilience-council/guidance-primers/Re_ huddle…",
+    "doc": "Re_ huddle on next steps on Info Integrity Field Guidance.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20huddle%20on%20next%20steps%20on%20Info%20Integrity%20Field%20Guidance.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:country-regional/re-question-about-belarus…",
+    "doc": "re-question-about-belarus-5da4401ee717.pdf",
+    "official": "https://www.usaid.gov/files/re-question-about-belarus-5da4401ee717.pdf",
+    "kind": "or"
+   },
+   {
+    "ref": "or:tech-platform-engagement/meta-facebook/re-introduction-from-facebook-philippines…",
+    "doc": "re-introduction-from-facebook-philippines-c1523cb18d44.pdf",
+    "official": "https://www.usaid.gov/files/re-introduction-from-facebook-philippines-c1523cb18d44.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-028"
+  ],
+  "external": [
+   {
+    "phase": "P5",
+    "date": "2026-12-21",
+    "text": "Arc corroborated from outside — DVIDS confirms CDDRO title (Jul 2023); NPR quotes her as expert (2020); Techdirt names her in files coverage (Dec 2026). Revolving-door arc complete."
+   }
+  ],
+  "ext_status": [
+   "corroborated"
+  ]
+ },
+ {
+  "id": "F-046",
+  "theme": "Origins, candor & hidden architecture (added sessions 9–10)",
+  "statement": "\"Defund disinformation\" was already operational before USAID engagement: GDI's Dynamic Exclusion List (2,500+ domains) embedded in 13 global ad-tech systems (IAS, Peer39, Oracle) by Aug 2022; GDI rates by \"adversarial narratives,\" not true/false.",
+  "evidence": [
+   {
+    "ref": "or:programs-partnerships/gdi-usaid-concept-note-august-2022",
+    "doc": "gdi-usaid-concept-note-august-2022-293a61098fd0.pdf",
+    "official": "https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-015",
+   "F-033"
+  ],
+  "external": [
+   {
+    "phase": "P5",
+    "date": "2026-12-21",
+    "text": "State/GDI funding confirmed by 4+ sources (Reason — the targeted outlet; Cato; Issa; NCLA) and GEC died via funding snub Dec 2024 (Guardian). Precision: State funded GDI; USAID did not."
+   },
+   {
+    "phase": "P4",
+    "date": "2026-12-21",
+    "text": "NY Post (C) covers the GDI/NY Post 2020 episode + State-side GDI funding — outside our corpus (State-era); precision required: no USAID→GDI funding in these 459 documents."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-047",
+  "theme": "The public webinars (added session 11)",
+  "statement": "\"Platform accountability\" was USAID's own public advocacy stance in April 2021: Malessa (OTI) told a USAID-wide webinar \"let's have some real talk about platform accountability… our responsibility to define clear standards for tech companies and hold them accountable,\" listed \"new legislation to regulate how platforms moderate content,\" and invited missions to \"pressure them from the outside.\" By Aug 2023 the phrase was retired as \"polarizing\" (F-033).",
+  "evidence": [
+   {
+    "ref": "or:information-resilience-council/monitoring-reporting/Re_ DRG LER II N088…",
+    "doc": "Re_ DRG LER II N088 IIR Program review_ FINAL DRAFT.pdf",
+    "official": "https://www.usaid.gov/files/Re_%20DRG%20LER%20II%20N088%20IIR%20Program%20review_%20FINAL%20DRAFT.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-033",
+   "F-041"
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-048",
+  "theme": "The public webinars (added session 11)",
+  "statement": "GDI's operative definition (\"adversarial narratives,\" explicitly not true/false) and Breitbart-as-example were presented inside USAID's SEC speaker series (Jan 2022); Walsh immediately asked how USAID could \"reduce the financial incentive… at the source\" in poor countries — the ad-tech defunding agenda preceded formal partnership (Jun 2022).",
+  "evidence": [
+   {
+    "ref": "or:programs-partnerships/fwd-introduction-at-usaid-on-democracy…",
+    "doc": "fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf",
+    "official": "https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-046"
+  ],
+  "external": [
+   {
+    "phase": "P4",
+    "date": "2026-12-21",
+    "text": "Christian Post lists the GDI pitch among 'top revelations' (C, corroborates); NY Post's GDI/NY Post episode is State-era — outside corpus; Techdirt (B) contests the strong reading. Verdict: presented, not funded, not adopted."
+   },
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "Fox News covers the Breitbart example (C, corroborates presentation); Techdirt (B) CONTESTS the strong reading ('USAID reaction: Meh') — consistent with corpus: presented, not adopted; skepticism documented (F-049)."
+   },
+   {
+    "phase": "P1",
+    "date": "2026-12-21",
+    "text": "GDI publicly publishes its adversarial-narratives methodology (disinformationindex.org/research; archived 2026-11) — the framework presented to USAID exists as described."
+   }
+  ],
+  "ext_status": [
+   "contested",
+   "corroborated"
+  ]
+ },
+ {
+  "id": "F-049",
+  "theme": "The public webinars (added session 11)",
+  "statement": "Internal dissent existed from day one: Adam Kaplan (Apr 2021 webinar) argued the entire counter-disinfo toolkit \"stands a very real chance of not being enough\" — fact-checkers can't keep up, profit and political incentives won't be overcome; NORC's null findings (2023) bore this out.",
+  "evidence": [
+   {
+    "ref": "or:mdm-disinformation/drg-ker-ii-mdm-program-review…",
+    "doc": "drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+    "official": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+    "kind": "or"
+   }
+  ],
+  "related": [
+   "F-014"
+  ],
+  "external": [
+   {
+    "phase": "P2",
+    "date": "2026-12-21",
+    "text": "Techdirt's 'Meh' reading of the GDI pitch aligns with the corpus-documented internal skepticism this finding records."
+   }
+  ],
+  "ext_status": []
+ },
+ {
+  "id": "F-050",
+  "theme": "The public webinars (added session 11)",
+  "statement": "The Primer's launch webinar (Mar 2021) debated the governance dilemma live — \"how do you make sure that you don't empower undemocratic governments\" when legislating takedowns — and Cambridge Analytica's Philippines \"test site\"; the same cast (Machleder, Maguire, Parzik, Malessa, Kaplan, Poggiali) built the 2022 IRC behind closed doors a year later.",
+  "evidence": [],
+  "related": [
+   "F-015",
+   "F-006"
+  ],
+  "ext_status": []
+ }
+]

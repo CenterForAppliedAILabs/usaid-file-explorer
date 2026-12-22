@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "title": "The Analytics Deal",
+  "tagline": "2013: the hand-annotated hate-page list, the swap (targets for tools), Kenya as pilot",
+  "acts": "Sweet's email → Sri Lanka xlsx → (silence) → 2021 courtship",
+  "trail": "`general-correspondence/re-contact-info`, `following-up-sri-lanka…`, `spreadsheets/fb-tracking…`"
+ },
+ {
+  "n": 2,
+  "title": "The Primer and the Preacher",
+  "tagline": "2021: public confidence, Malessa's accountability sermon, Kaplan's dissent",
+  "acts": "Primer launch webinars → \"real talk\" passage → the scrubbing of the phrase two years later",
+  "trail": "`transcripts/*other-epidemic*`, F-047, F-049, F-033"
+ },
+ {
+  "n": 3,
+  "title": "The Watershed",
+  "tagline": "Feb 2022: Power's memo, real harms, the Deputies deadlock, the DGB fire",
+  "acts": "3a IM → Deputies briefer → White Paper → fbs-5i (\"The Suite pulled it down\")",
+  "trail": "F-001, F-003, F-035"
+ },
+ {
+  "n": 4,
+  "title": "Ninety Days in the Shadows",
+  "tagline": "the IRC's covert birth",
+  "acts": "Workshop → \"please move fast\" → soft launch → naming dance → midterms discipline",
+  "trail": "F-004, F-005, F-043; `chatlogs/*`"
+ },
+ {
+  "n": 5,
+  "title": "Selling USAID",
+  "tagline": "the campaigns: metrics that grew in the telling, nulls in the footnotes",
+  "acts": "Kenya $50k/13.6M → \"773%/775%\" drift → 43M total → Paraguay wishlist",
+  "trail": "F-012, F-013, F-031, F-032, F-037; `communications-campaigns/*`"
+ },
+ {
+  "n": 6,
+  "title": "The Fence",
+  "tagline": "Murthy and the legal settlement",
+  "acts": "Missouri injunction → GC FAQ → blocked readout → TPP abandoned → Internews retaliation un-pressed",
+  "trail": "F-039, F-041; `multi-platform/*`, `meta-facebook/*`"
+ },
+ {
+  "n": 7,
+  "title": "The Oversight",
+  "tagline": "Congress and the courts as antagonists",
+  "acts": "Judiciary inquiry → 3,400 pages → \"under the microscope\" → Senate outreach offers",
+  "trail": "F-027, F-036; `external-engagement/Readout…`"
+ },
+ {
+  "n": 8,
+  "title": "Dissolution",
+  "tagline": "Dec 2024: sub-PAC, the exit, the brain-extraction",
+  "acts": "institutionalization options → Coleman/Estes (\"lower profile… some appeal\") → \"close the shop before the holidays\"",
+  "trail": "F-025, F-026; `governance-institutionalization/*`"
+ }
+]

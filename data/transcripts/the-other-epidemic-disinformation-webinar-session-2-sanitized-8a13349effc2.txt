@@ -1,0 +1,635 @@
+[00:00:00] And with that said, I would like to hand it over
+[00:00:02] to our moderator for the session, Josh Machleder,
+[00:00:06] who is the senior advisor for media
+[00:00:08] and internet freedom at USAID.
+[00:00:11] Over to you, Josh.
+[00:00:14] Thank you so much, Cheyenne.
+[00:00:16] Good morning, good evening.
+[00:00:18] Thanks for those of you who've logged on
+[00:00:20] to spend an hour with us today.
+[00:00:23] Some of you joined us last month
+[00:00:25] for the first of this series
+[00:00:26] in which we launched USAID's disinformation primer,
+[00:00:30] a handbook produced by the DRG Center
+[00:00:32] to help you when you are designing your programming
+[00:00:35] to address the issue of disinformation.
+[00:00:38] So in last month's webinar,
+[00:00:39] we talked about basic terms and concepts
+[00:00:43] around what constitutes disinformation and how it works.
+[00:00:47] And in this webinar,
+[00:00:48] we're attempting to respond to the big
+[00:00:50] and important questions from the last webinar
+[00:00:53] that so many of you asked,
+[00:00:55] what can USAID do to counter disinformation?
+[00:00:59] And this is a big question, and it's going to differ
+[00:01:02] by the kind of context you work in.
+[00:01:04] But for today, we're going to attempt to give you a glimpse
+[00:01:08] into some of the more widespread programs
+[00:01:11] that USAD has been supporting to counter disinformation
+[00:01:14] and build more resilient information systems
+[00:01:18] in the countries where we work.
+[00:01:20] This is just going to be a glimpse.
+[00:01:22] We hope to pack in a lot of information
+[00:01:24] into an information-rich hour.
+[00:01:27] Again, I want to advise you to take a look
+[00:01:29] the disinformation primer, which we feel has a lot of information and references to even
+[00:01:34] more information.
+[00:01:35] And just a word about the types of interventions we're going to talk about today.
+[00:01:39] For each of these interventions, there are bodies of research that are growing daily
+[00:01:44] about new ways to counter disinformation and to refine existing approaches.
+[00:01:50] And we're still very much in the phase of learning what really works.
+[00:01:55] So first and foremost, we approach all of this work with a sense of humility, though
+[00:02:00] I do think that we're going to boast a little bit about the kind of great work we can do.
+[00:02:05] But we do know that we don't know enough and there is so much to learn.
+[00:02:10] And so we are constantly in a phase of experimentation.
+[00:02:15] But we do approach this with a data-driven and evidence-based mindset.
+[00:02:20] It's such a challenging problem to solve.
+[00:02:23] disinformation is so destructive and chaotic and the costs for making it and putting it out
+[00:02:30] are really low. And at the same time, the things that we want, which is good information,
+[00:02:35] social harmony, making democracy work, the costs for that are really high. Those are some really
+[00:02:41] hard and lofty goals. But we have a couple of factors working in our favor and I think that
+[00:02:45] our presenters are going to talk about that. And one, people really want to know the truth
+[00:02:50] and at the end of the day they don't like being lied to. Two, right now we work with a lot of social
+[00:02:57] media platforms where the disinformation spreads and they're built upon an architecture in which
+[00:03:02] disinformation diffuses and spreads fast and far, but haven't yet been sufficiently
+[00:03:09] incentivized to change the way they work. And that's not a foregone conclusion. That could all
+[00:03:14] change if we make it. And three, there are so many brilliant minds studying this phenomenon
+[00:03:20] and learning more about it. So we're in a better place than we were just a few years ago on this
+[00:03:25] problem. And I would even say that the fact alone that we're talking about this as much as we do
+[00:03:30] and are concerned and are increasingly growing aware as a society is a good indicator that
+[00:03:36] we're moving in the right direction on this issue. So I want to introduce four of our
+[00:03:41] colleagues from USAID, all of whom have been involved in groundbreaking work around the issue
+[00:03:47] around the world to counter disinformation in their programming.
+[00:03:51] And each one of them is going to be an advocate
+[00:03:54] making the case for a certain type of approach and they're going to give you
+[00:03:57] their pitches after the pitches you're going to vote
+[00:04:01] for the one that you like the most and you'll have an
+[00:04:04] opportunity to go a little deeper. And I'm going to quickly introduce them
+[00:04:07] and tell you what they're going to talk about.
+[00:04:09] We're first going to hear from Shannon Maguire from the Europe-Eurasia Bureau
+[00:04:13] who's going to be the advocate for media literacy and then we're going to
+[00:04:16] to hear from Jerry Porta from USAID Philippines who will talk about fact checking and investigative
+[00:04:22] journalism. After that you're going to hear from Amy Melissa from OTI who's going to talk about
+[00:04:27] platform accountability and then you'll hear from Adam Kaplan also from OTI who will talk
+[00:04:32] about messaging campaigns. So please give them all your close attention which will and they're
+[00:04:38] going to be very short and they're going to make the hard sell and then you will be asked
+[00:04:41] to make a vote on the approach that you think is the most important or relevant for the
+[00:04:46] disinformation problem that you might be working on. And then you'll have a chance to go into a
+[00:04:51] breakout group to learn more from them and talk to them about their approaches. So first up,
+[00:04:58] Shan Maguire. Great, thank you, Josh. So I'm going to be talking about media literacy.
+[00:05:06] So what is media literacy? Media literacy is the ability to access, analyze, evaluate, create,
+[00:05:12] and participate with media in all its forms. Media literacy also builds an understanding of
+[00:05:18] the role of media in society and a healthy democracy. Why is it important? It has real
+[00:05:23] world consequences. Think of Pizzagate, vaccine hesitancy, the events on January 6, violence
+[00:05:29] in Myanmar and India, climate change denialists. It's very serious. Who needs media literacy?
+[00:05:37] Everyone. Young people, old people, dogs, cats, journalists, government officials, everyone.
+[00:05:43] Now I'm going to talk briefly about inoculation theory.
+[00:05:47] So it's a little bit easier to contextualize
+[00:05:50] what media literacy is through an example.
+[00:05:53] So the title of this webinar is called the other epidemic.
+[00:05:56] In other words, we're not just facing a pandemic
+[00:05:58] from COVID-19, but also from the information pollution
+[00:06:02] and media manipulation around it.
+[00:06:04] So let's think of media literacy
+[00:06:05] through the lens of inoculation theory.
+[00:06:07] In 1961, William J. Maguire came up with the idea
+[00:06:10] of inoculation theory in response to a situation
+[00:06:13] where the goal is to persuade someone
+[00:06:15] not to be persuaded by another's argument.
+[00:06:18] The theory is a model for building resistance
+[00:06:20] to persuasion attempts by exposing people
+[00:06:22] to arguments against their beliefs
+[00:06:24] and then giving them counter arguments
+[00:06:26] to refute the attacks.
+[00:06:28] In other words, the approach works like a vaccine,
+[00:06:30] which teaches your body to recognize
+[00:06:32] specific dangerous pathogens so your immune system
+[00:06:35] is prepared to fight off that infection in the future.
+[00:06:38] So how does it work?
+[00:06:40] First, identify the source of messages
+[00:06:42] that are resonating with different audiences
+[00:06:44] that might be vulnerable to certain messages.
+[00:06:47] Take for example, the men are witches theory.
+[00:06:50] Men are witches.
+[00:06:51] Okay, so we know that men are witches.
+[00:06:53] They can have children well into their eighties.
+[00:06:56] They can walk down the street and not get catcalled.
+[00:06:58] It's like they're invisible.
+[00:06:59] They never get cold and they get paid for the same work.
+[00:07:02] They get paid more for the same work that women do.
+[00:07:05] So for those who might be preyed to the conspiracy
+[00:07:07] that men are not witches, which is crazy, you would say.
+[00:07:11] You'd say, listen, we know that you don't follow
+[00:07:13] the men are not witches conspiracy theory,
+[00:07:16] and we know you don't think you need
+[00:07:17] to overthrow the patriarchy.
+[00:07:19] We know that you don't have those attitudes,
+[00:07:21] but people just like you have been persuaded
+[00:07:23] by these kinds of arguments in the past.
+[00:07:25] That's the first step.
+[00:07:27] You make them think that their beliefs and attitudes
+[00:07:29] are not as set in stone as they think they are.
+[00:07:32] Then you say, well, listen, there's a group out there
+[00:07:34] who's going to tell you that men in fact are not witches
+[00:07:37] and they should be allowed to make more money
+[00:07:39] the same job, get cheaper haircuts than women, and they shouldn't have to wait in line for the
+[00:07:43] bathroom. You introduce them to these arguments, and then you step away. Research shows that a
+[00:07:48] few things happen. First, the individual will counter-argue against the propaganda more.
+[00:07:54] Second, they'll be angrier at men. Third, they'll perceive men and the group advocating
+[00:07:59] for their rights to be less credible. And most importantly, they'll say they have less
+[00:08:02] intention to support the group in any way, whether it's ideologically, monetarily, or with
+[00:08:07] armed support. So wrapping all of this up, final points. We need to reimagine media literacy for
+[00:08:14] the internet hellscape that we occupy. Media literacy is not victim blaming, it's victim empowering.
+[00:08:20] Media literacy is a silver bullet if it's done right. Short-term, long-term, formal,
+[00:08:25] informal across all age groups. Is it a cure, a proven solution? Not exactly, but just like
+[00:08:30] vaccines, it's a tool to recognize invaders and protect us. So join my breakout room for
+[00:08:35] more media literacy approaches, evidence that it works, and what to do next. Thank you.
+[00:08:42] Wow. That's quite compelling, Shannon. Men are witches.
+[00:08:46] Next, we're going to hear from Jerry, who's going to talk about investigative journalism
+[00:08:50] and fact checking. Thank you very much, Josh. We have seen this information disrupting
+[00:08:57] political processes and undermining people's faith in democratic systems in young and
+[00:09:01] all democracies alike. This information also serves as a pretext for authoritarian leaders
+[00:09:07] to restrict freedom of information and the people's right to know, criminalizing media
+[00:09:12] work or shutting down the internet under the guise of combating fake news. This information
+[00:09:17] online has major consequences offline. It can literally kill, for example, by triggering
+[00:09:23] electoral violence or by influencing people towards not protecting their health in a time
+[00:09:29] of pandemic. While this information has most likely always been part of political processes,
+[00:09:35] albeit known by other names, its volume has exponentially increased since the emergence
+[00:09:40] of social media. I claim the dubious distinction of working in the country that Facebook policy
+[00:09:47] director Katie Harbath referred to as patient zero when it comes to the weaponization of
+[00:09:53] social media to spread this information. The attributes that make social media a great equalizer
+[00:10:00] in terms of empowering people to potentially reach a vast audience at relatively little cost
+[00:10:06] and enable a hyper-connected society are the very same characteristics that malign influences
+[00:10:12] foreign and local exploit to advance propaganda, incite hate, and whitewash horrific transgressions
+[00:10:19] of basic rights.
+[00:10:22] In the lead up to the 2016 presidential elections in the Philippines, certain political actors
+[00:10:27] effectively employed individuals to surreptitiously shape online opinions, intentionally providing
+[00:10:34] misleading information for political gain, smearing the political opposition, and intimidating
+[00:10:40] others with different political views.
+[00:10:44] Although a holistic response to this information requires a battery of options that include
+[00:10:50] the topics we are discussing today, fact-checking presents the most direct and immediate response
+[00:10:57] to this information.
+[00:10:59] Contextually, fact-checking addresses this information when it is at its most harmful,
+[00:11:05] when it is propaganda, when it is dishonest, when it causes hate and violence, and when
+[00:11:12] it endangers informed choices. I think more than just the skills of critical thinking,
+[00:11:18] which other practices also promote, fact-checking is at its heart an exercise of speaking truth to
+[00:11:26] power. It is about holding institutions accountable. It is about deterring disinformation
+[00:11:32] and encouraging an environment of critical information consumption.
+[00:11:36] Fact checking, in particular, is very important as a resource for people actively searching
+[00:11:42] for the true version of affairs and as a tool that is part of what we use when we encourage
+[00:11:48] critical thinking.
+[00:11:49] We need to be able to point to a variety of reliable and trusted fact checking organizations
+[00:11:55] so that people have somewhere to go when they see information they are not sure about
+[00:12:00] and decide to take the step of checking.
+[00:12:04] Fact-checking goes hand-in-hand with the practice of investigative journalism to ensure a more
+[00:12:09] consistent supply of fact-based information, particularly content on issues of public interest.
+[00:12:17] Fact-based information is the foil to disinformation.
+[00:12:20] Equally as important, investigative journalism can be your tool to unmask networks of
+[00:12:26] malicious disinformation actors, the purveyors of deception and confusion.
+[00:12:32] Let me end with a call to action.
+[00:12:34] We need to be mindful of both the supply and demand sides of fact checking.
+[00:12:40] It is vital that we work with both information producers and consumers to strengthen the
+[00:12:45] understanding of what this information is, as well as to identify it and engage with
+[00:12:51] social media platforms and or third party fact checkers to reduce its prevalence.
+[00:12:57] Fact checking is everybody's responsibility.
+[00:13:01] us in our breakout room so we can learn from each other's experience and benefit from that.
+[00:13:05] Thank you. Thank you, Jerry. And what's not to love in that? A healthy,
+[00:13:11] fact-based information ecosystem, which is a key to democracy.
+[00:13:16] Okay. Next, we're going to hear from Amy talking about platform accountability.
+[00:13:22] All right. Awesome, guys. Thank you so much for joining us today and hope to see you in
+[00:13:25] our breakout. Speaking of social media and our responsibility, let's have some real talk about
+[00:13:31] platform accountability. So platform accountability has a direct impact on your work and today I'm
+[00:13:36] going to show you how and I'm going to learn from you. Calls are increasing from civil society,
+[00:13:40] from journalists, government, and the public to hold platforms more accountable for their
+[00:13:45] share of the disinformation problem. So which platforms are we talking about here? We're talking
+[00:13:49] about the global tech platforms like Facebook, Twitter, YouTube, but also the smaller blogs and
+[00:13:54] websites where disinformation can be equally bad if not worse. We're talking about the dark
+[00:13:58] corners of the web. So anywhere you see what we call user-generated content, UGC, content
+[00:14:04] that is generated by us as everyday citizens, members of the public. So there's a growing
+[00:14:08] understanding that platforms were designed to maximize for attention, engagement and
+[00:14:12] emotional reactions, not accurate reporting, plural debate, nor recent thinking, all the
+[00:14:17] things that we love. What is platform accountability? Platform accountability is our responsibility
+[00:14:23] to define clear standards for tech companies and hold them accountable to those standards.
+[00:14:28] What does this look like in practice?
+[00:14:30] Let's dig in.
+[00:14:31] There are currently five efforts that are under consideration to hold platforms more
+[00:14:35] accountable.
+[00:14:36] They include, number one, working with platforms themselves to provide greater transparency
+[00:14:42] on how their algorithms and ad targeting actually works behind the scenes.
+[00:14:47] Number two, working with civil society organizations to monitor complaints from users and how
+[00:14:52] those complaints are handled in line with our community standards.
+[00:14:56] Number three, working with journalists to follow internationally recognized standards
+[00:15:00] for fact-checking to both label content and provide more context around that reporting.
+[00:15:07] Number four, working with government to design new legislation to regulate how platforms
+[00:15:12] moderate content at scale on their sites.
+[00:15:15] And number five, working across platforms, civil society, journalists, and government
+[00:15:21] to develop consensus around how to govern platforms together collaboratively and transparently.
+[00:15:27] So why does your voice in this moment matter?
+[00:15:30] Given their widespread adoption,
+[00:15:31] these platforms will continue to directly impact our work
+[00:15:34] for the foreseeable future.
+[00:15:36] Platforms do not, and they recognize this,
+[00:15:38] have the staffing footprint to solve this problem alone.
+[00:15:40] This is why engagement by USAID, staff, and partners,
+[00:15:43] especially from field missions is so critical today.
+[00:15:46] There's a lively debate happening right now
+[00:15:48] that we can engage in about how platforms
+[00:15:50] should be governed in the future,
+[00:15:51] either through state governance,
+[00:15:53] self-regulation, or co-governance.
+[00:15:55] The key tension is how do we balance regulation
+[00:15:57] of these platforms alongside the freedoms
+[00:16:00] that we hold dear and near to our hearts,
+[00:16:01] like freedom of expression, freedom of association.
+[00:16:04] So have you all seen the social dilemma on Netflix?
+[00:16:08] Did it concern you?
+[00:16:09] If it did, then this is a group for you.
+[00:16:11] If you haven't, go check it out,
+[00:16:12] but please still join us today.
+[00:16:13] We wanna hear your voice.
+[00:16:15] So come shape our approach at USAID
+[00:16:17] to how we work with platforms on the inside,
+[00:16:19] but also pressure them from the outside to change.
+[00:16:22] Hope to see you on our breakout.
+[00:16:23] Thanks.
+[00:16:25] Thanks, Amy.
+[00:16:25] And what a great message.
+[00:16:27] The platforms don't have to be this way,
+[00:16:29] but we have to be the ones to change it.
+[00:16:31] So next, Adam Kaplan, who's gonna talk about messaging.
+[00:16:37] Thank you, Josh.
+[00:16:38] And thank you to the compelling arguments
+[00:16:40] presented by my colleagues.
+[00:16:42] However, central to their arguments is the idea
+[00:16:44] that disinformation genie can be put back in the bottle
+[00:16:50] or at least constrained in a slightly larger bottle.
+[00:16:53] that the profit interests of social media platforms
+[00:16:58] and the political benefits of politicians' lives
+[00:17:00] sold over those platforms can be overcome,
+[00:17:04] that the fact checkers will be able to keep up
+[00:17:06] with the content produced by those
+[00:17:08] who would seek to deceive.
+[00:17:10] The technology will stand still long enough
+[00:17:12] for audiences to be able to learn how to discern
+[00:17:15] what is real or not,
+[00:17:17] to know when they're being manipulated,
+[00:17:19] and to do so in spite of AI deep fake enhancements.
+[00:17:25] And that we as consumers can overcome
+[00:17:28] our lower brainstem instincts
+[00:17:30] not to be emotionally charged
+[00:17:32] by content scientifically engineered
+[00:17:35] and robustly tested on us to make us react emotionally.
+[00:17:39] I contend that all of these efforts
+[00:17:41] are absolutely necessary
+[00:17:43] and still stand a very real chance of not being enough.
+[00:17:47] The COVID infidemic has surfaced
+[00:17:49] at the truly wicked nature of this problem.
+[00:17:52] And I additionally contend that the ability
+[00:17:54] of our democratic societies to function
+[00:17:57] hangs in the balance.
+[00:17:59] What does civil discourse and our ability
+[00:18:01] to resolve conflicts amicably look like
+[00:18:04] when we cannot agree on sufficient facts
+[00:18:06] to define our mutual conditions?
+[00:18:08] If we cannot reestablish the currency of facts and truth,
+[00:18:11] at least for a polarity of us,
+[00:18:14] then fact-based democratic decision-making
+[00:18:16] is in deep, deep trouble.
+[00:18:19] For this reason, I suggest we need to find a new way
+[00:18:22] to negotiate our divergent worldviews.
+[00:18:25] We need to find something on which we can agree,
+[00:18:28] and increasingly in experiments in deliberative democracy
+[00:18:31] or surfacing, that we can come together,
+[00:18:34] absent labels and political parties
+[00:18:37] over our deeply held values.
+[00:18:40] The approach I'm recommending is that we find a way
+[00:18:43] through any and all communication vehicles
+[00:18:46] to attempt to build cohesion on what we value
+[00:18:49] and where we want our societies to go.
+[00:18:52] I invite you to come with me on an exploration
+[00:18:54] of what this content might look like.
+[00:18:57] Explore what we can do with it
+[00:18:59] and to create and inspire cohesion
+[00:19:02] and find new common ground.
+[00:19:09] Thank you.
+[00:19:11] I love this idea of taking down the temperature
+[00:19:14] a little bit and, you know,
+[00:19:16] getting people working together
+[00:19:18] and to foster deliberative democracy.
+[00:19:20] This is a great idea.
+[00:19:22] So my colleagues, you've heard four compelling,
+[00:19:27] well-crafted arguments for different kinds of approaches
+[00:19:31] and you have about one minute now to vote
+[00:19:34] for the one that resonates the most for you.
+[00:19:38] Just to recap, Shannon talked about media literacy,
+[00:19:41] Jerry talked about fact checking
+[00:19:43] and investigative journalism,
+[00:19:45] Amy talked about platform accountability,
+[00:19:48] And Adam talked about messaging campaigns.
+[00:19:51] So please find in the right-hand margin,
+[00:19:57] the polls in which you can register your vote.
+[00:20:06] Thank you so much, Josh.
+[00:20:08] And again, just reiterating,
+[00:20:09] you could go ahead and click on the activities tab,
+[00:20:11] which is the triangle, square, and circle,
+[00:20:13] and then you'll be able to click on polls and vote.
+[00:20:17] Right now we do have some votes.
+[00:20:19] We're just waiting on a couple more votes there and I will display the results now.
+[00:20:30] And as we continue voting, you'll just see the differences.
+[00:20:34] Awesome.
+[00:20:40] All right, I'll just keep the poll open, but it seems like we have majority of our
+[00:20:50] votes.
+[00:20:51] Back to you, Josh.
+[00:20:52] Great.
+[00:20:55] Well, thank you all for voting in a transparent and democratic fashion.
+[00:20:58] Cheyenne, next is going to drop some links for you to head into a breakout session
+[00:21:04] to talk more with our advocates.
+[00:21:08] You'll have about 15 minutes
+[00:21:10] to learn more about their approach, ask questions.
+[00:21:14] Each room that you join will have a rapper tour
+[00:21:17] who's gonna take some notes and do a readout summary
+[00:21:19] to the rest of the group after to make a closing case
+[00:21:25] for their different approach.
+[00:21:28] Yes.
+[00:21:32] Okay, great.
+[00:21:42] So welcome back, everyone.
+[00:21:44] I hope you all had thoughtful and productive,
+[00:21:48] albeit brief discussions with our speakers
+[00:21:53] and our colleagues.
+[00:21:55] We will have wrapper tours from each breakout session
+[00:22:01] to give us a summary of what they talked about.
+[00:22:04] And you'll have another opportunity to vote afterwards
+[00:22:08] as they make the closing arguments
+[00:22:10] about their approaches.
+[00:22:12] So first I'm going to introduce Diana Parzik
+[00:22:15] from the DRG Center,
+[00:22:17] who's gonna make the closing argument for media literacy.
+[00:22:22] Thanks Diana.
+[00:22:23] Thanks Josh and thanks Shannon.
+[00:22:25] So just to wrap up our session,
+[00:22:27] we did talk about the five myths
+[00:22:31] that we were busted regarding media literacy.
+[00:22:34] The first being that media literacy
+[00:22:36] only teaches critical thinking skills and it does not.
+[00:22:40] It also teaches the role of media,
+[00:22:42] serving as a watchdog and the importance of media literacy
+[00:22:46] as it relates to the health of democracy.
+[00:22:48] The second myth that we busted in our session
+[00:22:51] was media literacy is mainly taught in schools
+[00:22:53] as part of civic education.
+[00:22:55] And according to the research that's out there,
+[00:22:58] media literacy is needed for everyone.
+[00:23:00] So not just with civil society and academics
+[00:23:05] and within the school systems,
+[00:23:06] but also it's needed in government.
+[00:23:09] and the importance related to that.
+[00:23:12] The third myth that we discussed was media literacy
+[00:23:14] that it takes too long.
+[00:23:18] But we discussed in our session that media literacy
+[00:23:21] needs both a short and long-term approach
+[00:23:23] and the research that's currently out there
+[00:23:26] showed immediate results,
+[00:23:27] which leads into our fourth myth
+[00:23:30] that there's no evidence to support media literacy works.
+[00:23:33] And we discussed recent RANS research
+[00:23:36] in which within a couple of minutes
+[00:23:39] that far right and far left,
+[00:23:42] individuals, hard to reach individuals
+[00:23:44] were easily persuaded and changed their behaviors
+[00:23:50] after learning some media literacy approaches
+[00:23:55] to not no longer like Kremlin disinformation tactics.
+[00:24:01] The fifth myth that we discussed
+[00:24:03] was media literacy is a silver bullet and it's not.
+[00:24:07] We all talked about how media literacy needs to be done
+[00:24:10] in a collective approach with other approaches
+[00:24:14] to counter disinformation.
+[00:24:16] And then the last thing we did have a question
+[00:24:18] in our group specifically related to
+[00:24:22] the trust in media after implementing media literacy
+[00:24:28] sort of programs and we talked a little bit
+[00:24:30] about how youth have generally less trust in media.
+[00:24:35] So, and so that's our, that's a wrap for our group in media literacy and I hope everyone
+[00:24:42] votes for us.
+[00:24:43] Thanks.
+[00:24:44] I'll turn it over to the next one.
+[00:24:45] Yeah.
+[00:24:46] Thanks, Diana.
+[00:24:47] And thanks for letting us know about the myths.
+[00:24:48] I think that there's a saying that if you will it, it's not a myth.
+[00:24:52] So hey, maybe we can have more media literacy.
+[00:24:56] And next we're going to hear from Lorri Anne Miles from the DRG Center who's going
+[00:25:00] to make the closing argument on fact checking investigative journalism.
+[00:25:04] Lori. Thanks, Josh. So we had a fabulous conversation that really focused on what are the advantages of
+[00:25:13] going with fact-checking and investigative journalism. And as you heard in the opening
+[00:25:19] arguments, fact-checking presents the most direct and immediate response to disinformation.
+[00:25:25] And it is at its heart an exercise of speaking truths to power. It's about holding
+[00:25:30] institutions accountable. And so what's great about fact checking and investigative journalism is it
+[00:25:37] can graft right into our existing programming. In our breakout session, we really focused on
+[00:25:43] the supply side and thinking through how journalism and journalists can incorporate fact checking into
+[00:25:50] their existing work to better detect and debunk the disinformation. And so standing up permanent
+[00:25:58] bodies like a Snopes or a Rappler helps to provide citizens with that immediate feedback
+[00:26:05] loop where they can detect and debunk disinformation, but not just citizens, also journalists.
+[00:26:12] We heard from folks that it's important to be aware of some of the risks of fact
+[00:26:19] checking not being sustainable. And so it's important to not only build this into the
+[00:26:26] work of journalists, but to ensure that it's
+[00:26:30] a part of the everyday.
+[00:26:32] It's not a once-a-week operation.
+[00:26:34] It's a daily operation, because again, you're
+[00:26:37] looking for quick feedback loops and instant debunking.
+[00:26:41] The greatest advantage of the fact-checking space
+[00:26:46] and working through investigative journalists
+[00:26:48] is that it is possible to do this work in closed spaces.
+[00:26:52] And if you are aware of the political economy
+[00:26:56] in which you're working.
+[00:26:57] If you can identify neutral parties within government
+[00:27:01] to partner with, then bringing in the fact-checking piece
+[00:27:07] to debunk information in a way that aligns
+[00:27:10] with the objectives of government partners,
+[00:27:13] again, just graphs onto existing programming
+[00:27:15] and doesn't require a standalone undertaking.
+[00:27:18] So that is the advocacy argument for fact-checking.
+[00:27:23] checking. We hope they end investigative journalism. We hope you will support us.
+[00:27:28] Awesome. Thank you, Lori. And again, we cannot underestimate the importance of those communicators
+[00:27:37] and journalists who are providing the truth to us. Next, we're going to hear from Nadira
+[00:27:43] Lee from the DRG Center to make the closing argument on platform accountability. Thanks.
+[00:27:49] Thanks, Josh. And thanks to the group of folks that showed up and especially to Amy
+[00:27:54] for leading us to the discussion.
+[00:27:57] The main points that emerged from our conversation
+[00:27:59] on platform accountability were firstly,
+[00:28:01] that there's no doubt that these platforms
+[00:28:03] are here to stay.
+[00:28:05] And as we well know,
+[00:28:06] they're an integral part of our lives more than ever
+[00:28:08] now that COVID-19 has accelerated
+[00:28:11] the adoption of technology.
+[00:28:13] As a group, we talked about how to do
+[00:28:15] better platform governance while protecting human rights
+[00:28:18] and how the examples of Myanmar and Bosnia
+[00:28:21] showed the critical need for strong USG leadership at the mission and embassy level if we're going
+[00:28:28] to succeed where we are at AID working in the trenches. So we need strong leadership and we
+[00:28:34] need collaboration with important international partners such as the United Nations, at least in
+[00:28:39] the examples that we had from Myanmar and Bosnia. There were some field suggestions that were
+[00:28:45] really to start working more across the interagency, include the public policy team
+[00:28:50] and the poll icon and military sections of the embassy, and to really keep an eye out in the
+[00:28:57] country for alternative propagandist platforms that are being set up. There was a recommendation
+[00:29:02] and response to take advantage of the innovation technology hub back here in DC. To sum up,
+[00:29:10] our global network of staff and partners is uniquely positioned to tackle platform
+[00:29:15] accountability. We outlined three ways that we're really well placed to respond.
+[00:29:21] One, we have connections in the field among the people who are seeing the real risks and
+[00:29:25] reward of these technologies. Secondly, we have connections in DC among the people who are
+[00:29:30] shaping public policy around the technology. And thirdly, we have connections in Silicon
+[00:29:36] Valley among the people who are developing these technologies. So finally, as users,
+[00:29:41] we cannot advocate our responsibility
+[00:29:43] to hold these platforms accountable,
+[00:29:45] to ensure that they serve our democratic values.
+[00:29:47] So if not us, then who?
+[00:29:49] Let's put some weight behind platform accountability.
+[00:29:52] Thank you.
+[00:29:54] Wow, thank you, Nadara.
+[00:29:55] And I really love this argument
+[00:29:57] because it really inscribes a very particular role
+[00:30:03] that USAID is incredibly well-placed
+[00:30:06] to make a difference.
+[00:30:07] And so we should really be taking advantage of that.
+[00:30:11] And then finally, last but not least,
+[00:30:13] Lisa Poggiali from Africa Bureau
+[00:30:16] is gonna talk about the group on messaging campaign.
+[00:30:19] Thanks, Josh.
+[00:30:20] Hi all, I'm just gonna be on video for a second
+[00:30:22] because I only have it on my phone.
+[00:30:24] So I'll go off now.
+[00:30:26] But thanks everyone who joined our messaging group
+[00:30:29] and thanks Adam for being our fearless leader
+[00:30:31] and giving the opening argument.
+[00:30:34] So as Adam noted in his opening argument,
+[00:30:36] it is naive to believe we'll be able to fully stop
+[00:30:39] or fully control disinformation.
+[00:30:42] But our group has concluded we can best mitigate
+[00:30:45] its destructive effects through positive messaging
+[00:30:48] and content generation.
+[00:30:50] As humans, we bond with others over stories and images.
+[00:30:54] We make meaning through telling our stories.
+[00:30:56] Powerful messages move people.
+[00:30:59] However, we know that not all messaging
+[00:31:01] and content creation is created equal.
+[00:31:04] For it to be effective,
+[00:31:05] we discussed that it has to be thoughtful,
+[00:31:08] targeted and context specific.
+[00:31:11] So what does that mean?
+[00:31:12] First, it means that messages should focus
+[00:31:14] on the values and ideas we want to promote
+[00:31:17] like freedom of expression, social inclusion and tolerance
+[00:31:20] but couch them in compelling stories and media forms
+[00:31:23] that will resonate with our target audience.
+[00:31:26] So we discussed how this might mean thinking of messaging
+[00:31:29] as a locally targeted marketing or advertising campaign
+[00:31:32] instead of a traditional strategic communications campaign.
+[00:31:36] It also might mean incorporating comedy, drama,
+[00:31:39] and the arts into messaging
+[00:31:40] if those are locally popular modes of expression.
+[00:31:44] Second, and relatedly,
+[00:31:45] we discussed that messages must be rooted
+[00:31:47] in a strong understanding of the cultures
+[00:31:50] of information sharing in the context that we work in.
+[00:31:53] So by cultures of information sharing,
+[00:31:55] I'm talking about the motivations
+[00:31:57] that drive people to share information,
+[00:31:59] the circumstances under which they share information,
+[00:32:02] the platforms and forms of media
+[00:32:04] use to share information, and the style and substance of the information itself, including
+[00:32:10] considerations like language, locally resonant symbols, and images. And I'll note one recent
+[00:32:18] example of research published in the International Journal of Communication that shows that in
+[00:32:23] Sub-Saharan Africa, citizens often share made-up news intentionally, and that they do so for
+[00:32:29] two primary reasons, civic duty and fun. So on the latter point, the researchers point out that in
+[00:32:35] Sub-Saharan African context, satire in the form of comic strips or comedy shows has historically
+[00:32:42] been an important alternative channel of information when trust in mainstream media is low.
+[00:32:47] And this is in large part because mainstream media has historically been owned by the state
+[00:32:52] and geared towards social elites in Sub-Saharan Africa. So if we understand this context in
+[00:32:57] in which sharing misinformation is viewed as entertainment,
+[00:33:00] we can employ a similar satirical style
+[00:33:03] in our own messaging campaigns,
+[00:33:05] which can help to build trust with our target audiences
+[00:33:08] and generate engagement.
+[00:33:09] And messages are powerful in part
+[00:33:11] because sharing them is a means to build
+[00:33:13] and maintain social bonds through trust.
+[00:33:16] So what is shared is not just news and information,
+[00:33:19] but also a sign of trust
+[00:33:21] between a sender and the recipient.
+[00:33:23] And so we're arguing that by creating messages
+[00:33:26] that resonate and that are targeting,
+[00:33:28] we can not only counter disinformation,
+[00:33:31] but also help to build trust,
+[00:33:33] which has the potential to generate
+[00:33:34] positive development outcomes
+[00:33:36] well beyond any one counter disinformation initiative.
+[00:33:40] And then finally, we noted that messaging
+[00:33:42] does not need to be generated by us.
+[00:33:44] And in fact, designing programs for use in particular
+[00:33:47] can generate their own content
+[00:33:48] around the issues they care about.
+[00:33:50] And this is especially issues that communities circulate
+[00:33:53] as disinformation is a great way to empower the communities we work with to engage in
+[00:33:59] healthy civic discourse and create alternatives to the damaging narratives that are unfortunately
+[00:34:04] saturating their online and frequently offline worlds.
+[00:34:08] Thanks.
+[00:34:09] Lisa, thank you so much for that.
+[00:34:12] And also, what I really appreciate about the argument you've made is that there's
+[00:34:16] a lot of evidence to show us how to do this right, and we just need to pay attention
+[00:34:22] to that evidence. So we're about to close up the hour, and I just hope that you all had
+[00:34:28] an opportunity to learn from your colleagues. I know I learned a lot from my colleagues.
+[00:34:33] I'm so honored to be working with these colleagues, with all of you. And we're going
+[00:34:40] to give you a second chance to vote on the argument that really resonated with you.
+[00:34:46] So Cheyenne's putting in another link into the polls,
+[00:34:49] if you look on the right hand side.
+[00:34:53] And I just want to, you know, while you're voting,
+[00:34:57] I want to just give my thanks to all of those of you
+[00:35:00] who spent an hour with us joining the conversation
+[00:35:03] in this collective opportunity to learn.
+[00:35:07] I want to give special thanks to all of our presenters,
+[00:35:11] the advocates and the rapporteurs
+[00:35:14] who made these really compelling cases
+[00:35:16] for the kind of work that we do and can do more of.
+[00:35:20] And I think they've all inspired us.
+[00:35:23] And I also wanna thank Sujin and Cheyenne,
+[00:35:25] our producers, for pulling this all together.
+[00:35:29] Again, I really wanna make a plug
+[00:35:32] for the disinformation primer.
+[00:35:34] There are more details and more resources
+[00:35:37] for all of us to collectively get smarter on this issue,
+[00:35:41] as well as get more creative,
+[00:35:42] which I think is a real takeaway
+[00:35:43] I took from hearing from Lisa's last point.
+[00:35:46] This does not have to be dry work.
+[00:35:49] This is actually kind of fun
+[00:35:50] and I hope we do have fun moving forward.
+[00:35:54] Regarding the primer,
+[00:35:55] we really are interested in getting your feedback.
+[00:35:58] We're open to suggestions on how to improve the product
+[00:36:01] and have, we put out some questions
+[00:36:04] in the followup survey to hear from you.
+[00:36:06] So if you have read it and you have some feedback,
+[00:36:10] don't worry about any hurt feelings.
+[00:36:11] We really wanna hear your open and honest criticism.
+[00:36:15] Again, thanks to all of you for joining.
+[00:36:18] I do believe that just the fact
+[00:36:20] that we have these kinds of discussions
+[00:36:23] that we're concerned about this issue
+[00:36:24] is a good indicator that we're moving
+[00:36:26] in the right direction on this issue.
+[00:36:28] So please await a follow-up survey from Suchin and Cheyenne.
+[00:36:34] And again, I wanna thank you all for taking this time.
+[00:36:37] And I guess we're gonna see results from voting soon.
+[00:36:41] And one thing about the voting, I just wanted to say,
+[00:36:45] it doesn't really matter who gets more votes.
+[00:36:48] I'm kind of interested in seeing
+[00:36:50] if there was a change in voting from the beginning
+[00:36:53] to the end of this session.
+[00:36:55] But I think all of these, and even regardless,
+[00:36:58] I think these are all legitimate approaches
+[00:37:01] and they all deserve more attention.
+[00:37:04] We only gave you a tiny glimpse of them right now,
+[00:37:08] but I hope this inspires you to study them further.
+[00:37:12] Thank you.
+[00:37:16] Thank you.
+[00:37:20] Thanks, Jerry.

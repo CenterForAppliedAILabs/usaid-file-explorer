@@ -1,0 +1,1039 @@
+[00:00:00] issues impacting our work.
+[00:00:01] Today's topic focuses on how democracies are currently
+[00:00:04] challenged in the information environment.
+[00:00:07] Given the nature of this important topic
+[00:00:09] and the ongoing work of USAID Democracy, Human Rights,
+[00:00:12] and Governance Center, we've decided
+[00:00:13] to co-host this event and to elevate its importance
+[00:00:16] and bring further awareness to this emerging issue.
+[00:00:19] For more information on disinformation,
+[00:00:20] you can view DRG's recently published Disinformation
+[00:00:23] Primer.
+[00:00:24] Daniel's going to put it in the chat box for us now.
+[00:00:28] So without further ado, it's my pleasure
+[00:00:29] introduce today's guest speaker, Dr. Daniel Rogers. Dr. Rogers is the co-founder and executive director
+[00:00:36] at the Global Disinformation Index, an NGO that aims to catalyze change in the tech industry
+[00:00:41] to disincentivize the creation and the dissemination of online disinformation.
+[00:00:46] Dr. Rogers is a physicist, an author, an expert at cryptography, cybercrime,
+[00:00:52] disinformation, and security. He currently teaches in the Cybercrime and Global Security
+[00:00:56] master's program at New York University and serves as a technical advisor for the United
+[00:01:01] Nations Development Program.
+[00:01:03] Dr. Rogers' presentation today will highlight the complexities of defining disinformation
+[00:01:08] and discuss tangible ways to counter it.
+[00:01:11] If you have questions during the presentation, please write them directly into the Google
+[00:01:15] Meet chat box.
+[00:01:16] We're going to leave about 20 minutes for discussion at the end of the presentation.
+[00:01:20] The QA portion of this presentation will be led by Johnny Walsh, the Deputy Assistant
+[00:01:25] administrator who oversees the Democracy, Human Rights, and Governance Center.
+[00:01:30] For your colleagues who do not attend this Google meeting, we will post a link to the
+[00:01:33] recording of the presentation on the SEC guest speaker series page of USAID's internal
+[00:01:38] website by tomorrow morning.
+[00:01:40] With that being said, I now happily hand it over to the floor to Dr. Rogers.
+[00:01:44] Dr. Rogers?
+[00:01:46] Thanks so much, and thanks everyone for joining today.
+[00:01:51] Thanks so much for the invitation to speak in front of such an esteemed audience.
+[00:01:55] I was telling your colleagues as we were just joining
+[00:02:00] that I always find an audience like this
+[00:02:03] a bit intimidating as while I know a lot about technology,
+[00:02:08] you all know a lot more about the world than I do.
+[00:02:11] So please feel free to be kind with your questions.
+[00:02:16] I always enjoy a fair debate on these subjects.
+[00:02:19] And I'll just open by saying I am by no means
+[00:02:24] the expert on this subject, merely a passionate,
+[00:02:31] someone whose passion has a bit of a working knowledge
+[00:02:33] from kind of being down in the trenches
+[00:02:35] and fighting it, so to speak.
+[00:02:38] A little bit more about my background,
+[00:02:39] just so everybody knows,
+[00:02:40] I spent about six years in the intelligence community,
+[00:02:45] doing technology development
+[00:02:47] for various cyber information operations.
+[00:02:50] From there, I left to start
+[00:02:52] a commercial dark web intelligence company
+[00:02:54] called Turbium Labs, it is now Deloitte.
+[00:02:57] And then from there, about three years ago,
+[00:03:00] wanted to found this nonprofit global disinformation index.
+[00:03:04] So I've seen a lot about the underbelly of the internet,
+[00:03:07] you know, from various perspectives,
+[00:03:10] and that informs kind of at least my view
+[00:03:13] on this particular subject.
+[00:03:16] So, entitled my talk,
+[00:03:20] the information disorder and its threat to democracy.
+[00:03:25] Really what I wanna talk about is this crossroads
+[00:03:30] that we're at.
+[00:03:30] I really think that we are living in this crossroads
+[00:03:35] or this sort of watershed moment
+[00:03:39] in the history of the internet,
+[00:03:40] the history of information.
+[00:03:42] And in fact, I would say that that moment
+[00:03:45] really started very specifically, I would say,
+[00:03:50] in about May of 2012.
+[00:03:53] So two things happen almost simultaneously,
+[00:03:56] within two weeks of each other.
+[00:03:59] In May of 2012,
+[00:04:02] one was the Bull at Naya Square protests
+[00:04:06] following Vladimir Putin's, you know, so-called re-election.
+[00:04:10] One of the largest, you know,
+[00:04:14] protest moments in modern Russian history.
+[00:04:20] all organized and organically on Facebook, actually.
+[00:04:27] And again, I'm sure folks in the audience here
+[00:04:29] know a lot more about this than I do,
+[00:04:31] but those protests, as I've studied them,
+[00:04:37] really kind of shook Putin pretty badly.
+[00:04:43] And the fact that a lot of the sort of tactics
+[00:04:47] that had worked previously around arresting union leaders
+[00:04:50] and things like that no longer worked,
+[00:04:52] and they kept persisting,
+[00:04:54] kind of kept organizing organically,
+[00:04:56] really kind of set a course for his regime
+[00:05:01] to target the internet's kind of burgeoning ability
+[00:05:06] to counter authoritarian regimes around the world.
+[00:05:15] And we love to talk about the Arab Spring,
+[00:05:17] But I think Bullion ISquare is a far more powerful example
+[00:05:21] of that.
+[00:05:21] So that was May, roughly mid-May of 2012.
+[00:05:28] Right around the same time frame,
+[00:05:30] Facebook as a company went public,
+[00:05:33] which was another watershed moment for the internet.
+[00:05:38] A lot of folks weren't sure what
+[00:05:40] to make of the Facebook IPO.
+[00:05:42] I don't know if anyone followed it,
+[00:05:45] But it was kind of, you know, at the time,
+[00:05:49] the internet business community kind of wasn't sure
+[00:05:51] what to make of the Facebook business model.
+[00:05:53] Of course, it's since become
+[00:05:55] one of the most valuable stocks in history.
+[00:06:00] And that business model,
+[00:06:01] specifically the kind of attention mediating
+[00:06:05] business model where you do whatever you can
+[00:06:09] to, you know, attract the attention of an audience
+[00:06:13] or a collection of audiences, in the case of Facebook.
+[00:06:18] And then monetize that audience
+[00:06:20] through a whole spectrum of means,
+[00:06:23] from advertising to merchandise sales,
+[00:06:25] to listening direct donations.
+[00:06:28] And that attention-driven business model,
+[00:06:32] the engagement at all costs,
+[00:06:35] has since proven to be the winning business model
+[00:06:39] in the current version of the internet.
+[00:06:43] And so these two kind of events converging it
+[00:06:47] literally within two weeks of each other
+[00:06:49] to me represents a moment in time
+[00:06:52] that we can say this is when it started
+[00:06:57] at a kind of global scale.
+[00:06:59] And make no mistake,
+[00:07:01] this was not a surprise to everybody.
+[00:07:03] There have been folks
+[00:07:04] in the kind of military strategy community
+[00:07:07] who've been talking about what they call
+[00:07:08] fifth generation warfare.
+[00:07:10] Fourth generation warfare, of course,
+[00:07:12] being the kind of state-on-network warfare
+[00:07:14] that has been characteristic of the global war on terror.
+[00:07:21] Fifth generation warfare looking much more
+[00:07:24] like network-on-network warfare,
+[00:07:26] where there's little to no division
+[00:07:28] between official military, civilian participation.
+[00:07:34] the idea of loose, ad hoc, almost stochastic networks
+[00:07:40] of individuals whose alignments are fleeting,
+[00:07:46] playing out a kind of culture
+[00:07:48] where it's something that has now emerged
+[00:07:50] as our kind of normal state of being.
+[00:07:52] And that's kind of where I get to the threat
+[00:07:55] to democracy piece of today's talk
+[00:07:59] that this really is fifth generation warfare
+[00:08:02] that we are currently experiencing,
+[00:08:04] whether we're looking at Crimea
+[00:08:07] or really anywhere else where conflict is currently raging.
+[00:08:14] And social media is the current kind of intermediary
+[00:08:19] by which this fifth generation warfare is playing out.
+[00:08:24] As I said, the dominant business model
+[00:08:27] of the internet today is engagement
+[00:08:31] of the cost of everything else.
+[00:08:33] And I think that just a constant stream of revelations
+[00:08:39] from NGOs like ours, insiders, et cetera,
+[00:08:43] have just shown time and time again
+[00:08:44] that these companies purely through maximizing,
+[00:08:49] doing what commercial entities do,
+[00:08:53] maximizing revenue have just shown to be
+[00:09:02] kind of some call it sort of the new chemical industry, right, then the new kind of
+[00:09:08] dominant business model with with with toxic externalities and this idea of rewarding engagement above
+[00:09:15] everything else has created an environment where well over half the world's population now
+[00:09:21] has their reality shaped by, you know, a pair of algorithmic
+[00:09:26] you know new or
+[00:09:28] whether it's an algorithmic newsfeed recommender systems
+[00:09:32] that warp and personalize their worldview to a degree
+[00:09:36] where it's almost a surprise
+[00:09:39] that we can't all agree on a shared reality anymore.
+[00:09:42] And to me, the stakes could not be higher.
+[00:09:48] I would say the enlightenment itself is actually at stake.
+[00:09:52] So that's my very dire introduction.
+[00:09:56] And I know there's a lot of folks
+[00:09:59] calls. I probably shouldn't just open it up to questions in line, but please feel free to push
+[00:10:05] back on that or to weigh in with further perspective as we go through the conversations. But let's
+[00:10:11] maybe take a step back and start with some definitions. So to me, the biggest challenge
+[00:10:16] in working in the kind of counter disinformation space, I should say, is defining disinformation
+[00:10:24] in the first place. And as we talk about it, I often talk about it as kind of trying to catch
+[00:10:31] smoke. So many definitions of disinformation rely on true and false. And even today, a lot of the
+[00:10:40] platform definitions that the major platforms use have some element of verifiable truth or falsehood.
+[00:10:48] And to me, this definition just doesn't work for a couple of reasons. I mean, first of all,
+[00:10:54] instinctually, I'm an empirical scientist by training, and I know that the best way we all have
+[00:11:02] to converge on truth, the scientific method, one of the most impactful products of the Enlightenment,
+[00:11:10] is itself messy and time consuming and often incorrect as it bumbles along.
+[00:11:17] And so to kind of rely on purely, is this fact true or not, to me as a scientist feels
+[00:11:23] almost like an impossible standard. But to me, it also feels a much more pragmatic and simple
+[00:11:29] text, which is what I call the Santa Claus. That if this information, as we all sort of intuitively
+[00:11:36] understand it, was purely about someone intentionally lying on the internet, then we'd all be
+[00:11:42] clamoring, this is timely given the timing of today's talk, you know, we'd be clamoring to
+[00:11:48] deplatform every mention of Santa Claus off of Facebook, and we're clearly not doing that.
+[00:11:53] like this tooth fairy page on Facebook would be the obvious violation of their standards and yet
+[00:11:59] clearly it's not a problem and so you know the norad santa tracker would become you know a big
+[00:12:04] deal except it's not right i mean the norad santa tracker is technically speaking the
+[00:12:08] u.s government lying to people on the internet i hate to disappoint anyone in the crowd um
+[00:12:14] and so in fact even of course often the goal of those who intentionally spread this
+[00:12:20] information is to paralyze the conversation and argument over
+[00:12:24] what is and isn't true.
+[00:12:27] And so relying on a sort of true false definition
+[00:12:31] or any sort of false dichotomy-based definition
+[00:12:34] of disinformation, I think, can not only
+[00:12:38] fail these simple tests, but actually play right
+[00:12:40] into the adversary's hands.
+[00:12:43] So a better example on which I'd
+[00:12:46] like to build a definition is this one.
+[00:12:48] So Breitbart News is widely considered in the community
+[00:12:55] at this point to be a frequent peddler of disinformation,
+[00:13:02] surely coming out of the last election cycle they were.
+[00:13:06] They're certainly on our radar at the Global Disinformation
+[00:13:09] Index as a high-risk outlet.
+[00:13:11] And one of the things they have perpetually
+[00:13:14] on their site is this section entitled
+[00:13:17] crimes by illegal aliens. And the thing about this section, and similar to a lot of what we do,
+[00:13:23] you know, whether it's around the election or vaccines or you name it, is have a series of
+[00:13:30] what amounts as kind of local news stories, each of which is sort of based, you know,
+[00:13:37] somewhere in fact, that if you fact check the bulk of these stories, they would fact check
+[00:13:42] to be correct, and yet Breitbart curates these individual, you know, elements of the truth that
+[00:13:49] are kind of cherry-picked among all local news stories into this section called crimes by illegal
+[00:13:54] aliens. And if you think about what they're doing here, they're cherry-picking kind of
+[00:13:59] individually fact-checkable pieces of truth into a broader implicit narrative. And in this case,
+[00:14:06] this implicit narrative is an anti-immigrant narrative, that immigrants disproportionately
+[00:14:12] commit crimes. If I only show you the crimes committed by immigrants, then you will get the
+[00:14:20] impression that immigrants disproportionately commit crimes, which of course is statistically
+[00:14:24] incorrect actually. Immigrants are statistically less likely to commit crimes. And so right
+[00:14:30] there is a sort of implicit narrative that is intentionally misleading, that is built using
+[00:14:37] cherry-pink elements of the truth. And that gets us to at least how we at the Global Disinformation
+[00:14:42] Index think about the concept of disinformation through the lens of what we call adversarial
+[00:14:48] narrative complex. And these adversarial narratives, they have a number of kind of
+[00:14:55] defining features. One is that they can be implicit or explicit. And so, you know,
+[00:15:00] as we showed with the Breitbart example, it's an implicit anti-immigrant narrative. They're
+[00:15:05] intentionally misleading. That gets way to the core of the intent. So just being incorrect by
+[00:15:13] accident is clearly not enough. More importantly, though, adversarial against an at-risk
+[00:15:19] individual group or institution. And so that's where we get to talk about the anti-immigrant
+[00:15:23] nature of that narrative. If you think about the anti-vax narratives that are rampant today,
+[00:15:29] they're generally very anti-government or anti-science or anti-medicine.
+[00:15:36] And then most importantly, these adversarial narratives create a risk of harm.
+[00:15:44] And that, I think, is the most important part of the definition. And in fact, if you think about
+[00:15:48] how the Santa Claus test makes its way through this definition, not only is it not necessarily
+[00:15:57] adversarial, but there's obviously no risk of harm created. And yet if you think about
+[00:16:03] sort of the anti-immigrant narrative I just showed you, there's a clear risk of harm and that that
+[00:16:08] is the kind of content that feeds anti-immigrant violence, hate crimes, et cetera. And I should
+[00:16:14] also point out that that risk of harm doesn't have to necessarily be against the group
+[00:16:19] against which the narrative is adversarial. So if a narrative is an anti-immigrant case,
+[00:16:26] it is. But if you think about something like the anti-vax narrative, which is our anti-science or
+[00:16:31] anti-medicine, you know, it's not scientists or doctors necessarily who are slated to be harmed
+[00:16:37] by that narrative. And yet it still, you know, creates this risk of harm to some third party.
+[00:16:44] The thing we like about this definition is it really transcends those false binaries,
+[00:16:49] and it allows us to actually identify these adversarial narratives by
+[00:16:56] topic. So instead of saying this is disinformation, we say this piece of content is anti vaccine,
+[00:17:02] or this piece of content is racist, right? And the other thing I like about this definition,
+[00:17:08] getting to that point, is that it really sort of gives you a broad spectrum to understand
+[00:17:16] these intuitive links. Like whenever, and I get into this when I teach a class on narrative
+[00:17:21] warfare at NYU, why is it whenever we talk about disinformation, we always end up talking
+[00:17:26] about extremists and hate groups. And this is why, because hate speech and bigotry are
+[00:17:34] the most adversarial of adversarial narratives, and that's why they fall to us under this
+[00:17:39] umbrella of disinformation. So once again, I'm sure I just stirred up a whole lot of
+[00:17:44] controversy. Please feel free to beat me up on this in the Q&A, but I'll press on.
+[00:17:53] So just some quick examples of pernicious adversarial narratives as
+[00:18:00] we've been defining them. I just took these recent examples from kind of
+[00:18:04] the November of this past year and in fact I have actually gotten, our
+[00:18:11] organization has had backs and forth with Breitbart News about exactly this
+[00:18:15] kind of headline on Breitbart where they're quoting Rudy Giuliani in the
+[00:18:21] headline and saying, well, it's not this information, because he really did say that. And, you know,
+[00:18:27] of course, we come back and say, well, by simply quoting Rudy Giuliani and not explaining
+[00:18:31] in your article that there's no basis in, you know, fact for what he's saying, you're
+[00:18:37] furthering this adversarial narrative, even if technically speaking, you know, what
+[00:18:42] you wrote is true that he did say this. Similarly with this maybe slightly less well
+[00:18:48] well-known left side, the activist post,
+[00:18:53] they're a pretty heavily anti-vax website.
+[00:18:56] And here they're talking about a press conference
+[00:18:59] that the LA County Sheriff gave,
+[00:19:01] where instead of saying the LA County Sheriff
+[00:19:03] came out against the COVID vaccine mandate,
+[00:19:05] they call him courageous in the headline,
+[00:19:07] that it's part of how they take a kernel of truth
+[00:19:11] and either editorialize it,
+[00:19:13] present it, somehow overlay an implicit narrative on top,
+[00:19:16] or in this case, maybe not so implicit.
+[00:19:21] So let me quickly talk about how we think
+[00:19:23] about the disinformation spectrum.
+[00:19:26] And I like to think about this
+[00:19:29] as a sort of true deep playing credit
+[00:19:33] for some of these labels to a collaborator of mine
+[00:19:35] who's an undergraduate at Yale right now.
+[00:19:41] But I kind of think about it along these two axes.
+[00:19:44] You have essentially spectrum of motivations
+[00:19:48] from purely kind of political or geopolitical or ideological.
+[00:19:53] If you assume you can call nihilism an ideology,
+[00:19:56] the way to be purely financially motivated,
+[00:20:01] threat actors who are doing anything
+[00:20:03] from selling t-shirts to running advertisements
+[00:20:08] to selling supplements on the website.
+[00:20:13] And I should point out another well-known actor,
+[00:20:15] Alex Jones of the infamous website Infowars.com.
+[00:20:21] I would put more towards the financially motivated side
+[00:20:24] of the spectrum in that, by his own admission
+[00:20:27] during his divorce proceedings,
+[00:20:29] the purpose of his website is to sell his supplements.
+[00:20:33] And again, at whatever cost,
+[00:20:35] including to the American democracy.
+[00:20:39] And then on the other axis,
+[00:20:40] I think about the level of organization
+[00:20:43] of that particular factor, from highly centralized state
+[00:20:48] actors and control private influence operators
+[00:20:51] to the decentralized community of 4chan trolls
+[00:20:57] all the way to the infamous Macedonian teenagers
+[00:21:00] who were running ad-supported disinformation outlets
+[00:21:04] during the 2016 election cycle.
+[00:21:07] And one of the things that we focus on at GDI
+[00:21:12] is really the kind of bottom right,
+[00:21:15] mostly of this threat spectrum.
+[00:21:18] Not that the rest is not significant,
+[00:21:20] but in our view, the bulk of the volume
+[00:21:26] of open web online disinformation
+[00:21:29] is in one form or another there to make money.
+[00:21:35] And of course, if you ask the behavioral economist,
+[00:21:39] which I have had extensive discussions with folks
+[00:21:43] in that discipline, right?
+[00:21:45] It's obviously not trivial to separate out these motives
+[00:21:49] when the financial motives so clearly align
+[00:21:55] with the ideological motive, right?
+[00:21:56] And if somebody has a particularly extreme ideology
+[00:22:00] that happens to make them a lot of money
+[00:22:02] through social media,
+[00:22:04] then it's very hard to separate out
+[00:22:07] what their particular motivation is
+[00:22:09] And the way I like to think about it
+[00:22:11] is it makes them both more dedicated to that ideology,
+[00:22:20] because they happen to make a good living off of it, too.
+[00:22:24] And so I obviously want to make sure
+[00:22:26] that that is asterisked in this obviously overly
+[00:22:30] simplified model.
+[00:22:33] And then one more important point that I'll make
+[00:22:36] is that the harm from this kind of activity is very real.
+[00:22:40] One thing we heard a lot as we started this journey,
+[00:22:44] and we're thankfully hearing less and less,
+[00:22:48] is, so people are lying online, so what's the big deal?
+[00:22:52] Or it happened online, but not in the quote, real world.
+[00:22:55] And I hear this all the time.
+[00:22:57] It happened on the internet, but it
+[00:22:59] didn't happen in the quote, real world.
+[00:23:01] And I'm here to argue vehemently
+[00:23:05] that that separation between quote,
+[00:23:08] online in court, the real world is antiquated
+[00:23:12] and needs to be retired.
+[00:23:14] It's like these days saying,
+[00:23:16] well, it only happened in the newspaper,
+[00:23:17] it couldn't happen in real life, right?
+[00:23:20] That this kind of activity,
+[00:23:24] and to me the best example is the last two years
+[00:23:28] of the COVID-19 pandemic,
+[00:23:31] where it's been shown time and time again
+[00:23:34] that people's information diets have very clear,
+[00:23:39] strong, robust, causal relationships
+[00:23:42] with their health outcomes in the COVID-19 pandemic.
+[00:23:47] There's an amazing study by an economist in Zurich
+[00:23:52] named David Yanagizawa-Drott, and in fact,
+[00:23:55] I will go ahead and just drop a copy of this paper
+[00:23:58] to anyone who feels like reading
+[00:23:59] an economics paper in their spare time.
+[00:24:03] is really kind of hammering home the link
+[00:24:08] between information diet and health
+[00:24:12] outcome during the pandemic.
+[00:24:15] And so I would highly recommend,
+[00:24:18] without me spending time today getting into it,
+[00:24:21] reading this paper in detail, because I
+[00:24:24] think there's nothing that makes a better case than it.
+[00:24:28] And so I hope to put that to bed,
+[00:24:30] or hope that we as a community
+[00:24:31] put that distinction to bed and understand
+[00:24:33] that what people consume from an information perspective
+[00:24:36] has a very clear and real impact on their physical lives.
+[00:24:43] So let's quickly talk about the universe of current efforts
+[00:24:48] to combat disinformation right now.
+[00:24:51] First off, you can tell by my definition
+[00:24:55] that simply checking is not enough,
+[00:24:57] and often can actually be counterproductive
+[00:25:00] and drag the community down into the mire of arguing
+[00:25:04] over what is and isn't true, and often inadvertently
+[00:25:07] amplify these adversarial narratives
+[00:25:09] merely by the act of fact-checking.
+[00:25:11] I don't want to overstate that and say
+[00:25:13] that fact-checking has no place.
+[00:25:15] It clearly does.
+[00:25:16] But I think too often our community
+[00:25:18] relies purely on fact-checking as the answer
+[00:25:20] to the problem.
+[00:25:23] I want to point out that there is a chasm of mistrust
+[00:25:26] between public entities and for-profit private entities
+[00:25:30] And really, this comes down to one of our biggest obstacles
+[00:25:34] is the culture of Silicon Valley,
+[00:25:36] the culture of the tech community, which
+[00:25:40] has very deep libertarian origins
+[00:25:44] and really does not trust the government
+[00:25:48] to be part of this solution.
+[00:25:50] And also has very, and this gets to my third point,
+[00:25:55] very conflicted interests in terms
+[00:25:58] of the commercial success and the sheer scale
+[00:26:05] of how lucrative these engagement-driven business
+[00:26:09] models are.
+[00:26:11] And then the last thing I'll say
+[00:26:12] is a lot of the solutions just simply
+[00:26:14] don't scale to the size of the problem
+[00:26:17] or lack the expertise or technical sophistication that
+[00:26:20] is required.
+[00:26:21] So let me tell you a little bit about our organization,
+[00:26:23] just so that you know where I'm coming from,
+[00:26:25] we kind of set up the Global Disinformation Index,
+[00:26:29] really to fill that need between the limitations
+[00:26:32] that I just outlined.
+[00:26:34] So we're an independent, neutral,
+[00:26:36] transparent, not-for-profit entity,
+[00:26:38] co-headquartered in London and New York,
+[00:26:42] funded by a diversity of funders from around the world
+[00:26:47] and across the political spectrum,
+[00:26:49] and really focused on, as I said during the intro,
+[00:26:54] catalyzing change in the tech industry through a number of activities from indexing open web
+[00:27:10] content for disinformation risk, which is something we actually push out into right now mostly
+[00:27:16] the ad tech and platform communities, bespoke sort of open source intelligence work, tracking
+[00:27:23] adversarial narratives and threat actors across most fringe platform space, and then ultimately
+[00:27:30] engaging with policymakers in DC and in Brussels and elsewhere to help shape the tech reform
+[00:27:37] conversations that we think are critical to solving this problem in the long term, and I'll
+[00:27:41] talk a little bit about what they are at the end. We're a global organization covering at this
+[00:27:47] point, 20 or so different media markets.
+[00:27:52] Currently, six seem to be 10 different languages
+[00:27:56] across our tech stack.
+[00:27:58] And growing this literally quarter by quarter,
+[00:28:01] we had probably three to four media markets a quarter.
+[00:28:04] And so far, we've had a pretty substantial impact.
+[00:28:08] A year ago or more, we estimated
+[00:28:12] that there was about $250 million,
+[00:28:15] $200 to $250 million being spent on ads alone
+[00:28:19] across the various sites that we track and deem
+[00:28:22] that high risk.
+[00:28:23] Over time, we've partnered with more and more commercial entities
+[00:28:29] in the ad tech space, and by our estimates,
+[00:28:32] have cut that funding in half.
+[00:28:34] So what we say, we've cut $100 million,
+[00:28:37] still have another $100 million to go,
+[00:28:40] but we are slowly chipping away at this problem.
+[00:28:45] And we are but one of a large community of organizations,
+[00:28:52] government, NGO, even just sort of Twitter movements
+[00:28:56] that are working to combat this
+[00:28:59] at the commercial and grassroots level.
+[00:29:01] Obviously there are big government efforts as well,
+[00:29:04] and they fall into kind of three buckets,
+[00:29:06] and this is where I'll kind of close
+[00:29:08] by talking about a couple of points to me
+[00:29:12] and to our organization, what we think
+[00:29:14] is the key to combatting this at a societal level.
+[00:29:18] The first is media literacy and really kind of educating
+[00:29:23] the world on the way their information environment is
+[00:29:28] currently being shaped and manipulated and generally
+[00:29:34] influenced by this kind of activity
+[00:29:36] and pointing out that harm and the impact
+[00:29:40] that it has on their lives.
+[00:29:41] That ultimately, if people know that they're
+[00:29:43] going to be fooled, it's a great inoculation.
+[00:29:48] So I like to say, merely by the fact
+[00:29:50] that we have all gathered here, all 131 of us
+[00:29:53] have gathered here today to talk about this problem
+[00:29:55] is a big step towards the solution.
+[00:29:58] And there's different organizations focusing
+[00:30:00] on different aspects of this.
+[00:30:01] I hear from half the folks in the space,
+[00:30:04] oh, we need to educate young people.
+[00:30:05] I always say, well, young people grow up digitally native.
+[00:30:07] They understand how little it takes
+[00:30:09] to put something on the web.
+[00:30:11] Whereas, you know, the older generation
+[00:30:13] that grew up with television tends to trust more
+[00:30:15] what comes out of the glowing box
+[00:30:17] and maybe needs to be educated more in this business model.
+[00:30:19] But at the same time, you know,
+[00:30:21] those same young people are going out and needing Tide Pods.
+[00:30:23] And so maybe they do need a little help.
+[00:30:24] And so there's different organizations here,
+[00:30:27] first draft news to focus on educating journalists
+[00:30:32] in newsrooms about this
+[00:30:33] and how to inoculate themselves.
+[00:30:36] Even the AIRP is getting involved
+[00:30:38] in teaching seniors about internet literacy.
+[00:30:41] There's a new organization, the Disinformation Project,
+[00:30:44] focusing on educating, creating curricula
+[00:30:47] for high school students.
+[00:30:49] Really anything we can do anywhere around the world
+[00:30:52] to make people understand how their information environments
+[00:30:56] are being manipulated is a positive.
+[00:30:59] And so that's the first bucket.
+[00:31:01] The second bucket is the platform-level intervention.
+[00:31:05] And this is everything from kind of the day-to-day whack-a-mole,
+[00:31:10] we call it, of trust and safety teams knocking down content
+[00:31:15] and kicking people off of a platform here or there,
+[00:31:18] all the way to the more structural-level reforms
+[00:31:21] that I'm going to talk about in the next slide of the broader
+[00:31:23] tech reform conversation.
+[00:31:25] And we put ourselves in this category of intervention,
+[00:31:30] along with other NGOs like the Center for Counterintuitive Hate,
+[00:31:33] Twitter movement Sleeping Giants, other organizations as well.
+[00:31:37] And then the third category, what I call the ground war of
+[00:31:41] disinformation, which is the counter messaging.
+[00:31:44] And this is really, you know, unfortunately in the days where you,
+[00:31:47] you know, these same platforms that are influencing our realities are
+[00:31:51] are up for rent and, you know, and accept cash for eyeballs,
+[00:31:58] we can use that infrastructure to fight back. And I think that our organization's really pioneering
+[00:32:04] this work, like the folks at Reality Team and within the government as well. We're seeing now
+[00:32:10] with getting people vaccinated, all the work you can do to buy up people's attention and
+[00:32:15] feed them counter messages that are credible. It's not about arguing with the disinformation,
+[00:32:22] and it's about feeding people, you know, drowning it out with, you know, or, I forget the word,
+[00:32:30] but better narratives and less harmful narratives.
+[00:32:35] And so, if we dig down into just one of these buckets that I spend most of my time on,
+[00:32:41] and I apologize for all the words on the screen, hopefully at a later time you'll have
+[00:32:44] time to read some of this, but to me, the tech reform conversation that's going
+[00:32:49] on in the world, in DC and in Brussels and elsewhere, is one of the most important pieces
+[00:32:57] of navigating this crossroads of the internet that we're in and preserving, frankly, the
+[00:33:05] Enlightenment. And it really actually comes down to three very kind of pragmatic and
+[00:33:13] almost mundane areas of regulatory enforcement. One is antitrust. One of the biggest problems
+[00:33:18] that we have experienced having been out
+[00:33:21] in the world of commercial ad tech
+[00:33:24] as we've tried to push our data
+[00:33:28] to help stem this tide of money flowing
+[00:33:30] to disinformation threat actors
+[00:33:32] is that most of the folks who buy ads on the internet
+[00:33:36] who ultimately pay for everything we read
+[00:33:39] want this to change
+[00:33:40] but have very little market power to do it.
+[00:33:42] And last summer, if everybody remembers
+[00:33:45] the Stop Pay for Profit campaign
+[00:33:47] in which Facebook was defiant in the face of a revolt
+[00:33:51] by 200 of their largest advertising clients,
+[00:33:55] any company that can be defined in the face of 200
+[00:33:58] of their most high profile clients
+[00:33:59] is a company that has too much market power.
+[00:34:02] And so to us, antitrust enforcement is one big part
+[00:34:05] of how you create a more competitive
+[00:34:06] and ultimately less toxic marketplace.
+[00:34:10] Privacy regulation is the other one.
+[00:34:12] Personal data is the fuel that feeds these algorithmic engines that
+[00:34:19] that that that addict us to these platforms.
+[00:34:23] But there's an even deeper connection.
+[00:34:25] And if you follow the work of Dr.
+[00:34:27] Johnny Ryan at the Irish Civil Liberties Council,
+[00:34:31] you know the the mass kind of theft of audience data from publishers
+[00:34:35] has gutted the traditional media and journalism business model.
+[00:34:39] And when a high profile media outlet like BuzzFeed News,
+[00:34:43] which had 10 times more eyeballs than any other media outlet
+[00:34:47] a few years ago, can't afford to employ journalists,
+[00:34:51] then clearly something is broken in the media business model.
+[00:34:55] And it's because through the details
+[00:34:58] of how programmatic advertising works
+[00:35:00] and how private data has been smeared all over the web
+[00:35:05] has led to this situation where publishers no longer control
+[00:35:09] their audience data and thus have lost their core asset
+[00:35:12] to the platforms that manage the pipes at Google.
+[00:35:16] And so that creates a situation
+[00:35:20] where they can't make money anymore.
+[00:35:22] And we end up with these big journalism vacuums
+[00:35:26] that get filled by the lowest quality content.
+[00:35:31] And so to us, privacy regulation actually has a key piece
+[00:35:34] of countering the death of quality journalism
+[00:35:38] and the rise of disinformation.
+[00:35:40] And then lastly, platform liability reform,
+[00:35:43] like that there's this sort of almost ahistoric
+[00:35:48] and quirky regulatory carve out created by Section 230
+[00:35:52] of the Communique of Two Decency Act,
+[00:35:54] which has given carte blanche to platforms
+[00:35:58] to act in ways that they know are harmful
+[00:36:01] without any legal consequence.
+[00:36:02] And of course, we aren't here to argue
+[00:36:05] that, of course, we value free speech as much or more
+[00:36:11] than any other organization.
+[00:36:14] And yet blanket liability waivers like this
+[00:36:17] have created a situation where these companies can
+[00:36:20] act with impunity with almost no recourse
+[00:36:23] and have clearly impacted the world
+[00:36:26] in increasingly harmful ways.
+[00:36:28] And so to us, these three pillars of tech reform
+[00:36:31] are where we focus our policy work.
+[00:36:34] and are just one part of a larger spectrum
+[00:36:38] of countering disinformation.
+[00:36:39] So I know I've sort of dumped a lot on you.
+[00:36:43] I think I've used up a little bit more
+[00:36:45] than my allotted time.
+[00:36:46] So with that, I'd love to stop here
+[00:36:49] and dive into a robust conversation
+[00:36:52] about this really interesting topic.
+[00:36:57] Danny, thanks so much for that massively helpful rundown.
+[00:37:02] The work you're doing is amazing.
+[00:37:03] The analysis you presented is amazing.
+[00:37:06] What I'll do is, so I'm Johnny,
+[00:37:08] I'm what we call a deputy assistant administrator here
+[00:37:11] overseeing Democracy, Rights, and Governance Center.
+[00:37:14] We just came out of the summit for democracy,
+[00:37:16] which was like on one level a summit,
+[00:37:18] but also a reason to take stock of everything that we do.
+[00:37:21] And just as a personal observation,
+[00:37:23] the single thing that I felt most frustrated
+[00:37:25] that we couldn't, we struggled to come up
+[00:37:27] with like really meaningful new things
+[00:37:30] that we could do on a given topic
+[00:37:32] across the panoply of threats to democracy,
+[00:37:34] disinformation was perhaps the one where it was hardest to come up with something big and new,
+[00:37:40] which doesn't mean it's impossible, but it means fresh thinking of the sort you're giving us is
+[00:37:44] really helpful. For the group, what I'll say is we've got both hands raised and questions in the
+[00:37:51] chat. I'm inclined to just accept either one, so I will turn over to that after shamelessly
+[00:37:56] taking a moderator's prerogative to ask the first one. There are a couple of analytic
+[00:38:03] points I'm interested in following up. I mean, I won't for right now. The most immediate thing is
+[00:38:08] our minds have to go quickly to the latter part of your presentation, like what can we do about
+[00:38:12] the problem? And in addition to the categories of interventions that you've listed, is there an
+[00:38:18] example of a counter disinformation campaign that you keep in your head as particularly
+[00:38:24] successful in defeating, neutralizing, reducing the severity of a disinformation campaign,
+[00:38:32] a disinformation problem that maybe a country did or or some other sector of a society did.
+[00:38:38] And to the extent you have in your head, like give us the anatomy of that successful campaign
+[00:38:43] and what we might learn from it. Yeah and I mean as as tempting as it is for me to think
+[00:38:48] about like sort of obscure historical examples that are fascinating from a history perspective,
+[00:38:54] I kind of want to just point to one two high profile ones that I'm sure we're all familiar
+[00:39:01] they're one domestic and one international.
+[00:39:06] So the first one, I'll do these in chronological order.
+[00:39:09] The first one is, if you remember to McCrom's election
+[00:39:16] in France years ago,
+[00:39:20] literally the week before the election,
+[00:39:22] there was a sort of analogous hack and dump campaign
+[00:39:27] campaign that came out just as people were about to head to the polls in France, where
+[00:39:34] they got his private emails and leaked them all over the web.
+[00:39:41] And there were two things that basically put the, or stopped that effort.
+[00:39:48] And that was very much just exactly the same tactic that they had just deployed in
+[00:39:52] the United States. But the two things that stopped that dead in its tracks, one is the fact that
+[00:40:04] France has this sort of media blackout law, right? And this is not something that we can replicate
+[00:40:08] here in the US per se, but just an example of a thing that did happen, right? That the French
+[00:40:13] press was suddenly like, they couldn't even cover it because they're not allowed to cover
+[00:40:17] anything more about the election in that kind of week leading up to the election.
+[00:40:20] So that was kind of almost a miscalculation on the Russians' part, to not take that into
+[00:40:26] account when they executed this. One of the things that you'll hear me say a lot is they're
+[00:40:30] not actually that good at it. They just have a lot of clips, as we would say.
+[00:40:38] But the bigger thing that I think Macron did beautifully was understand that it wasn't about
+[00:40:45] the content, it was about the narratives. And if you think, you know, maybe I don't want to
+[00:40:50] disrupt the hands raised here, but just in your head, you know, raise your imaginary hand if you
+[00:40:58] read every single one of Hillary Clinton's emails that was leaked to the web relating to the 2016
+[00:41:03] election. Literally, I'm sure none of you have. I have. I didn't, right? You know, there were
+[00:41:07] thousands of them. The idea was there were so many emails that no one could actually read
+[00:41:11] them, so we all just kind of relied on someone else to shape what that narrative was, kind of a blank
+[00:41:15] slate. It's just like the Mueller report, you know, no one actually, I mean, probably more of us read
+[00:41:20] more of the Mueller report, but still, like, most people didn't dig into 400 pages of what, you
+[00:41:25] know, Mueller wrote. Instead we relied on whatever the overarching narrative that came out of, you
+[00:41:30] know, Bill Barr's office, right? So what Macron did was understand that this was a narrative
+[00:41:37] about and not an argument over individual, you know, emails about having tea or, you know,
+[00:41:43] whatever. And so what he did was immediately grab control of narrative. And the narrative
+[00:41:51] in an event like that in the, you know, in the, I hacked your emails and leaked them on the web
+[00:41:58] is not, again, not about the emails. It's kind of the old playground, like I pulled your
+[00:42:02] pants down and made you look you know made you look weak ha ha ha and what he
+[00:42:07] did was say kind of to you know torture this playground analogy those weren't
+[00:42:13] even my real pants I have other pants underneath and you look like the fool
+[00:42:16] and he said you know we knew you were gonna do this so all there's a
+[00:42:19] whole bunch of fake emails in there and it's all fake anyway I mean kind
+[00:42:22] of what I thought we thought you know the Clinton campaign should have
+[00:42:25] done which is they like like those are all email and just dismiss the
+[00:42:29] whole thing as, you know, as, as, as them getting full, right? So it's really about like, it's, again,
+[00:42:37] I think what they did well was controlling that narrative. Another example that's a little
+[00:42:42] different is the whole kind of, when it's a little more kind of close to home. And again,
+[00:42:47] I don't know how I apologize if it's a little bit sort of a faux pas to be talking about like
+[00:42:54] domestic politics in a forum like this. But if we all remember back to the Hunter Biden
+[00:42:58] and laptop leaks in the New York Post published,
+[00:43:02] leading up to the 2016 election, or to 2020 election,
+[00:43:05] it had a very different impact in the campaign
+[00:43:08] than the Hillary Clinton email leaks
+[00:43:10] had in the 2016 election.
+[00:43:12] And in large part, that was because organizations
+[00:43:15] like First Draft had been spending four years
+[00:43:17] going around the newsrooms explaining
+[00:43:20] what a disinformation campaign looked like,
+[00:43:22] what to ask, what to look for, and how to treat it.
+[00:43:25] And almost every media outlet that was presented
+[00:43:27] with that kind of weirdly fake Hunter,
+[00:43:30] stolen Hunter Biden laptop story,
+[00:43:32] and data that said this doesn't smell right
+[00:43:35] and we can't validate it and didn't give it oxygen
+[00:43:38] except for the New York Post.
+[00:43:39] And it kind of stopped it dead in its tracks.
+[00:43:42] And so that's what I mean when I talk about
+[00:43:44] media literacy and education is simply by the fact
+[00:43:49] that all of us have been talking about this problem
+[00:43:51] for four years,
+[00:43:52] change the environment,
+[00:43:54] you know, resectiveness to something like that that I think had a big impact on the income.
+[00:44:02] That's great. Both good answers. Thank you for that. Maybe what I'll do is go to Edgar with the hand raised and then I'll read out a couple of questions that are in the chat after that.
+[00:44:15] Hi, good afternoon. So when I was looking at your threat actor spectrum.
+[00:44:23] Have you noticed like any of the threat actors beginning to kind of work with each other for example
+[00:44:30] Like a state actor and a grassroot troll
+[00:44:34] Okay, so then with that
+[00:44:39] I'm sorry good. I would say I apologize. I should have emphasized that that you know, these are by no means
+[00:44:46] Distinct categories and that there's a huge amount of overlap and interaction between all parts of that spectrum
+[00:44:51] But yeah, continuously.
+[00:44:52] Are you seeing any like higher trends with state actors
+[00:44:56] using, you know, grassroot trolls or private influence
+[00:45:02] or financially motivated markets or anything like that?
+[00:45:04] Or is it just all across the board
+[00:45:07] you're all using each other?
+[00:45:09] I mean, I think it's definitely all using each other.
+[00:45:12] And a lot of these sort of interactions are difficult
+[00:45:15] at any kind of, you know, you can certainly point
+[00:45:17] to different examples of interactions, right?
+[00:45:20] I mean, look, remember that Internet Research Agency
+[00:45:22] is a private marketing firm owned by Pergosian, right?
+[00:45:27] That it is ostensibly a commercial entity
+[00:45:30] tied to an oligarch who's close to a mafia boss
+[00:45:36] who happens to be the head of a petro state, right?
+[00:45:37] So like, there's a lot of,
+[00:45:39] I just put a lot of pieces of red yarn
+[00:45:41] on the corkboard there,
+[00:45:42] but absolutely there's a huge amount of interaction.
+[00:45:47] I think there's also,
+[00:45:49] even if you don't talk about the like exact business dealings between state actors and
+[00:45:54] commercial entities and grassroots trolls and you know the kids in Macedonia who I've always
+[00:46:00] wondered who trained them how to you know make so much money on advertising although it's not
+[00:46:04] actually that hard in hindsight. I think if you look at the narrative level it's worth even
+[00:46:11] more profound where you know if you think about the sort of fringe platform community just
+[00:46:17] like, best believe intelligence communities are watching 4chan closely to look for what narratives
+[00:46:24] are emerging from the kind of extremist communities. I mean, it's no accident that Telegram is,
+[00:46:30] you know, run, you know, is sort of run at the pleasure of the Russian government and has this
+[00:46:37] kind of, you know, fake end-to-end encryption that's easily, that's easily backdoor, right?
+[00:46:41] like it's infrastructure that's there as a kind of primordial soup from which these adversarial
+[00:46:50] narratives can emerge and then what we sort of think about it in this sort of brush fire arson
+[00:46:55] model where there's little conflagrations that pop up and then and then you know you'll see
+[00:47:02] some big tailwind from say a state actor use their production value to pick up on one of those
+[00:47:07] threads put a lot of production value and a lot of audience behind it and really give it oxygen and we
+[00:47:13] we outlined actually the origin of like the whole 5g conspiracy theory movement um in our adversarial
+[00:47:20] narratives paper which i can try to at least show you the the cover of if you can pull this
+[00:47:26] this report from our website and actually pick apart the origins of the 5g conspiracy theory
+[00:47:32] movement there were some fringe people on twitter and on making some obscure youtube videos
+[00:47:37] that then RT picked up on and turned it into a six-part documentary series
+[00:47:42] that they blasted out over satellite television and then not a month later
+[00:47:46] turned into a one-night special on Tucker Carlson's show and that's
+[00:47:51] sort of in set narrative exception when something jumps that gap from being
+[00:47:55] you know a thing a bunch of people on telegram are talking about to be a
+[00:47:59] thing that they're talking about on Fox News is the goal right and really
+[00:48:06] kind of clearly demonstrates that interplay between those different parts of the spectrum.
+[00:48:12] Does that make sense? Yeah, I feel like that's exactly what I was kind of pointing out to,
+[00:48:17] and I think my last question would be, I feel like that's the bigger problem that we're seeing
+[00:48:22] now with this information, and it's like reach, it's impact. Are there any interventions
+[00:48:28] that you could maybe just quickly point to what you might suggest as far as, you know,
+[00:48:35] countering that. Yeah, so beyond that large scale, like the sort of ecosystem wide package
+[00:48:41] of interventions I talked about at the end of the talk there, there's like specifically kind of
+[00:48:48] platform level intelligence on that primordial suit. What is going on in those fringe
+[00:48:54] communities right now that we should be paying attention to? And that's part of what we do at
+[00:48:58] GDI is track that stuff. Like, you know, we're watching emerging themes around like time
+[00:49:02] travel come out and and you know and so we're trying to you know aliens right like like there's
+[00:49:09] a lot of chatter in that world that you know has the makings of being the next 5g conspiracy theory
+[00:49:14] movement that uh that i think is is if you you get out ahead of the at least gives folks in
+[00:49:20] those choke points a little bit more intel on the origins of this but at the end of the day
+[00:49:24] if the business model incentives are there you can know about it and still not do not be able
+[00:49:29] able to do a whole lot until you make those structural changes.
+[00:49:34] Maybe.
+[00:49:35] Thanks for that.
+[00:49:35] Maybe what I'll do is group together two questions,
+[00:49:38] though they're not entirely related, from the chat.
+[00:49:41] And you can answer them in whatever proportion you like.
+[00:49:43] And then I'll go back to the raised hands.
+[00:49:46] One from one of our team leads is referring to on your x-axis
+[00:49:51] of the typology of different purveyors
+[00:49:54] of misinformation, disinformation.
+[00:49:56] You referred to how so much of it
+[00:49:58] driven by commercial or financial interests at one end of the spectrum. And because we are USAID,
+[00:50:05] it raises an interesting question of is there anything that we can be doing in our work in
+[00:50:11] mostly poor countries to reduce the danger of that? Like you mentioned the Macedonian
+[00:50:17] troll farms, is there something that we should be thinking about there to reduce the financial
+[00:50:23] incentive or otherwise target that problem at the source? And then the second question
+[00:50:27] ask about, forgive me, I'm going to group them together just so we can get through more
+[00:50:31] of the point and true method. The other is kind of about the publisher question, like
+[00:50:39] you know, platform liability reform. Obviously in the past, in like the high Cronkite era,
+[00:50:43] we had gatekeepers who sort of sorted through information for us. I think when we think
+[00:50:49] about what are platforms responsible for, we want to recover some version of that past,
+[00:50:54] but we can't replicate that past and probably shouldn't.
+[00:50:58] What do you think, can you say more about what you think is the right
+[00:51:02] set of responsibilities of, you know, the social media or whatever publisher evolving as we go
+[00:51:08] forward? Yeah, so let me start with the first one. I think it's a very, I mean,
+[00:51:13] I don't know if either of these answers will be satisfying in the like, here's a button
+[00:51:17] you can press tomorrow. But like, part of the reason this was such an, first of all,
+[00:51:21] I should say like we love to focus on the Macedonian teenagers from your perspective
+[00:51:25] I think it's a very interesting part of the problem because of your organization's mission from from our perspective
+[00:51:31] It is a small piece and the thing we always come back is like look
+[00:51:34] Most of the people make making most of the money off of that this information during the 2016 election cycle. We're American
+[00:51:40] there's no go find the
+[00:51:43] the PBS NewsHour
+[00:51:45] documentary of
+[00:51:47] or a clip about Cyrus Misumi in Napa Valley, California,
+[00:51:50] making a million dollars a year on patriotviral.com, right?
+[00:51:53] Like, you know, so we should remember
+[00:51:56] that it's not just kids in Macedonia,
+[00:51:58] but the reason this was such an attractive business model
+[00:52:01] to the kids in Macedonia is because,
+[00:52:03] like, how else can they ever make, you know,
+[00:52:08] $10,000, $15,000 a month in Macedonia, right?
+[00:52:12] Like, it's just so lucrative.
+[00:52:13] And so compared to, you know, whatever else they,
+[00:52:16] whatever other kind of limited employment opportunities
+[00:52:18] they have in the town,
+[00:52:24] this is a very attractive option.
+[00:52:27] And so, anything you can do to raise
+[00:52:29] the kind of economic standard of living
+[00:52:31] so that this isn't such an attractive option
+[00:52:34] is clearly like part of the solution, I'd say.
+[00:52:37] It's not a satisfying answer
+[00:52:38] because obviously that's a thing you wanna do anyway.
+[00:52:41] But here is yet another reason to do it.
+[00:52:43] In terms of publisher responsibilities,
+[00:52:47] or I think they're ostensibly not publishers,
+[00:52:49] but in many ways these algorithms
+[00:52:51] are the shapers of our reality.
+[00:52:54] I think it really comes down to,
+[00:52:56] it's not about what should they do per se,
+[00:52:59] because I think some of that is sort of established,
+[00:53:01] but some of it is also sort of we're not sure yet.
+[00:53:04] But I think it's really about taking away
+[00:53:06] this ridiculous immunity and letting our system
+[00:53:11] that exists, kind of sort it out.
+[00:53:14] I mean, there's a bill sitting in the House for Now
+[00:53:17] issues bill around just even the most basic mens rea standard
+[00:53:21] for platform liability.
+[00:53:22] If they know that their algorithms are doing this
+[00:53:24] and hurting people and people are being harmed
+[00:53:28] and they still choose to do nothing about it,
+[00:53:30] how is it possible that those people being harmed
+[00:53:32] are not allowed to take them to court?
+[00:53:34] And yet, that's the situation we're in right now.
+[00:53:37] And so really, it's about taking away
+[00:53:40] this sort of a historical blanket immunity that they have,
+[00:53:44] and then letting them figure it out.
+[00:53:46] They're smart people, they know what they can do,
+[00:53:48] and they know what's gonna get them in trouble
+[00:53:49] if they actually could get in trouble.
+[00:53:51] And the problem now,
+[00:53:52] they just literally cannot get in trouble.
+[00:53:55] I mean, it'll be really interesting to see
+[00:53:56] how this Rohingya lawsuit plays out,
+[00:54:00] that Facebook is being sued for their role
+[00:54:05] in the Myanmar genocide,
+[00:54:07] and we don't know what's gonna happen.
+[00:54:09] My guess is the money is going to be dismissed for spending on the basis of 230, like just
+[00:54:14] about every other lawsuit that's come before it, but we'll see.
+[00:54:18] And so the fact that we have to even say that to me is the problem, right?
+[00:54:21] And so ultimately, if it comes about harm reduction, and these companies doing the
+[00:54:26] same thing every other commercial company on earth does, which is if they know their
+[00:54:29] products are harming people, they'll make the changes necessary to reduce that harm.
+[00:54:34] And so that to me is why it's a core issue.
+[00:54:36] So I'm not in charge of that, but I at least
+[00:54:39] see that as the problem.
+[00:54:43] You're on mute, by the way, sorry.
+[00:54:46] Tech failure.
+[00:54:48] If I can push on that just a little bit
+[00:54:50] before going to Adam, I phrased the question in elegantly.
+[00:54:54] You're right, it's not about what they should do.
+[00:54:56] But I think what you're describing
+[00:54:58] is rightly an increasingly widespread view
+[00:55:00] that this total immunity under 230 is ridiculous
+[00:55:04] or has at least passed its rightful time.
+[00:55:06] Probably most people wouldn't say, well,
+[00:55:08] a social media company is the same as a newspaper
+[00:55:11] and has all the same responsibilities,
+[00:55:13] although maybe we would argue that.
+[00:55:14] Is there anything you can characterize to say like,
+[00:55:16] in a perfect world, like,
+[00:55:18] how do we define their responsibilities
+[00:55:20] or what middle ground should we be aiming for
+[00:55:22] in defining their accountability?
+[00:55:25] I'll give you a personal example,
+[00:55:26] because like, you know, think about,
+[00:55:29] I mean, I'm, like many people, you know,
+[00:55:32] I'm like, I spend probably way too much time on Twitter,
+[00:55:36] right, where I find out stuff, right?
+[00:55:38] And I am adamant, personally, that my Twitter feeds stay
+[00:55:41] in reverse chronological order.
+[00:55:44] And that's just a personal decision of mine.
+[00:55:46] Whereas my partner is adamant that her Twitter feed,
+[00:55:50] because she enjoys humor, find her new funny people
+[00:55:55] to follow.
+[00:55:56] And most of the time, that's fine
+[00:55:57] until that algorithmic Twitter feed
+[00:56:01] starts finding more white supremacists to follow.
+[00:56:04] And it's like, so maybe these platforms have no liability
+[00:56:12] if they're just sorting your newsfeed
+[00:56:13] in reverse chronological order,
+[00:56:15] but if they're starting to recommend things,
+[00:56:17] they have to be a lot more careful
+[00:56:18] about what they recommend.
+[00:56:19] And is that such a bad thing?
+[00:56:21] I don't know.
+[00:56:22] This is where it gets into the debate,
+[00:56:24] but like I said, Google and Facebook have 50,
+[00:56:28] 100,000 of the smartest people on earth,
+[00:56:30] so they claim, right?
+[00:56:32] Like, they can figure this out if they actually had to.
+[00:56:35] The reason they don't is not because they can.
+[00:56:36] It's because they don't have to.
+[00:56:38] Right.
+[00:56:40] That makes sense.
+[00:56:41] Adam, go ahead and start with the delay.
+[00:56:43] Thank you very much.
+[00:56:44] This has been absolutely fascinating.
+[00:56:46] Thank you very much, Danny.
+[00:56:48] Thank you for hosting, Johnny.
+[00:56:51] It seems to me that one of the connections across this,
+[00:56:55] you've referenced it, are the incentives, right?
+[00:56:58] The incentives, one, for either the platforms
+[00:57:01] to behave to be better, now unconstrained under 230.
+[00:57:07] The incentives of politicians to write laws
+[00:57:09] that actually respect the public harm that's being done
+[00:57:13] in a way that might be de-incentivized
+[00:57:18] by their ability to say whatever the hell they want on air
+[00:57:21] and work us all into a froth against each other
+[00:57:25] so they can get reelected.
+[00:57:27] But then thirdly, the incentive of the public
+[00:57:31] to own as Johnny referenced,
+[00:57:34] to own their own content moderation, right?
+[00:57:37] We no longer have these filters.
+[00:57:40] We no longer have the Cronkite
+[00:57:42] that is mediating our information sources,
+[00:57:44] but we seem to be unable to step up for the most part
+[00:57:47] and own the responsibility for discerning
+[00:57:50] what is and is not reasonable information ourselves.
+[00:57:53] And as a result,
+[00:57:53] we're led down these garden paths by algorithms
+[00:57:56] that seek to push us into these silos
+[00:57:59] and do ourselves harm.
+[00:58:01] So it seems to me that across the board,
+[00:58:03] there's these incentives that really as a group
+[00:58:09] become overwhelmingly disruptive
+[00:58:13] and just a massive hurdle to fixing the problem
+[00:58:18] and no individual silo that I've mentioned
+[00:58:22] is gonna do it, we need all of them to happen.
+[00:58:25] So then how do we overcome all of these incentives
+[00:58:29] words, bad stuff, all at the same time.
+[00:58:31] That's the first part.
+[00:58:33] And then the second part is, what if we can't?
+[00:58:38] What then, to your opening comments,
+[00:58:43] what if we are not able to find a way
+[00:58:46] to maintain civil discourse?
+[00:58:48] What if we are not able to figure out a way
+[00:58:51] to discuss and seek our own best interests mutually
+[00:58:55] across differences of opinion and belief.
+[00:58:59] How then do we, what is the role for USA moving forward
+[00:59:04] in your mind in the promulgation of a democracy
+[00:59:08] that might be based on something else?
+[00:59:12] Cool.
+[00:59:14] You know, first off, I was trying to end it
+[00:59:16] on an optimistic note, but no,
+[00:59:18] I think that was incredibly well articulated
+[00:59:21] and I feel like we can spend far more
+[00:59:23] than even just another hour,
+[00:59:24] but maybe like a whole evening of adult beverages
+[00:59:29] and discourse on everything you just talked about
+[00:59:33] because I don't actually have 30 second answers
+[00:59:36] for any of your questions.
+[00:59:37] I will say, I completely agree.
+[00:59:40] I feel like though I never wanna put too much burden
+[00:59:45] on the individual that while yes,
+[00:59:49] it is up to us to curate our own information diets,
+[00:59:52] Like these things have societal level effects.
+[00:59:55] Why is it that Fox News has pushed so far
+[00:59:59] one direction over the last few years?
+[01:00:00] Well, it's because they compete for the same audience
+[01:00:03] as all those people are also on the internet.
+[01:00:06] And so it's sort of these effects
+[01:00:09] that are bigger and emergent than any one person
+[01:00:12] that I can curate my information diet all I want,
+[01:00:15] it's not actually gonna help.
+[01:00:17] It's a lot of parallels
+[01:00:19] to the problem of climate change.
+[01:00:21] I can compost here in New York City,
+[01:00:24] and it's not gonna actually help the fact
+[01:00:27] that China's opening new coal plants, right?
+[01:00:29] And so there's only, there are these systemic,
+[01:00:34] kind of structural things that need to happen
+[01:00:36] that are far greater than any one of us
+[01:00:38] individually can do.
+[01:00:40] And so I think in those ways,
+[01:00:41] combating this along with combating climate change
+[01:00:43] are those sorts of problems where it's so much bigger
+[01:00:47] than an individual level kind of intervention, right?
+[01:00:51] As is the one point I'll make on that and then in terms of the the threat like what happens if we don't succeed
+[01:00:58] It does feel feel dire
+[01:01:00] I mean it feels just like climate change like this kind of thing that will eat us from the inside that will eat us from
+[01:01:05] underneath that like I say the very enlightenment is at stake and that in a kind of
+[01:01:12] worldview of or in a kind of
+[01:01:15] of extreme end state where no organization like ours
+[01:01:20] or your efforts existed, the world would be,
+[01:01:24] it would be kind of a new digitally enabled dark age
+[01:01:28] kind of tribal existence,
+[01:01:31] intermediated by a few small, incredibly wealthy platforms
+[01:01:36] that kind of controlled our information existence.
+[01:01:39] I mean, I'm probably starting to sound a lot
+[01:01:41] like Jaron Lanier here,
+[01:01:42] but, and I would highly recommend reading
+[01:01:45] some of his recent writings,
+[01:01:46] but that is the sort of dystopian endpoint
+[01:01:51] if we don't continue to combat it in the way that we are.
+[01:01:55] In terms of USAID's role,
+[01:01:58] I'm not the expert on your organization,
+[01:02:01] but I would say looking to those structural things
+[01:02:03] that I talked about around media literacy,
+[01:02:05] about quality of life,
+[01:02:07] about counter messaging these toxic
+[01:02:10] and adversarial narratives,
+[01:02:12] All of those are part of this larger and broader solution.
+[01:02:17] But thank you for that.
+[01:02:18] I mean, that input and that,
+[01:02:20] I don't even want to call it a question
+[01:02:21] because I feel like you spoke about it
+[01:02:23] more eloquently than I did.
+[01:02:25] I can.
+[01:02:28] So thank you for that.
+[01:02:29] I want to be respectful of your time
+[01:02:30] and everyone else's.
+[01:02:31] There are other questions I didn't get to,
+[01:02:33] both mine and others, but this is really helpful.
+[01:02:36] I'm sure people would love to get in touch
+[01:02:39] and try to do this.
+[01:02:40] Docs you in the chat,
+[01:02:41] but maybe I won't do it that way.
+[01:02:43] If it's right here, feel free to send me an email.
+[01:02:45] And if you want to send me a whole list of questions,
+[01:02:48] I can try to get back to them and send them back.
+[01:02:49] And you feel free to distribute them.
+[01:02:51] I'm more than happy to do that.
+[01:02:52] This is such an important issue.
+[01:02:53] And it's frankly why we exist.
+[01:02:55] It's literally my job.
+[01:02:57] So by all means, be in touch.
+[01:03:00] Send me whatever you want me to answer.
+[01:03:01] And I will do my best to try to get back to everyone.
+[01:03:06] Great.
+[01:03:06] Well, thank you so much.
+[01:03:07] You can't see or hear the roaring ovation coming
+[01:03:10] from all the cameras.
+[01:03:13] But we're very grateful to you.
+[01:03:14] We hope to-
+[01:03:15] No, absolutely.
+[01:03:16] Thank you for having me.
+[01:03:16] Like I said, I'm very grateful and humbled by this audience.
+[01:03:19] Thank you all for the important work you do.
+[01:03:23] Great. All the best.
+[01:03:24] Absolutely.
+[01:03:25] Thanks everybody.
