@@ -277,9 +277,8 @@ function extStatuses(f){const s=new Set();(f.external||[]).forEach(e=>{const x=(
   if(x.includes('uncovered')||x.includes('not located')||x.includes('negative result'))s.add('uncovered')});return[...s]}
 function cutStmt(s){return s.length>130?s.slice(0,130).replace(/\s+\S*$/,'')+'…':s}
 function extBadge(f){const s=extStatuses(f);if(!s.length)return '';
-  const label=s.includes('contested')?'Contested':s.includes('corroborated')?'Supported':s.includes('uncovered')?'Uncovered':'External';
-  const cls=s.length>1?'mix':({'corroborated':'cor','contested':'con','uncovered':'unc'})[s[0]];
-  return `<span class="badge ${cls}" title="${label} — see External coverage">⚖ ${label}</span>`}
+  const order=[['corroborated','cor','S Supported'],['contested','con','C Contested'],['uncovered','unc','U Uncovered']];
+  return order.filter(([k])=>s.includes(k)).map(([k,cls,label])=>`<span class="badge ${cls}" title="${label} — see External coverage">⚖ ${label}</span>`).join(' ');}
 
 /* ============ notes pane ============ */
 let notesKey='home';
