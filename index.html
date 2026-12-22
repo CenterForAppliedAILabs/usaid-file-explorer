@@ -644,9 +644,13 @@ async function viewCoverage(){
   try{
     const A=await (await fetch('data/external_articles.json')).json();
     const el=document.getElementById('extarts');
-    if(el) el.innerHTML=A.map(a=>`<div style="margin:6px 0"><span class="badge ${a.stance.includes('contest')?'con':a.stance.includes('hostile')?'con':a.stance.includes('corroborat')?'cor':'unc'}" style="margin-right:6px">${a.tier}</span>
+    if(el) el.innerHTML=A.map(a=>{
+      const st=a.stance.toLowerCase();
+      const L=st.includes('corroborat')||st.includes('support')||st.includes('confirm')?'S':(st.includes('contest')||st.includes('hostile'))?'C':'N';
+      const cls=L==='S'?'cor':L==='C'?'con':'unc';
+      return `<div style="margin:6px 0"><span class="badge ${cls}" style="margin-right:6px">${L}</span>
       <a href="${a.url}" target="_blank" rel="noopener">${a.title.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</a>
-      <span style="color:var(--mut)"> \u2014 ${a.outlet}, ${a.date} \u00b7 ${a.stance}</span></div>`).join('');
+      <span style="color:var(--mut)"> \u2014 ${a.outlet}, ${a.date} \u00b7 Tier ${a.tier} \u00b7 ${a.stance}</span></div>`}).join('');
   }catch(e){}
 }
 async function viewLab(){
