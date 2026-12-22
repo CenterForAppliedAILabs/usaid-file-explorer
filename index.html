@@ -275,6 +275,7 @@ const chalBtn=(claim,ev,title)=>`<button class="btn" data-challenge="${esc(JSON.
 function extStatuses(f){const s=new Set();(f.external||[]).forEach(e=>{const x=(e.text||'').toLowerCase();
   if(x.includes('contest'))s.add('contested');if(x.includes('corroborat')||x.includes('support')||x.includes('confirm'))s.add('corroborated');
   if(x.includes('uncovered')||x.includes('not located')||x.includes('negative result'))s.add('uncovered')});return[...s]}
+function cutStmt(s){return s.length>130?s.slice(0,130).replace(/\s+\S*$/,'')+'…':s}
 function extBadge(f){const s=extStatuses(f);if(!s.length)return '';
   const label=s.includes('contested')?'Contested':s.includes('corroborated')?'Supported':s.includes('uncovered')?'Uncovered':'External';
   const cls=s.length>1?'mix':({'corroborated':'cor','contested':'con','uncovered':'unc'})[s[0]];
@@ -469,7 +470,7 @@ async function viewFindings(){
    <span class="count" id="fcount"></span></div>
    <div id="flist"></div>${foot()}`;
   const sel=$('#ftheme');[...new Set(fs.map(f=>f.theme))].forEach(t=>sel.add(new Option(t,t)));
-  function row(f){return `<details><summary><span class="chip">${f.id}</span> ${esc(f.statement.slice(0,130))}${f.statement.length>130?'…':''} ${extBadge(f)}</summary>
+  function row(f){return `<details><summary><span class="chip">${f.id}</span> ${extBadge(f)} ${esc(cutStmt(f.statement))}</summary>
     <div class="card"><p>${esc(f.statement)}</p>
     <p class="muted"><strong>Theme:</strong> ${esc(f.theme)}</p>
     <p><strong>Evidence:</strong></p><ul>${f.evidence.map(e=>`<li class="muted">${esc(e.ref)}${e.doc?` — <a href="${e.official}" target="_blank" rel="noopener">${esc(e.doc)}</a>`:''}</li>`).join('')}</ul>
@@ -577,7 +578,7 @@ async function viewThread(id){
    <h1 style="font-family:var(--serif)"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${t.color};vertical-align:2px"></span> ${esc(t.name)}</h1>
    <div class="md"><p>${esc(t.desc)}</p>
    <h3>Findings in this thread</h3>
-   ${list.map(f=>`<details><summary><span class="chip">${f.id}</span> ${esc(f.statement.slice(0,130))}…</summary>
+   ${list.map(f=>`<details><summary><span class="chip">${f.id}</span> ${extBadge(f)} ${esc(cutStmt(f.statement))}</summary>
      <div class="card"><p>${esc(f.statement)}</p>
      <ul>${f.evidence.map(e=>`<li class="muted">${esc(e.ref)}${e.doc?` — <a href="${e.official}" target="_blank" rel="noopener">${esc(e.doc)}</a>`:''}</li>`).join('')}</ul>
      ${chalBtn(f.statement,f.evidence.map(e=>e.ref),f.id)}</div></details>`).join('')}
